@@ -174,8 +174,6 @@
   @keyframes walk { from { transform: translate(300px, 402px) scale(.2); } }
   .walking #waddle { animation: waddle .55s ease-in-out infinite; }
   @keyframes waddle { 0%, 50%, 100% { transform: translateY(0); } 25% { transform: translateY(-20px) rotate(-5deg); } 75% { transform: translateY(-20px) rotate(5deg); } }
-  .twirling #waddle { animation: twirl 1s ease-in-out; }
-  @keyframes twirl { 0%, 100% { transform: scaleX(1); } 25% { transform: translateY(-45px) scaleX(.06); } 50% { transform: translateY(-60px) scaleX(-1); } 75% { transform: translateY(-45px) scaleX(.06); } }
   .cheering #waddle { animation: cheer .6s ease-in-out infinite; }
   @keyframes cheer { 50% { transform: translateY(-26px); } }
   .score { transform: scale(0); } .judge.on .score { transform: none; animation: card .45s cubic-bezier(.3, 1.8, .5, 1); }
@@ -377,7 +375,7 @@
 <dialog id="show" aria-label="Runway show">
   <svg id="scene" class="live" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" aria-hidden="true"></svg>
   <p class="sr" id="verdict" role="status"></p>
-  <div class="showbar"><button class="btn sun" id="again">Walk again</button><button class="btn" data-close>Done</button></div>
+  <div class="showbar"><button class="btn sun" id="twirl">Twirl</button><button class="btn" id="again">Walk again</button><button class="btn" data-close>Done</button></div>
 </dialog>
 <div id="toast" role="status"></div>
 
@@ -1730,11 +1728,22 @@ function drawShow(scores) {
     P('M120-1500L190 760H410L330-1500Z', '#ffffff1c') +
     many(22, i => { const row = i % 2, x = (i >> 1) * 105 + 40 + row * 50; return fan(-x + 70 - row * 45, 590 + row * 66, .95, row ? '#43206b' : '#4d2678') + fan(x + 530 + row * 45, 590 + row * 66, .95, row ? '#43206b' : '#4d2678'); }) +
     R(70, 14, 460, 100, 26, '#fff6e3', GOLD, 8) + many(10, i => bulb(98 + i * 45, 14, i) + bulb(98 + i * 45, 114, i + 1)) + `<g id="sign">${sign(look.name.trim() || 'Kitty')}</g>` +
-    `<g id="walker"><g id="waddle">${figure(look)}</g></g>` +
+    `<g id="walker"><g id="waddle"><g id="spinner">${figure(look)}</g></g></g>` +
     JUDGES.map((j, i) => { const cat = clean(j); for (const k of KEYS) cat[k] = j[k] ? dress(k, ...j[k]) : null; return at(105 + i * 195, 1010, `<g class="judge" data-judge="${i}"><g class="head">${figure(cat)}</g></g>`, .4); }).join('') +
     wide(886, 1400, '#b3235c') + wide(880, 16, '#ff8fb8') +
     JUDGES.map((j, i) => at(105 + i * 195, 945, `<g class="judge" data-judge="${i}">` + R(-64, -40, 128, 86, 18, '#fff', GOLD, 6) + `<g class="question">${paw(0, 2, 25, '#ffc4da')}</g><g class="score">${T(0, 23, scores[i], 60, '#b3235c')}</g>` + mir(E(-50, -40, 15, 12, j.pattern === 'tuxedo' ? '#ffffff' : j.pattern === 'siamese' ? mix(j.fur, '#4a2f2c', .72) : j.fur, dk(j.fur), 3.5)) + '</g>')).join('') +
     `<g class="confetti">${many(70, i => { const t = 3 + r() * 3; return `<g style="animation-duration:${num(t)}s;animation-delay:-${num(r() * t)}s">${at(r() * 1500 - 450, 1020, i % 4 ? R(-6, -9, 12, 18, 3, pick(['#ffd23f', '#ff6fa5', '#6cc5f5', '#a8d82e', '#ffffff'])) : heart(0, 0, 10, '#ff8fb8'), 1, r() * 180)}</g>`; })}</g>`);
+}
+/* One spin. Pressing again during a spin adds another, up to three waiting. */
+let spin = null;
+function twirl() {
+  const cat = $('spinner'); if (!cat) return;
+  play('shuffle');
+  if (spin && spin.playState === 'running' && spin.effect.target === cat) {
+    const { iterations } = spin.effect.getTiming(), now = spin.effect.getComputedTiming().currentIteration;
+    return spin.effect.updateTiming({ iterations: Math.min(iterations + 1, now + 4) });
+  }
+  spin = cat.animate([[0, 1], [-45, .06], [-60, -1], [-45, .06], [0, 1]].map(([y, x]) => ({ transform: `translateY(${y}px) scaleX(${x})`, easing: 'ease-in-out' })), 800);
 }
 let cues = [];
 const cue = (ms, act) => cues.push(setTimeout(act, ms));
@@ -1747,7 +1756,7 @@ function startShow() {
   if (!calm) {
     show.classList.add('walking'); t = 4400;
     for (let i = 0; i < 16; i++) cue(i * 275, () => play('step'));
-    cue(t, () => { show.className = 'twirling'; play('shuffle'); }); cue(t += 1150, () => { show.className = ''; });
+    cue(t, () => { show.className = ''; twirl(); }); t += 1150;
   }
   scores.forEach((s, i) => cue(t += 750, () => { for (const j of $('scene').querySelectorAll(`[data-judge="${i}"]`)) j.classList.add('on'); play('score'); }));
   cue(t += 800, () => {
@@ -1756,8 +1765,9 @@ function startShow() {
     $('verdict').textContent = `The judges gave ${scores.join(', ')}. ${praise} ${sum}.`;
   });
 }
-$('runway').addEventListener('click', () => { if (before !== null) change(() => {}); $('show').showModal(); $('show').querySelector('[data-close]').focus({ preventScroll: true }); startShow(); });
+$('runway').addEventListener('click', () => { if (before !== null) change(() => {}); $('show').showModal(); $('twirl').focus({ preventScroll: true }); startShow(); });
 $('again').addEventListener('click', startShow);
+$('twirl').addEventListener('click', twirl);
 $('show').addEventListener('close', () => { endShow(); $('scene').innerHTML = ''; });
 
 /* ---------- 11. Start up ---------- */
