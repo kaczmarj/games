@@ -37,7 +37,7 @@
     border: 0; border-radius: 16px; background: #fff; color: var(--ink); font-weight: 800; white-space: nowrap; text-decoration: none;
     box-shadow: 0 4px 0 var(--line), 0 7px 14px rgba(150,40,90,.12); transition: transform .12s, box-shadow .12s;
   }
-  .btn:hover { transform: translateY(-1px); }
+  @media (hover: hover) { .btn:hover { transform: translateY(-1px); } .item:hover { transform: translateY(-2px); } }
   .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
   .btn:disabled { opacity: .45; cursor: default; transform: none; }
   .btn.pink { background: var(--pink); color: #fff; box-shadow: 0 4px 0 var(--pink-dk), 0 7px 14px rgba(150,40,90,.2); }
@@ -90,7 +90,6 @@
   .count { color: var(--soft); font-size: 13.5px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 11px; padding: 12px 16px 24px; }
   .item { position: relative; min-width: 0; padding: 7px 5px 8px; border: 3px solid transparent; border-radius: 20px; background: #fff; box-shadow: 0 3px 0 var(--blush), 0 3px 10px rgba(150,40,90,.08); font-size: 12.5px; font-weight: 700; line-height: 1.15; display: flex; flex-direction: column; align-items: center; gap: 5px; transition: transform .12s; }
-  .item:hover { transform: translateY(-2px); }
   .item svg { width: 100%; height: 82px; border-radius: 13px; background: var(--blush); pointer-events: none; }
   .item.tall svg { height: 122px; }
   .item[aria-pressed="true"] { border-color: var(--pink); background: #fff0f5; }
@@ -174,12 +173,97 @@
     .holidays { padding: 11px 12px 7px; } .bar { padding: 10px 12px 0; }
     .item svg { height: 72px; }
   }
-  @media (max-width: 560px) { #home:not([hidden]) + h1 { font-size: 0; } }
-  @media (max-width: 400px) { h1 { font-size: 18px; } header .btn { padding: 6px 9px; } }
-  @media (max-width: 350px) { h1 { font-size: 14px; } header { padding: 8px; gap: 5px; } header .btn { padding: 6px; font-size: 13px; } }
   @media (max-height: 520px) and (orientation: landscape) {
     header { padding: 5px 12px 7px; } h1 { font-size: 21px; } main { grid-template-columns: minmax(0, 1fr) minmax(330px, 1.1fr); padding-bottom: 10px; }
     .tools { gap: 7px; } .tool { min-height: 46px; width: 54px; font-size: 11px; }
+  }
+
+  /* ---------- Phones: the cat stays in view while you swipe sideways through items and styles.
+     Keep this query the same as PHONE in section 8. ---------- */
+  .phone { display: none; }
+  @media (max-width: 600px), (max-height: 520px) {
+    html, body { overscroll-behavior: none; }
+    body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    input, textarea { -webkit-user-select: text; user-select: text; }
+    .phone { display: inline-flex; }
+    header { padding: 7px 10px 9px; gap: 6px; }
+    h1 { font-size: 19px; line-height: .95; white-space: normal; }
+    header .btn { flex-direction: column; gap: 0; width: 50px; min-height: 44px; padding: 4px 0 3px; border-radius: 14px; font-size: 11px; line-height: 1.15; }
+    header .btn::after { content: attr(data-short); }
+    #home { width: auto; padding: 4px 10px; font-size: 13px; } #home:not([hidden]) + h1 { font-size: 0; }
+
+    .panel { display: flex; flex-direction: column; overflow: hidden; border-radius: 24px 24px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+    .filters { display: flex; align-items: center; gap: 7px; padding: 9px 0 5px 10px; flex: none; }
+    .filters .btn { flex: none; min-height: 36px; box-shadow: 0 3px 0 var(--line); } .filters .btn.sun { box-shadow: 0 3px 0 var(--sun-dk); }
+    .filters .btn[aria-pressed="true"] { box-shadow: 0 3px 0 var(--aqua-dk); }
+    #find { width: 40px; padding: 0; }
+    .holidays { flex: 1; min-width: 0; flex-wrap: nowrap; padding: 2px 10px 4px 0; } .chip { min-height: 36px; }
+    .bar { display: none; padding: 9px 10px 5px; flex: none; flex-wrap: nowrap; }
+    .finding .filters { display: none; } .finding .bar { display: flex; }
+    .bar .count, .bar #wear { display: none; }
+    .tabs { position: relative; flex: none; padding: 2px 8px 0; scroll-padding: 40px; }
+    .tab { flex: 1 0 64px; white-space: nowrap; padding: 4px 4px 5px; } .tab svg { height: 28px; width: 34px; }
+
+    #body { display: contents; }
+    #content { flex: none; height: 248px; display: flex; flex-direction: column; }
+    .grid { flex: none; display: flex; gap: 9px; padding: 9px 12px 8px; overflow-x: auto; overflow-y: hidden; overscroll-behavior: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .grid::-webkit-scrollbar, #content .row::-webkit-scrollbar, .optnav::-webkit-scrollbar { display: none; }
+    .grid .item { flex: 0 0 92px; height: 112px; padding: 4px 4px 3px; gap: 2px; border-radius: 17px; font-size: 11.5px; line-height: 1.08; justify-content: space-between; }
+    .grid .item svg, .grid .item.tall svg { height: 71px; flex: none; }
+    .grid .item span { flex: 1; display: grid; place-items: center; overflow: hidden; }
+    .grid .item[aria-pressed="true"]::after { right: 1px; top: 1px; width: 22px; height: 22px; }
+    .empty { padding: 22px 12px; width: 100%; } .empty .row { justify-content: center; flex-wrap: wrap !important; }
+    [data-tab="looks"] .grid .item { flex-basis: 132px; height: 214px; } [data-tab="looks"] .grid .item svg { height: 176px; }
+
+    .stylebox, .catform { flex: 1; min-height: 0; display: block; padding: 8px 0 0; border-radius: 0; }
+    .styletop { flex-wrap: nowrap; gap: 8px; padding: 0 12px 0 0; }
+    .styletop b, #takeoff { display: none; }
+    .styletop #shuffle { flex: none; min-height: 34px; padding: 3px 11px; box-shadow: 0 3px 0 var(--sun-dk); margin-left: auto; }
+    .optnav { display: flex; gap: 6px; overflow-x: auto; min-width: 0; padding: 2px 4px 4px 12px; scrollbar-width: none; overscroll-behavior: contain; }
+    .optnav button { flex: none; min-height: 34px; padding: 3px 13px; border: 0; border-radius: 99px; background: #fff; font-size: 13.5px; font-weight: 800; }
+    .optnav button[aria-pressed="true"] { background: var(--pink); color: #fff; }
+    .opt { display: none; } .opt[data-on] { display: block; }
+    .opt > span { display: none; }
+    #content .row { flex-wrap: nowrap; gap: 11px; overflow-x: auto; padding: 8px 14px; scrollbar-width: none; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+    .sw, .catform .sw { width: 42px; height: 42px; } .tile { width: 50px; height: 50px; } #content .opt .row:has(.sw) { padding-top: 12px; }
+    .stylebox .hint { margin: 0; padding: 26px 20px; text-align: center; color: var(--soft); }
+    .stylebox input[type="text"] { width: min(260px, 100%); }
+    .catform { padding-top: 12px; } .catform .opt > input { margin: 12px 14px; width: calc(100% - 28px); max-width: 340px; }
+    .catform .item { flex: 0 0 104px; } .catform .item svg { height: 80px; }
+
+    /* See all: the same items as a tall grid that scrolls up and down. */
+    .seeall #content { height: 46vh; height: 46dvh; overflow: hidden; }
+    .seeall .grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); align-content: start; overflow-x: hidden; overflow-y: auto; }
+    .seeall .stylebox { display: none; }
+
+    #toast { top: calc(66px + env(safe-area-inset-top)); bottom: auto; transform: translate(-50%, -130px); width: max-content; font-size: 14px; }
+    .gallery { grid-template-columns: repeat(auto-fill, minmax(138px, 1fr)); gap: 10px; } dialog { padding: 15px; }
+  }
+  @media (max-width: 600px) and (orientation: portrait) {
+    main { grid-template-rows: minmax(0, 1fr) auto; gap: 12px; }
+    .plate { font-size: 13px; bottom: -11px; padding: 1px 15px 2px; }
+  }
+  @media (max-width: 600px) and (min-height: 780px) and (orientation: portrait) {
+    #content { height: 284px; } .grid .item { height: 144px; flex-basis: 112px; font-size: 12.5px; } .grid .item svg, .grid .item.tall svg { height: 100px; }
+    [data-tab="looks"] .grid .item { height: 264px; flex-basis: 160px; } [data-tab="looks"] .grid .item svg { height: 226px; }
+  }
+  @media (max-width: 350px) { h1 { font-size: 0; } header .btn { width: 46px; } #home { padding: 4px 8px; } }
+  @media (max-width: 600px) and (max-height: 620px) and (orientation: portrait) {
+    #content { height: 216px; } .grid .item { height: 92px; flex-basis: 82px; font-size: 11px; } .grid .item svg, .grid .item.tall svg { height: 52px; }
+    .sw, .catform .sw { width: 38px; height: 38px; } .tile { width: 44px; height: 44px; } #content .row, #content .opt .row:has(.sw) { padding-block: 7px; }
+    [data-tab="looks"] .grid .item { height: 196px; flex-basis: 122px; } [data-tab="looks"] .grid .item svg { height: 158px; }
+    .tool { min-height: 44px; } .tools { gap: 7px; } .tab svg { display: none; } .tab { flex-basis: auto; padding: 5px 10px 7px; }
+  }
+  /* Phone on its side: cat on the left, wardrobe on the right. */
+  @media (max-height: 520px) and (orientation: landscape) {
+    main { padding: 0 10px 8px; gap: 12px; } .panel { border-radius: 22px; padding-bottom: 0; } h1 { white-space: nowrap; }
+    header { padding: 5px 10px 7px; } header .btn { width: 54px; min-height: 40px; }
+    .tab { flex-basis: auto; padding: 5px 10px; } .tab svg { display: none; }
+    .filters { padding-top: 6px; } #content, .seeall #content { flex: 1; height: auto; min-height: 0; }
+    .grid { padding: 6px 12px 5px; } .grid .item { height: 88px; flex-basis: 84px; } .grid .item svg, .grid .item.tall svg { height: 48px; }
+    [data-tab="looks"] .grid { flex: 1; min-height: 0; } [data-tab="looks"] .grid .item { height: 100%; max-height: 200px; flex-basis: 108px; } [data-tab="looks"] .grid .item svg { height: auto; flex: 1; min-height: 0; } [data-tab="looks"] .grid .item span { flex: none; }
+    .stylebox { padding-top: 5px; } .sw, .catform .sw { width: 36px; height: 36px; } .tile { width: 42px; height: 42px; }
+    #content .row, #content .opt .row:has(.sw) { padding-block: 6px; }
   }
   @media (prefers-reduced-motion: reduce) { *, #cat * { animation: none !important; transition: none !important; } }
 </style>
@@ -188,11 +272,11 @@
 <header>
   <a class="btn" id="home" href="../" hidden>All games</a>
   <h1>Dress the Cat</h1>
-  <button class="btn pink" id="save" data-icon="save" aria-label="Save my cat"><span>Save my cat</span></button>
-  <button class="btn" id="cats" data-icon="cats" aria-label="My Cats"><span>My Cats</span></button>
-  <button class="btn" id="png" data-icon="picture" aria-label="Download picture"><span>Download picture</span></button>
-  <button class="btn" id="share" data-icon="share" aria-label="Share code"><span>Share code</span></button>
-  <button class="btn" id="mute" aria-label="Sound" aria-pressed="false"></button>
+  <button class="btn pink" id="save" data-short="Save" data-icon="save" aria-label="Save my cat"><span>Save my cat</span></button>
+  <button class="btn" id="cats" data-short="My Cats" data-icon="cats" aria-label="My Cats"><span>My Cats</span></button>
+  <button class="btn" id="png" data-short="Picture" data-icon="picture" aria-label="Download picture"><span>Download picture</span></button>
+  <button class="btn" id="share" data-short="Share" data-icon="share" aria-label="Share code"><span>Share code</span></button>
+  <button class="btn" id="mute" data-short="Sound" aria-label="Sound" aria-pressed="false"></button>
 </header>
 
 <main>
@@ -214,13 +298,19 @@
   </section>
 
   <section class="panel" id="panel" aria-label="Wardrobe">
-    <div class="holidays" id="holidays" role="group" aria-label="Show items for a holiday"></div>
+    <div class="filters">
+      <button class="btn small phone" id="find" data-icon="find" aria-label="Search items"></button>
+      <button class="btn small phone" id="seeall" aria-pressed="false">See all</button>
+      <button class="btn sun small phone" id="wear2" hidden>Wear look</button>
+      <div class="holidays" id="holidays" role="group" aria-label="Show items for a holiday"></div>
+    </div>
     <div class="tabs" id="tabs" role="tablist" aria-label="Wardrobe categories"></div>
     <div id="body" role="tabpanel">
       <div class="bar" id="bar">
         <input type="search" id="search" placeholder="Search items" aria-label="Search items by name">
         <span class="count" id="count" aria-live="polite"></span>
         <button class="btn sun small" id="wear" hidden></button>
+        <button class="btn small phone" id="found">Done</button>
       </div>
       <div id="content"></div>
     </div>
@@ -1097,6 +1187,8 @@ function play(name) {
 let look = clean(store.get('last', null) || FIRST());
 const past = [], future = [];
 let before = null;                                                         // the look before a color drag or typing began
+const PHONE = matchMedia('(max-width: 600px), (max-height: 520px)');         // same as the phone layout in the styles
+const optOpen = {};                                                        // phones show one style choice at a time
 let tab = 'outfits', holiday = '', query = '', closet = {};                // closet remembers each item's last style
 
 /* Every change goes through here, so undo, saving and drawing stay in step.
@@ -1155,19 +1247,22 @@ function drawTabs() {
 }
 function drawHolidays() {
   $('holidays').innerHTML = [['', 'All items'], ...HOLIDAYS].map(([id, n]) => button('chip', '', `data-holiday="${id}"`, id === holiday, n)).join('');
-  $('wear').hidden = !holiday; if (holiday) $('wear').textContent = `Wear the ${holidayName(holiday)} look`;
+  $('wear').hidden = $('wear2').hidden = !holiday; if (holiday) $('wear2').setAttribute('aria-label', `Wear the ${holidayName(holiday)} look`); if (holiday) $('wear').textContent = `Wear the ${holidayName(holiday)} look`;
 }
 
 /* Redraw the panel. keep = the same list is still showing, so hold the scroll position and focus. */
 function drawPanel(keep = false) {
   const active = document.activeElement, box = $('content'), panel = $('panel');
   const hold = keep && box.contains(active) && [...active.attributes].filter(a => a.name.startsWith('data-')).map(a => `[${a.name}="${CSS.escape(a.value)}"]`).join('');
-  const isItem = KEYS.includes(tab);
+  const isItem = KEYS.includes(tab), strips = '.grid, .row, .optnav', at0 = keep ? [...box.querySelectorAll(strips)].map(e => [e.className, e.scrollLeft]) : [];
+  $('find').disabled = $('seeall').disabled = !isItem; if (!isItem) panel.classList.remove('finding');
   $('search').hidden = $('count').hidden = !isItem; $('bar').hidden = !isItem && !holiday;
   if (isItem && keep && box.dataset.tab === tab) updateGrid(active);
   else if (isItem) { drawGrid(); box.dataset.tab = tab; }
   else { box.innerHTML = tab === 'cat' ? catForm() : lookCards(); box.dataset.tab = tab; }
-  if (!keep) panel.scrollTop = Math.min(panel.scrollTop, $('holidays').offsetHeight);
+  if (!keep) panel.scrollTop = Math.min(panel.scrollTop, $('tabs').previousElementSibling.offsetHeight);
+  /* Keep sideways swipes where they were. */
+  if (at0.length) { const now = [...box.querySelectorAll(strips)]; if (now.length === at0.length) now.forEach((e, i) => { if (e.className === at0[i][0] && e.scrollLeft !== at0[i][1]) e.scrollLeft = at0[i][1]; }); }
   if (hold) { const again = box.querySelector(hold); if (again && again !== document.activeElement) again.focus({ preventScroll: true }); }
 }
 const itemInside = (st, name) => thumb(tab, st) + `<span>${esc(name)}</span>`;
@@ -1184,21 +1279,28 @@ function drawGrid() {
   $('content').innerHTML = `<div class="grid" role="group" aria-label="${esc(word)}">` + button('item' + tall, '', 'data-item=""', !look[tab], none) +
     found.map(i => button('item' + tall, '', `data-item="${i.id}"`, look[tab]?.id === i.id, itemInside(look[tab]?.id === i.id ? look[tab] : closet[tab + i.id] || startStyle(i), i.name))).join('') + '</div>';
   updateGrid();
+  showChosen();
 }
-/* Mark the chosen item and open its style panel in the row below it. */
+/* Bring the chosen item into view in the sideways strip. */
+function showChosen(smooth) {
+  const grid = $('content').querySelector('.grid'), b = grid && grid.querySelector('.item[aria-pressed="true"]'); if (!b || !PHONE.matches) return;
+  const g = grid.getBoundingClientRect(), r = b.getBoundingClientRect();
+  grid.scrollBy({ left: r.left - g.left - (g.width - r.width) / 2, top: r.top - g.top - (g.height - r.height) / 2, behavior: smooth ? 'smooth' : 'auto' });
+}
+/* Mark the chosen item and open its style panel in the row below it. On phones the panel sits under the strip. */
 function updateGrid(anchor) {
   const grid = $('content').firstElementChild, items = [...grid.querySelectorAll('.item')]; if (!items.length) return;
   const st = look[tab], chosen = items.find(b => b.dataset.item === (st ? st.id : ''));
   const steady = anchor && anchor.isConnected && grid.contains(anchor) && anchor.classList.contains('item') ? anchor : null, top = steady && steady.getBoundingClientRect().top;
-  grid.querySelector('.stylebox')?.remove();
+  $('content').querySelector('.stylebox')?.remove();
   for (const b of items) { b.setAttribute('aria-pressed', b === chosen); b.tabIndex = -1; }
   (chosen || items[0]).tabIndex = 0;
   if (chosen && st) {
     const it = FIND[tab].get(st.id); chosen.innerHTML = itemInside(st, it.name);
-    const y = chosen.offsetTop, last = items.filter(b => b.offsetTop === y).pop();
+    const y = chosen.offsetTop, last = PHONE.matches ? grid : items.filter(b => b.offsetTop === y).pop();
     last.insertAdjacentHTML('afterend', styleBox(it, st));
-  }
-  if (steady) $('panel').scrollTop += steady.getBoundingClientRect().top - top;
+  } else if (PHONE.matches) grid.insertAdjacentHTML('afterend', '<div class="stylebox"><p class="hint">Swipe and tap to try something on</p></div>');
+  if (steady && !PHONE.matches) $('panel').scrollTop += steady.getBoundingClientRect().top - top;
 }
 /* While dragging a color or typing, only refresh the small picture and swatch marks. */
 function touchUp() {
@@ -1206,29 +1308,36 @@ function touchUp() {
   if (b) b.innerHTML = itemInside(st, FIND[tab].get(st.id).name);
   if (st) for (const s of $('content').querySelectorAll('.stylebox .sw[data-set]')) s.setAttribute('aria-pressed', st[s.dataset.set] === s.dataset.v);
 }
+/* Phones get a small menu that picks which group of choices to show. */
+function optMenu(kind, html) {
+  const names = [...html.matchAll(/data-opt="([^"]+)"/g)].map(m => m[1]), now = names.includes(optOpen[kind]) ? optOpen[kind] : names[0];
+  return [names.length < 2 ? '' : `<div class="optnav phone" role="group" aria-label="Choose what to change">${names.map(n => button('', '', `data-kind="${kind}" data-show="${n}"`, n === now, n)).join('')}</div>`, html.replace(`data-opt="${now}"`, `data-opt="${now}" data-on`)];
+}
 function styleBox(it, st) {
-  const opt = (label, inner) => `<div class="opt" role="group" aria-label="${label}"><span>${label}</span><div class="row">${inner}</div></div>`;
+  const opt = (label, inner, short = label) => `<div class="opt" data-opt="${short}" role="group" aria-label="${label}"><span>${label}</span><div class="row">${inner}</div></div>`;
   const tile = (field, v, name, art, view) => button('tile', name, `data-set="${field}" data-v="${v}"`, st[field] === v, `<svg viewBox="${view}" aria-hidden="true">${art}</svg>`);
   const two = it.patterns || it.garment || it.colors[0].length > 1;
-  return `<div class="stylebox" role="group" aria-label="Style it: ${esc(it.name)}"><div class="styletop"><b>Style it</b>` +
-    (tab === 'outfits' || it.garment ? '<button class="btn sun small" id="shuffle">Shuffle style</button>' : '') + '<button class="btn small" id="takeoff">Take off</button></div>' +
+  const [menu, choices] = optMenu('style',
     (it.garment
       ? opt('Color', colorRow('color', st.color)) +
         (it.patterns ? opt('Pattern', Object.keys(PATTERNS).map(k => tile('pattern', k, PATTERNS[k].name, capture('f' + (pictures++) + '_', () => k === 'tiedye' ? G('translate(210 410) scale(.3)', R(-300, -300, 1000, 1000, 0, fabric(k, st.color, st.color2))) : R(0, 0, 100, 100, 0, fabric(k, st.color, st.color2))), k === 'tiedye' ? '240 500 120 120' : k === 'camo' ? '0 0 100 100' : '0 0 88 88')).join('')) : '') +
-        opt(it.patterns ? 'Second color (pattern and trim)' : 'Second color', colorRow('color2', st.color2))
+        opt(it.patterns ? 'Second color (pattern and trim)' : 'Second color', colorRow('color2', st.color2), '2nd color')
       : opt('Colors', it.colors.map(([a, b = a], i) => swatch('Colors ' + (i + 1), [a, it.colors[0].length > 1 ? b : ''], `data-preset="${i}"`, st.color === a && st.color2 === b)).join('') +
           customColor(two ? 'Custom main color' : 'Custom color', 'data-pick="color"', st.color) + (two ? customColor('Custom second color', 'data-pick="color2"', st.color2) : ''))) +
     (it.prints ? opt('Print', Object.keys(PRINTS).map(k => tile('print', k, PRINTS[k].name, k === 'none' ? L('M-20 20L20-20', '#d9a0b6', 8) : PRINTS[k].draw(), '-56 -56 112 112')).join('')) : '') +
-    (textLimit(it) ? opt(it.text === 'number' ? 'Number' : 'Words on the front (8 letters at most)', `<input type="text" data-text="1" maxlength="${textLimit(it)}" ${it.text === 'number' ? 'inputmode="numeric" ' : ''}autocomplete="off" aria-label="${it.text === 'number' ? 'Number' : 'Words on the front'}" value="${esc(st.text)}">`) : '') + '</div>';
+    (textLimit(it) ? opt(it.text === 'number' ? 'Number' : 'Words on the front (8 letters at most)', `<input type="text" data-text="1" maxlength="${textLimit(it)}" ${it.text === 'number' ? 'inputmode="numeric" ' : ''}autocomplete="off" aria-label="${it.text === 'number' ? 'Number' : 'Words on the front'}" value="${esc(st.text)}">`, it.text === 'number' ? 'Number' : 'Words') : ''));
+  return `<div class="stylebox" role="group" aria-label="Style it: ${esc(it.name)}"><div class="styletop"><b>Style it</b>${menu}` +
+    (tab === 'outfits' || it.garment ? `<button class="btn sun small" id="shuffle">${PHONE.matches ? 'Shuffle' : 'Shuffle style'}</button>` : '') + `<button class="btn small" id="takeoff">Take off</button></div>${choices}</div>`;
 }
 function catForm() {
   const face = (field, v, name) => button('item', '', `data-cat="${field}" data-v="${v}"`, look[field] === v, `<svg viewBox="128 95 344 305" aria-hidden="true">${capture('c' + (pictures++) + '_', () => { const c = { ...look, [field]: v }; return G('translate(300 0)', drawHead(c) + drawFace(c)); })}</svg><span>${name}</span>`);
-  const opt = (label, inner) => `<div class="opt" role="group" aria-label="${label}"><span>${label}</span><div class="row">${inner}</div></div>`;
-  return `<div class="catform"><label class="opt"><span>Name</span><input type="text" id="name" maxlength="14" autocomplete="off" value="${esc(look.name)}" placeholder="Name your cat"></label>` +
+  const opt = (label, inner) => `<div class="opt" data-opt="${label}" role="group" aria-label="${label}"><span>${label}</span><div class="row">${inner}</div></div>`;
+  const [menu, choices] = optMenu('cat', `<label class="opt" data-opt="Name"><span>Name</span><input type="text" id="name" maxlength="14" autocomplete="off" value="${esc(look.name)}" placeholder="Name your cat"></label>` +
     opt('Fur color', FURS.map(([n, c]) => swatch(n, [c], `data-cat="fur" data-v="${c}"`, look.fur === c)).join('') + customColor('Custom fur color', 'data-catpick="fur"', look.fur)) +
     opt('Fur pattern', FUR_PATTERNS.map(([v, n]) => face('pattern', v, n)).join('')) +
     opt('Eye color', EYES.map(([n, c]) => swatch(n, [c], `data-cat="eyes" data-v="${c}"`, look.eyes === c)).join('')) +
-    opt('Expression', EXPRESSIONS.map(([v, n]) => face('expression', v, n)).join('')) + '</div>';
+    opt('Expression', EXPRESSIONS.map(([v, n]) => face('expression', v, n)).join('')));
+  return `<div class="catform">${menu}${choices}</div>`;
 }
 function holidayCat(id, cat = look) {
   const set = LOOKS[id], out = { ...cat, snow: !!set.snow };
@@ -1276,12 +1385,23 @@ $('holidays').addEventListener('click', e => {
   play('tap'); const id = b.dataset.holiday, x = $('holidays').scrollLeft; setHoliday(id === holiday ? '' : id);
   $('holidays').scrollLeft = x; $('holidays').querySelector(`[data-holiday="${id}"]`).focus({ preventScroll: true });
 });
-$('wear').addEventListener('click', () => wearLook(holiday));
+for (const id of ['wear', 'wear2']) $(id).addEventListener('click', () => wearLook(holiday));
+/* Phone buttons: search takes the place of the holiday row, and See all opens the strip into a grid. */
+function setFinding(on) { $('panel').classList.toggle('finding', on); if (on) $('search').focus(); else { $('search').value = ''; if (query) { query = ''; drawPanel(); } $('find').focus(); } }
+$('find').addEventListener('click', () => setFinding(true));
+$('found').addEventListener('click', () => setFinding(false));
+$('search').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.blur(); });
+$('seeall').addEventListener('click', () => {
+  const on = $('panel').classList.toggle('seeall'); play('tap');
+  $('seeall').setAttribute('aria-pressed', on); showChosen();
+});
+PHONE.addEventListener('change', () => drawPanel());
 $('search').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); drawPanel(); });
 
 $('content').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (d.item !== undefined) {
+  if (d.show) { optOpen[d.kind] = d.show; play('tap'); drawPanel(true); b.isConnected || $('content').querySelector('.optnav [aria-pressed="true"]').scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+  else if (d.item !== undefined) {
     if (d.item === (look[tab]?.id ?? '')) return;
     change(c => { c[tab] = d.item ? { ...(closet[tab + d.item] || startStyle(FIND[tab].get(d.item))) } : null; }, { sound: d.item ? 'on' : 'off', pop: tab });
   } else if (d.set) change(c => { c[tab] = { ...c[tab], [d.set]: d.v }; }, { sound: 'tap' });
@@ -1291,7 +1411,7 @@ $('content').addEventListener('click', e => {
   else if (d.tab) openTab(d.tab, true);
   else if (b.id === 'shuffle') change(c => { c[tab] = shuffled(tab, c[tab]); }, { sound: 'shuffle', pop: tab });
   else if (b.id === 'takeoff') { change(c => { c[tab] = null; }, { sound: 'off' }); $('content').querySelector('.item')?.focus({ preventScroll: true }); }
-  else if (b.id === 'clear') { query = $('search').value = ''; setHoliday(''); $('search').focus(); }
+  else if (b.id === 'clear') { query = $('search').value = ''; $('panel').classList.remove('finding'); setHoliday(''); if (!PHONE.matches) $('search').focus(); }
 });
 /* input fires while dragging or typing; change fires once at the end. */
 function typed(e, live) {
@@ -1385,7 +1505,12 @@ function makePNG(cat) {
 const fileName = cat => (cat.name.trim().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '') || 'Kitty') + '-dress-the-cat.png';
 $('png').addEventListener('click', async () => {
   try {
-    const url = URL.createObjectURL(await makePNG(look)), a = document.createElement('a');
+    const png = await makePNG(look), file = new File([png], fileName(look), { type: 'image/png' });
+    /* Phones open the share sheet, which can save to Photos. */
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
+      try { await navigator.share({ files: [file] }); sparkle(); play('save'); return; } catch (e) { if (e.name === 'AbortError') return; /* otherwise download it */ }
+    }
+    const url = URL.createObjectURL(png), a = document.createElement('a');
     a.href = url; a.download = fileName(look); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 10000);
     sparkle(); play('save'); toast('Picture downloaded');
   } catch (e) { toast('This browser could not make the picture'); }
@@ -1419,6 +1544,7 @@ for (const d of document.querySelectorAll('dialog')) d.addEventListener('click',
 
 /* ---------- 10. Start up ---------- */
 const ICONS = {
+  find: 'M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14ZM16 16l5 5',
   save: 'M12 20S4 15 4 9a4.2 4.2 0 0 1 8-2 4.2 4.2 0 0 1 8 2c0 6-8 11-8 11Z', cats: 'M5 4l4 3h6l4-3v9a7 7 0 0 1-14 0ZM9.5 12v.5M14.5 12v.5M11 15.5h2', picture: 'M12 4v11M7 11l5 5 5-5M5 20h14',
   share: 'M12 15V4M8 7.5 12 4l4 3.5M6 12v8h12v-8', dice: 'M5 5h14v14H5ZM9 9v.1M15 15v.1M15 9v.1M9 15v.1M12 12v.1', snow: 'M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5',
   undo: 'M9 5 4 10l5 5M4 10h10a5 5 0 0 1 0 10h-3', redo: 'm15 5 5 5-5 5M20 10H10a5 5 0 0 0 0 10h3', reset: 'M19 12a7 7 0 1 1-2-5M17.5 3v4.5H13', loud: 'M4 10v4h4l5 4V6L8 10ZM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11', quiet: 'M4 10v4h4l5 4V6L8 10ZM17 10l4 4M21 10l-4 4',
