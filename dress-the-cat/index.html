@@ -79,7 +79,7 @@
   .chip { flex: none; min-height: 34px; padding: 4px 13px; border-radius: 99px; border: 2px solid var(--line); background: #fff; font-weight: 800; font-size: 13.5px; white-space: nowrap; }
   .chip[aria-pressed="true"] { background: var(--pink); border-color: var(--pink); color: #fff; }
   .tabs { position: sticky; top: 0; z-index: 3; display: flex; gap: 4px; overflow-x: auto; padding: 6px 12px 0; background: var(--cream); border-bottom: 3px solid var(--line); scrollbar-width: none; }
-  .tab { flex: 1 0 60px; padding: 5px 3px 6px; border: 0; background: none; border-radius: 16px 16px 0 0; font-size: 12.5px; font-weight: 800; color: var(--soft); text-align: center; }
+  .tab { flex: 1 0 52px; padding: 5px 2px 6px; border: 0; background: none; border-radius: 16px 16px 0 0; font-size: 12.5px; font-weight: 800; color: var(--soft); text-align: center; }
   .tab svg { display: block; width: 38px; height: 34px; margin: 0 auto 2px; }
   .tab[aria-selected="true"] { background: var(--line); color: var(--pink-dk); }
   .tab:focus-visible { outline-offset: -3px; }
@@ -101,6 +101,7 @@
   .stylebox { grid-column: 1 / -1; padding: 12px 14px 14px; border-radius: 20px; background: var(--blush); display: grid; gap: 11px; }
   .styletop { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .styletop b { margin-right: auto; font-size: 17px; font-weight: 900; }
+  .note { font-size: 13px; color: var(--pink-dk); }
   .opt { display: grid; gap: 5px; }
   .opt > span { font-size: 13px; font-weight: 800; color: var(--pink-dk); }
   .row { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
@@ -117,6 +118,7 @@
   .catform .sw { width: 38px; height: 38px; }
   .catform .item { width: 92px; }
   .catform .item svg { height: 72px; }
+  .makeup .opt .row + .row { margin-top: 5px; }
   .catform input[type="text"] { width: min(100%, 320px); }
 
   /* ---------- Pop-ups ---------- */
@@ -231,6 +233,8 @@
     .catform { padding-top: 12px; } .catform .opt > input { margin: 12px 14px; width: calc(100% - 28px); max-width: 340px; }
     .catform .item { flex: 0 0 104px; } .catform .item svg { height: 80px; }
 
+    .makeup { padding-top: 6px; } .makeup .item { height: 104px; } #content .makeup .item svg { height: 66px; } #content .makeup .row { padding-block: 7px; } #content .makeup .row + .row { margin: 0; padding-block: 5px 8px; }
+
     /* See all: the same items as a tall grid that scrolls up and down. */
     .seeall #content { height: 46vh; height: 46dvh; overflow: hidden; }
     .seeall .grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); align-content: start; overflow-x: hidden; overflow-y: auto; }
@@ -262,8 +266,9 @@
     .filters { padding-top: 6px; } #content, .seeall #content { flex: 1; height: auto; min-height: 0; }
     .grid { padding: 6px 12px 5px; } .grid .item { height: 88px; flex-basis: 84px; } .grid .item svg, .grid .item.tall svg { height: 48px; }
     [data-tab="looks"] .grid { flex: 1; min-height: 0; } [data-tab="looks"] .grid .item { height: 100%; max-height: 200px; flex-basis: 108px; } [data-tab="looks"] .grid .item svg { height: auto; flex: 1; min-height: 0; } [data-tab="looks"] .grid .item span { flex: none; }
+    .makeup .item { height: 78px; flex-basis: 84px; } #content .makeup .item svg { height: 46px; } #content .makeup .row { padding-block: 5px; } .makeup .optnav button { min-height: 30px; }
     .stylebox { padding-top: 5px; } .sw, .catform .sw { width: 36px; height: 36px; } .tile { width: 42px; height: 42px; }
-    #content .row, #content .opt .row:has(.sw) { padding-block: 6px; }
+    #content .row, #content .opt .row:has(.sw) { padding-block: 6px; } #content .makeup .row + .row { padding-block: 4px 6px; } .makeup .sw { width: 32px; height: 32px; }
   }
   @media (prefers-reduced-motion: reduce) { *, #cat * { animation: none !important; transition: none !important; } }
 </style>
@@ -507,12 +512,92 @@ const burst = (x, y, r, c, n = 12) => at(x, y, L(many(n, i => { const a = i * 2 
 const twinkle = (x, y, r, c = '#fff') => at(x, y, P(starD(r, .22, 4), c));
 
 /* ---------- 3. The cat ---------- */
+/* Makeup. The cat can wear one of each kind at once: cat.makeup = { shadow: { id, color }, ... }.
+   Each draw(color, color's outline, expression) returns art; mirrored parts draw the left side only.
+     shadow  behind the eye, around 0,0 = middle of the eye, outer corner toward -x
+     liner   on the eye, same spot, and it blinks with the eye
+     blush   around 0,0 = left cheek
+     lips    receives lip shapes for the current expression (see LIPS)
+     paint   on the face, around 0,0 = the point between the eyes
+   An item can end with its own starting color.                                          */
+const MAKEUP_COLORS = [
+  ['Red', '#d81f3f'], ['Coral', '#ff7a62'], ['Pink', '#ff8fb8'], ['Hot pink', '#f5338c'], ['Berry', '#9c1f55'], ['Purple', '#8446c6'],
+  ['Lavender', '#b99af0'], ['Blue', '#3f8fe8'], ['Teal', '#1fa39a'], ['Mint', '#7fdcb0'], ['Gold', '#f2b93b'], ['Copper', '#bd6a3c'],
+  ['Silver', '#c3cbd8'], ['Brown', '#6e4030'], ['Black', '#2a2430'], ['White', '#fdfbff'],
+];
+const LID = 'M30-12C24-40-4-50-26-38-40-30-44-12-40 4-30-14-10-30 8-28 20-26 27-20 30-12Z';      // the skin above an eye
+const WING = 'M32-10C24-44-8-52-30-38L-62-34Q-50-12-34 8C-30-14-10-30 8-28 20-26 27-20 30-12Z';
+const sprinkle = (n, seed, w, h, art) => { const q = dice(seed); return many(n, () => art(q() * w - w / 2, q() * h - h / 2, q())); };
+const LIPS = {                                                             // [whole lips, line or opening between them, shine]
+  happy:     ['M-26 332Q-13 323 0 330 13 323 26 332 21 368 0 368T-26 332Z', P('M-17 337Q0 342 17 337 14 357 0 357T-17 337Z', '#8f2340') + E(0, 352, 8, 4.5, '#ff93a8'), 'M-8 363Q0 366 8 363'],
+  sleepy:    ['M-20 333Q-10 323 0 329 10 323 20 333 11 347 0 347T-20 333Z', '', 'M-6 342Q0 344 6 342'],
+  surprised: ['M0 321C14 321 19 331 19 342 19 354 12 363 0 363S-19 354-19 342C-19 331-14 321 0 321Z', E(0, 342, 10, 12, '#8f2340'), 'M-6 359Q0 361 6 359'],
+  smug:      ['M-17 335Q-7 325 2 330 12 323 33 320 25 345 5 347-8 347-17 335Z', '', 'M2 342Q12 342 19 336'],
+};
+const LIPLINE = { sleepy: 'M-19 333Q0 340 19 333', smug: 'M-16 335Q8 342 32 321' };
+const lipstick = (fill, o, e, extra = '') => { const [d, gap] = LIPS[e], body = P(d, fill); return L('M0 317V329', o, 4) + body + (extra ? clipped(P(d, '#000'), extra) : '') + P(d, 'none', o, 3) + gap + (LIPLINE[e] ? L(LIPLINE[e], o, 3) : ''); };
+const gloss = (e, w = 3.5) => L(LIPS[e][2], '#ffffffcc', w) + L('M-11 329L-7 328', '#ffffffcc', w - .5);
+const lash = (list, c, w = 4) => L(list.map(([x, y, a, b]) => `M${x} ${y}Q${(x + a) / 2 - 1} ${(y + b) / 2 + 3} ${a} ${b}`).join(''), c, w);
+const TOPLID = 'M27-9C20-40-20-42-29-4';
+
+const MAKEUP = {
+  shadow: { name: 'Eyeshadow', color: '#b99af0', items: [
+    ['soft', 'Soft', c => E(-3, -14, 50, 38, glow(c, 1)) + P(LID, c + 'aa')],
+    ['bold', 'Bold', c => P(LID, c)],
+    ['winged', 'Winged', c => P(WING, c)],
+    ['smoky', 'Smoky', c => E(0, 0, 54, 54, glow(dk(c, .5), 1)) + E(0, 0, 38, 42, dk(c, .3)) + P(LID, c)],
+    ['glitter', 'Glitter', c => P(WING, c) + clipped(P(WING, c), sprinkle(34, 5, 110, 70, (x, y, k) => star(x - 10, y - 18, 2 + k * 4, k > .5 ? '#fff' : lt(c, .65))))],
+    ['duo', 'Two-tone', c => P('M34-12C28-52-10-60-34-44L-70-42Q-54-14-36 8Z', lt(c, .5)) + P(LID, c)],
+    ['rainbow', 'Rainbow', () => ['#f2464b', '#ff9a30', '#ffdb3d', '#4cc25a', '#3f9df0', '#9357dd'].map((x, i) => P(`M${36 - i} ${-10}C${32 - i} ${-62 + i * 5}-${48 - i * 2} ${-62 + i * 5}-${48 - i * 3} ${6}Z`, x)).join('')],
+  ] },
+  liner: { name: 'Lashes', color: '#2a2430', items: [
+    ['natural', 'Natural', c => L(TOPLID, c, 6) + lash([[-21, -21, -33, -29], [-27, -10, -40, -14], [-13, -28, -21, -40]], c)],
+    ['long', 'Long', c => L(TOPLID, c, 6.5) + lash([[-28, -5, -47, -8], [-25, -15, -45, -23], [-18, -24, -36, -39], [-9, -30, -21, -49], [1, -33, -4, -53], [11, -30, 13, -48]], c, 4.5)],
+    ['catwing', 'Cat wing', c => P('M28-8C20-41-18-43-31-12L-56-27Q-44-4-27 10-24-30 6-33 22-28 28-8Z', c, c, 3)],
+    ['drama', 'Dramatic', c => P('M28-8C20-43-18-45-31-12L-54-22Q-42 0-27 10-24-30 6-32 22-28 28-8Z', c, c, 3) + lash([[-38, -18, -62, -36], [-27, -24, -48, -48], [-14, -33, -27, -56], [0, -36, -3, -60], [13, -32, 18, -52]], c, 5)],
+    ['doll', 'Doll', c => L(TOPLID, c, 6) + lash([[-25, -15, -42, -24], [-15, -26, -28, -42], [-2, -33, -6, -50], [-24, 16, -36, 24], [-14, 27, -21, 39], [0, 32, 0, 44], [13, 28, 19, 39]], c, 4)],
+    ['dots', 'Dots', c => L(TOPLID, c, 5) + [[-23, 22], [-11, 35], [4, 40], [18, 35], [29, 23]].map(([x, y]) => C(x, y, 3.6, c)).join('')],
+  ] },
+  blush: { name: 'Blush', color: '#ff8fb8', items: [
+    ['rosy', 'Rosy', c => E(0, 0, 40, 29, glow(c, 1)) + E(0, 0, 20, 12, c + '88')],
+    ['round', 'Doll cheeks', c => C(0, 2, 21, c)],
+    ['swoosh', 'Swoosh', c => P('M-34-20Q-24 12 16 14 10-4-34-20Z', c + 'cc')],
+    ['hearts', 'Hearts', c => heart(0, 2, 19, c)],
+    ['stars', 'Stars', c => star(0, 2, 21, c)],
+    ['freckles', 'Freckles', c => E(0, 0, 32, 20, glow(c, .7)) + [[-18, -4], [-6, 5], [6, -5], [18, 4], [-12, 13], [7, 14]].map(([x, y]) => C(x, y, 3.4, dk(c, .3))).join('')],
+    ['shimmer', 'Shimmer', c => E(0, 0, 40, 29, glow(c, 1)) + twinkle(-10, -5, 10) + twinkle(10, 6, 8) + twinkle(9, -13, 6)],
+  ] },
+  lips: { name: 'Lipstick', color: '#d81f3f', items: [
+    ['classic', 'Classic', (c, o, e) => lipstick(c, o, e)],
+    ['glossy', 'Glossy', (c, o, e) => lipstick(c, o, e) + gloss(e)],
+    ['ombre', 'Ombre', (c, o, e) => lipstick(fade(dk(c, .45), lt(c, .45)), o, e)],
+    ['sparkly', 'Glitter', (c, o, e) => lipstick(c, o, e, sprinkle(40, 9, 64, 52, (x, y, k) => star(x + 4, y + 345, 1.5 + k * 3, k > .5 ? '#fff' : lt(c, .6))))],
+    ['twotone', 'Two-tone', (c, o, e) => lipstick(c, o, e, R(-40, e === 'happy' || e === 'surprised' ? 345 : 336, 90, 50, 0, lt(c, .5)))],
+    ['heartlips', 'Heart', (c, o, e) => e === 'happy' || e === 'surprised' ? lipstick(c, o, e) + heart(0, 327, 8, c, o, 2.5) : L('M0 317V329', o, 4) + heart(e === 'smug' ? 5 : 0, 336, 16, c, o, 3) + L('M-5 333L-3 331', '#ffffffcc', 3)],
+  ] },
+  paint: { name: 'Face paint', color: '#f5338c', items: [
+    ['heart', 'Heart', (c, o) => heart(104, 50, 18, c, o, 3)],
+    ['star', 'Star', (c, o) => star(104, 50, 21, c, o, 3) + star(126, 26, 8, c, o, 2.5), '#f2b93b'],
+    ['flower', 'Flower', (c, o) => flower(104, 50, 21, c, '#ffd23f', o) + leaf(82, 64, 9, '#5fb95a', 60)],
+    ['butterfly', 'Butterfly', (c, o) => at(102, 48, mir(P('M0 0C-8-24-32-26-30-8-28 2-10 4 0 2Z', c, o, 3) + P('M0 2C-14 4-26 12-18 21-8 26 0 14 0 2Z', lt(c, .4), o, 3)) + L('M0-8V16M0-8L-6-17M0-8L6-17', o, 3), 1, 14), '#3f8fe8'],
+    ['bolt', 'Lightning', (c, o) => at(56, 2, P('M14-84L-30-8-6-12-18 62 34-14 8-12 34-72Z', c, o, 3.5)), '#3f8fe8'],
+    ['tiger', 'Tiger stripes', c => mir(P('M-146-8Q-118-2-104 8-124 6-146 4ZM-142 34Q-116 34-100 42-120 46-140 46ZM-126 72Q-106 66-92 68-106 80-118 84Z', c)) + P('M-5-118H5L2-70H-2ZM-34-112L-24-114-18-78-22-76ZM34-112L24-114 18-78 22-76Z', c), '#2a2430'],
+    ['bars', 'Game day', c => mir(R(-88, 38, 50, 9, 4, c) + R(-84, 51, 42, 9, 4, c)), '#2a2430'],
+    ['gems', 'Face gems', (c, o) => mir([[-92, 22, 4.5], [-82, 36, 5.5], [-67, 45, 6.5], [-50, 47, 5.5], [-35, 42, 4.5]].map(([x, y, q]) => C(x, y, q, c, o, 2) + C(x - 1.5, y - 1.5, q * .3, '#fff')).join('')) + at(0, -62, P('M0-13L10 0 0 13-10 0Z', c, o, 2.5)), '#b99af0'],
+    ['rainbow', 'Rainbow', () => at(102, 60, ['#f2464b', '#ff9a30', '#ffdb3d', '#4cc25a', '#3f9df0'].map((x, i) => L(`M${-27 + i * 4.5} 0A${27 - i * 4.5} ${27 - i * 4.5} 0 0 1 ${27 - i * 4.5} 0`, x, 5, ' stroke-linecap="butt"')).join('') + cloud(-19, 3, .17) + cloud(19, 3, .17))],
+    ['paw', 'Paw print', (c, o) => paw(104, 50, 19, c, o).replace(/stroke-width="4"/g, 'stroke-width="2.5"')],
+    ['snow', 'Snowflakes', c => flake(104, 50, 19, c, 4) + flake(-108, 44, 13, c, 3) + flake(0, -62, 14, c, 3), '#fdfbff'],
+    ['shamrock', 'Shamrock', (c, o) => shamrock(104, 48, 21, c, o), '#35a84c'],
+    ['pumpkin', 'Pumpkin', c => jack(104, 50, 19, c).replace(/stroke-width="4"/g, 'stroke-width="2.5"'), '#ff8f26'],
+    ['spider', 'Spider web', c => at(112, 46, L('M0 0L-34-18M0 0L-36 8M0 0L-22 28M0 0L-12-34M-10-26Q-14-12-26-14-22-2-28 6-18 10-17 22M-6-16Q-8-7-17-9-14-1-18 4-11 7-10 14', c, 3)), '#2a2430'],
+  ] },
+};
+const makeupColor = (kind, id) => (MAKEUP[kind].items.find(i => i[0] === id) || [])[3] || MAKEUP[kind].color;
+const makeupArt = (kind, st, e) => { const it = st && MAKEUP[kind].items.find(i => i[0] === st.id); return it ? it[2](st.color, dk(st.color, .4), e) : ''; };
+
 /* Where each layer hangs. Items are drawn around these points. */
 const ANCHORS = { hats: [300, 170], glasses: [300, 268], collars: [300, 390], outfits: [300, 0], held: [440, 560], scenes: [0, 0] };
-const FEET = [                                                              // back paws, then front paws
-  'translate(242 718) scale(-1 1)', 'translate(358 718)',
-  'translate(156 564) rotate(24) scale(-.84 .84)', 'translate(444 564) rotate(-24) scale(.84)',
-];
+const FEET = ['translate(242 718) scale(-1 1)', 'translate(358 718)'];
 const HEAD = 'M0 152C92 152 148 206 148 274 148 350 84 388 0 388S-148 350-148 274C-148 206-92 152 0 152Z';
 const EAR = 'M-142 246C-160 170-154 112-132 108-112 108-74 136-44 160Z';
 const BODY = 'M-62 370C-110 420-112 500-108 580-106 650-60 662 0 662S106 650 108 580C112 500 110 420 62 370Z';
@@ -580,15 +665,16 @@ function drawHead(cat, hideEars) {
   return (hideEars ? '' : ear(ears[0]) + G('scale(-1 1)', ear(ears[1]))) + P(HEAD, c, o) + clipped(P(HEAD, c), m.head) + L(HEAD, o) + whiskers;
 }
 function drawFace(cat) {
-  const c = cat.fur, line = bright(c) < .35 && cat.pattern !== 'tuxedo' || cat.pattern === 'siamese' ? '#1d1522' : '#5b2c2c', e = cat.expression, iris = cat.eyes;
+  const c = cat.fur, line = bright(c) < .35 && cat.pattern !== 'tuxedo' || cat.pattern === 'siamese' ? '#1d1522' : '#5b2c2c', e = cat.expression, iris = cat.eyes, mk = cat.makeup || {};
+  const wear = kind => makeupArt(kind, mk[kind], e), shade = mk.shadow ? mk.shadow.color : dk(c, .12);          // eyelids take the eyeshadow color
   const mouthC = bright(c) < .35 && cat.pattern !== 'tuxedo' || cat.pattern === 'siamese' ? '#fff0f4' : line;
   const big = e === 'surprised' ? 1.12 : 1, lid = { sleepy: .5, smug: .34 }[e];
   const shape = E(0, 0, 27 * big, 32 * big, iris);
   const eye = clipped(shape, E(0, 0, 30 * big, 34 * big, iris) + E(0, 14, 24, 16, lt(iris, .4)) +
       E(0, 1, e === 'surprised' ? 8 : 14, e === 'surprised' ? 13 : 23, '#22152b') + C(-8, -11, 7.5, '#fff') + C(8, 9, 4, '#fff') +
-      (lid ? (e === 'smug' ? P('M-36-40H36V-2L-36-16Z', dk(c, .12)) + L('M-34-16L34-2', line, 6) : R(-36, -40, 72, 40, 0, dk(c, .12)) + L('M-34 0H34', line, 6)) : '')) +
+      (lid ? (e === 'smug' ? P('M-36-40H36V-2L-36-16Z', shade) + L('M-34-16L34-2', line, 6) : R(-36, -40, 72, 40, 0, shade) + L('M-34 0H34', line, 6)) : '')) +
       E(0, 0, 27 * big, 32 * big, 'none', line, 5);
-  const lashes = e === 'happy' ? L('M-22-20L-32-27M-27-10L-38-13', line, 4) : '';
+  const lashes = mk.liner ? '' : e === 'happy' ? L('M-22-20L-32-27M-27-10L-38-13', line, 4) : '';
   const brow = e === 'surprised' ? L('M-76 218Q-58 206-42 216', line, 5) : e === 'smug' ? L('M-84 222Q-62 218-42 232', line, 5) : '';
   const mouth = {
     happy: P('M-18 333Q0 341 18 333 16 358 0 358T-18 333Z', '#b8304f', line, 4) + E(0, 352, 8, 5, '#ff93a8') + L('M-30 325Q-26 337-14 335 0 333 0 318 0 333 14 335 26 337 30 325', mouthC, 4.5),
@@ -596,9 +682,10 @@ function drawFace(cat) {
     surprised: L('M0 316V326', mouthC, 4.5) + E(0, 341, 11, 14, '#a42a48', line, 4),
     smug: L('M0 317V328Q-8 338-18 331M0 328Q12 344 36 322 40 318 38 314', mouthC, 4.5),
   }[e];
-  return mir(`<g opacity=".55">${E(-100, 316, 19, 11, '#ff8fa8')}</g>` + brow) +
-    [-56, 56].map(x => at(x, 268, (x > 0 ? G('scale(-1 1)', `<g class="blink">${lashes + eye}</g>`) : `<g class="blink">${lashes + eye}</g>`))).join('') +
-    mouth + P('M-13 305Q0 299 13 305 12 315 0 320-12 315-13 305Z', '#ff7d9c', '#8b2c48', 3.5) + E(-4, 307, 3.5, 2, '#ffd3de');
+  const scale = art => big === 1 ? art : G(`scale(${big})`, art), oneEye = scale(wear('shadow')) + `<g class="blink">${lashes + eye + scale(wear('liner'))}</g>`;
+  return mir((mk.blush ? at(-102, 318, wear('blush')) : `<g opacity=".55">${E(-100, 316, 19, 11, '#ff8fa8')}</g>`)) +
+    G('translate(0 268)', wear('paint')) + at(-56, 268, oneEye) + G('translate(56 268) scale(-1 1)', oneEye) + mir(brow) +
+    (mk.lips ? wear('lips') : mouth) + P('M-13 305Q0 299 13 305 12 315 0 320-12 315-13 305Z', '#ff7d9c', '#8b2c48', 3.5) + E(-4, 307, 3.5, 2, '#ffd3de');
 }
 /* ---------- 4. Wardrobe ----------
    Each item is { id, name, holidays, colors, patterns, prints, draw(style) }.
@@ -767,7 +854,7 @@ ITEMS.collars = [
   item('rosette', 'Birthday rosette', 'birthday', [['#ff4d97', WHITE], ['#3f7fe0', WHITE], ['#8446c6', '#ffd23f'], [GOLD, RED]], s => band(s.c, s.o) + at(0, 46, P('M-8 10L-26 76-10 68 0 78 4 12ZM8 10L26 76 10 68 0 78-4 12Z', s.c, s.o) + many(12, i => C(Math.cos(i * .5236) * 27, Math.sin(i * .5236) * 27, 10, s.c, s.o, 3)) + C(0, 0, 25, s.b, s.p, 3) + T(0, 11, '★', 30, s.c))),
 ];
 
-/* ===== SHOES: draw one shoe seen from the front. It is used for all four paws. ===== */
+/* ===== SHOES: draw one shoe seen from the front. It goes on both back paws. ===== */
 const sole = (f = '#fff', o = '#8b8196', h = 11) => P(`M-55 ${26 - h}Q0 ${36 - h} 55 ${26 - h}L56 26Q56 34 46 34H-46Q-56 34-56 26Z`, f, o);
 const low = (f, o) => P('M-45-16C-58 2-58 22-50 26H50C58 22 58 2 45-16Q0-38-45-16Z', f, o);
 const boot = (h, f, o) => P(`M-45 ${-h}V-24C-58-4-58 22-50 26H50C58 22 58-4 45-24V${-h}Q0 ${14 - h} -45 ${-h}Z`, f, o);
@@ -1022,7 +1109,7 @@ ITEMS.scenes = [
   scene('party', 'Birthday party', 'birthday', [['#8fdcf0', '#ff8fc0'], ['#ffd0e2', '#8446c6'], ['#fff0a8', '#1fa39a'], ['#d5c4fa', '#f98b2b']], s => R(0, 0, 600, 640, 0, fabric('dots', s.c, lt(s.c, .4))) + floor(640, '#e0ac74') + bunting(30, [RED, '#ffd23f', '#3f9be8', GREEN, '#ff8fc0']) + balloons(70, 300, [[-30, 0, RED], [34, -24, '#ffd23f'], [0, -70, '#3f9be8']]) + balloons(534, 280, [[-30, 0, '#8446c6'], [30, -24, '#a8d82e'], [0, -70, '#ff8fc0']]) + P('M420 560H600V690H440Z', '#fff') + E(510, 560, 100, 18, '#fff', '#e5d5e2', 4) + at(510, 552, P('M-60-70H60V0Q0 16-60 0Z', s.b) + P('M-40-120H40V-70H-40Z', lt(s.b, .4)) + P('M-62-72H62V-52Q46-36 30-52 14-34 0-52-14-34-30-52-46-36-62-52Z', '#fff') + [-24, 0, 24].map(x => R(x - 4, -146, 8, 27, 2, RED) + P(`M${x}-166q9 11 0 18-9-7 0-18Z`, '#ffb52e')).join('')) + gift(80, 684, 1.1, '#3f9be8', WHITE) + gift(146, 712, .75, '#ffd23f', RED) + rug(s.b, '#fff')),
   scene('lanternstreet', 'Lantern street', 'lunar', [['#4a1530', '#e0553a'], ['#1f2350', '#a0509a'], ['#3a1a50', '#f09a4a'], ['#14404a', '#e0a04a']], s => sky(s.c, s.b) + specks(40, 23, 320) + C(300, 170, 150, glow('#ffe9a8', .7)) + C(300, 170, 66, '#fff0bf') + [[0, 1], [600, -1]].map(([x, d]) => G(`translate(${x} 0) scale(${d} 1)`, R(0, 340, 150, 320, 0, '#8a2a30') + P('M-10 350Q110 350 196 300 176 372 150 380H-10Z', '#2f5a52') + P('M-10 500Q110 500 190 456 172 518 150 526H-10Z', '#2f5a52') + R(20, 400, 46, 66, 4, '#ffd978') + R(84, 400, 46, 66, 4, '#ffd978') + L('M43 400V466M20 433H66M107 400V466M84 433H130', '#8a2a30', 5) + R(40, 556, 70, 104, 4, '#5a1a22'))).join('') + L('M0 60Q300 160 600 60M0 190Q300 320 600 190', '#5a1a22', 4) + [[80, 130], [210, 164], [390, 164], [520, 130], [110, 286, 1], [490, 286, 1]].map(([x, y]) => C(x, y, 70, glow('#ffc46b', .6)) + lantern(x, y, 1)).join('') + floor(650, '#b5806a')),
   scene('hanukkahwindow', 'Menorah in the window', 'hanukkah', [['#b8d4f5', '#1f3b78'], ['#e3dcf7', '#3a2a6b'], ['#f3e4c8', '#1f4a5c'], ['#8fb8e8', '#14204f']], s => R(0, 0, 600, 640, 0, stripe(s.c, lt(s.c, .3), 30, 0)) + floor(640, '#b98457') + windowPane(110, 60, 380, 300, R(0, 0, 600, 400, 0, s.b) + specks(50, 31, 380) + C(420, 120, 28, '#fff3c9') + P('M100 340Q300 290 500 340V380H100Z', '#e8f3fc')) + R(80, 366, 440, 24, 6, '#fff', '#b5c4dc') + at(300, 330, C(0, -90, 190, glow('#ffd86b', .55)) + L('M-112-70Q-112 8 0 8T112-70M-84-70Q-84-16 0-16T84-70M-56-70Q-56-38 0-38T56-70M-28-70Q-28-56 0-56T28-70M0-84V30M-50 32H50', GOLD, 9) + [-112, -84, -56, -28, 0, 28, 56, 84, 112].map(x => { const y = x ? -76 : -94; return R(x - 6, y - 34, 12, 36, 2, x ? '#e3f0ff' : '#3f7fe0') + P(`M${x} ${y - 62}q13 17 0 27-13-10 0-27Z`, '#ffb52e'); }).join('')) + L('M0 30Q150 80 300 30T600 30', '#fff', 3) + [40, 110, 190, 270, 350, 430, 500, 566].map((x, i) => davidStar(x, 62 + (i % 2) * 14, 15, i % 2 ? '#3f7fe0' : '#fff', 5)).join('') + dreidel(80, 690, 1.1) + dreidel(528, 712, .85, '#8446c6') + [[470, 742], [500, 760], [130, 760]].map(([x, y]) => E(x, y, 15, 9, GOLD, '#9a6408', 3)).join('') + rug('#5f8fe0', '#fff')),
-  scene('hearts', 'Valentine hearts', 'valentine', [['#ffb3c9', '#f43f62'], ['#e0c9ff', '#8446c6'], ['#ffe0d5', '#ff6f5f'], ['#fff', '#ff8fb5']], s => { const r = dice(19); return sky(lt(s.c, .55), s.c) + many(34, i => at(r() * 600, r() * 620, P(heartD(10 + r() * 30), [s.b, lt(s.b, .4), lt(s.b, .7), '#fff'][i % 4]), 1, r() * 50 - 25)) + at(300, 330, P(heartD(270), '#ffffff88')) + land(650, lt(s.b, .35), 30) + land(706, lt(s.b, .62), -18); }),
+  scene('hearts', 'Valentine hearts', 'valentine', [['#ffb3c9', '#f43f62'], ['#e0c9ff', '#8446c6'], ['#ffe0d5', '#ff6f5f'], ['#ffffff', '#ff8fb5']], s => { const r = dice(19); return sky(lt(s.c, .55), s.c) + many(34, i => at(r() * 600, r() * 620, P(heartD(10 + r() * 30), [s.b, lt(s.b, .4), lt(s.b, .7), '#fff'][i % 4]), 1, r() * 50 - 25)) + at(300, 330, P(heartD(270), '#ffffff88')) + land(650, lt(s.b, .35), 30) + land(706, lt(s.b, .62), -18); }),
   scene('rainbowhill', 'Rainbow hills', 'patrick', [['#9be0fa', '#4cb05a'], ['#ffe0ec', '#6abf5a'], ['#e6dcff', '#3fa36a'], ['#fff3c9', '#7fb83a']], s => sky(s.c, lt(s.c, .6)) + ['#f2464b', '#ff9a30', '#ffdb3d', '#4cc25a', '#3f9df0', '#9357dd'].map((c, i) => L(`M${20 + i * 24} 640A${280 - i * 24} ${400 - i * 24} 0 0 1 ${580 - i * 24} 640`, c, 25)).join('') + cloud(70, 170, .9) + cloud(520, 110, 1) + land(560, lt(s.b, .25), 60) + land(640, s.b, 26) + at(528, 690, C(0, -40, 80, glow('#ffe27a')) + many(8, i => C(-35 + i * 10, -44 - (i % 3) * 11, 13, GOLD, '#9a6408', 2.5)) + P('M-48-34C-74 14-40 34 0 34S74 14 48-34Z', BLACK) + R(-56, -44, 112, 17, 8, '#4a4a58')) + [[60, 690, 25], [130, 740, 19], [420, 760, 17], [30, 770, 20], [210, 690, 13]].map(([x, y, r]) => shamrock(x, y, r, dk(s.b, .18))).join('')),
   scene('eggmeadow', 'Easter egg meadow', 'easter', [['#c4ecff', '#9fdb7f'], ['#ffe3f0', '#b5e08f'], ['#fff5c9', '#8fd69a'], ['#e6dcff', '#a8dc8a']], s => sky(s.c, '#ffffff') + cloud(150, 130, 1) + cloud(450, 90, .9) + sun(330, 70, 32) + land(500, lt(s.b, .45), 80) + land(580, lt(s.b, .2), -50) + at(500, 560, mir(E(-17, -84, 13, 42, '#fff', '#c9b9c9')) + E(0, -10, 44, 52, '#fff', '#c9b9c9') + C(0, -46, 32, '#fff', '#c9b9c9') + mir(C(-11, -50, 4, '#4a2348') + E(-18, -36, 6, 4, '#ffb3cd')) + P('M-5-42H5L0-36Z', '#ff7fae')) + land(660, s.b, 22) + [[60, 670, 1.1, '#ff9cc5'], [130, 730, 1.3, '#8fb8f5'], [38, 764, 1, '#ffe27a'], [460, 720, 1.1, '#c3a6f0'], [546, 752, 1.4, '#ffb26b'], [200, 668, .8, '#a5e0c4'], [400, 674, .8, '#ff9cc5']].map(([x, y, k, c]) => egg(x, y, k, c)).join('') + blooms(14, 14, 676, 792, [WHITE, '#ffd23f'])),
   scene('parade', 'Fourth of July picnic', 'july4', [['#7fcdf5', '#7cc25a'], ['#ffd0a0', '#8fbf5a'], ['#2a3570', '#4a8a5a'], ['#c4e6ff', '#a8cf5a']], s => sky(s.c, lt(s.c, .55)) + cloud(110, 210, .8) + cloud(500, 230, .9) + bunting(24, [RED, WHITE, '#2d55b0'], 46) + [[90, 160, '#e5383b'], [510, 150, '#2d55b0']].map(([x, y, c]) => burst(x, y, 52, c, 12)).join('') + land(540, lt(s.b, .2), 46) + round(70, 580, 1.3, '#4c9a4a') + round(546, 590, 1.2, '#4c9a4a') + land(630, s.b, 20) + P('M120 690H480L580 800H20Z', fabric('plaid', '#ffffff', RED)) + at(72, 714, P('M-34-10H34L26 28H-26Z', '#d9a763', '#7a5527') + L('M-26-10Q0-64 26-10', '#7a5527', 6)) + at(530, 720, P('M-44 0A44 44 0 0 0 44 0Z', '#3fa34d') + P('M-36 0A36 36 0 0 0 36 0Z', '#ff5a5f') + [-18, 0, 18].map(x => C(x, 12, 3, BLACK)).join(''))),
@@ -1094,6 +1181,11 @@ function clean(raw) {
     expression: among(EXPRESSIONS, raw.expression), snow: !!raw.snow,
   };
   for (const k of KEYS) out[k] = cleanSlot(k, raw[k]);
+  out.makeup = {};
+  for (const k of Object.keys(MAKEUP)) {
+    const m = raw.makeup && raw.makeup[k];
+    out.makeup[k] = m && MAKEUP[k].items.some(i => i[0] === m.id) ? { id: m.id, color: HEX.test(m.color) ? m.color : MAKEUP[k].color } : null;
+  }
   return out;
 }
 const dress = (key, id, change) => cleanSlot(key, { ...startStyle(FIND[key].get(id)), ...change });
@@ -1105,13 +1197,14 @@ function prep(it, st, cat) {
   const c = st.color, b = st.color2;
   return { ...st, c, b, o: dk(c), p: dk(b), f: it.patterns ? fabric(st.pattern, c, b) : c, cat: cat.name.trim(), hat: !!cat.hats };
 }
+const hidesFeet = cat => !!(cat.outfits && FIND.outfits.get(cat.outfits.id).noLegs);
 /* Draws one item (or one of its extra layers) at its anchor point. */
 function drawItem(key, st, cat, part = 'draw') {
   const it = st && FIND[key].get(st.id); if (!it || !it[part]) return '';
   const s = prep(it, st, cat);
   if (key === 'shoes') {
-    const art = it.draw(s), legs = cat.outfits && FIND.outfits.get(cat.outfits.id).noLegs;
-    return FEET.slice(legs ? 2 : 0).map(move => G(move, art)).join('');
+    if (hidesFeet(cat)) return '';
+    const art = it.draw(s); return FEET.map(move => G(move, art)).join('');
   }
   const [x, y] = ANCHORS[key];
   return G(`translate(${x} ${y})`, it[part](s));
@@ -1120,7 +1213,7 @@ function drawItem(key, st, cat, part = 'draw') {
 function layers(cat) {
   const fit = cat.outfits && FIND.outfits.get(cat.outfits.id) || {}, mid = art => G('translate(300 0)', art);
   const held = cat.held && FIND.held.get(cat.held.id);
-  const grip = held && held.grip && !cat.shoes ? at(438, 566, [-13, 1, 15].map(x => E(x, 0, 8.5, 12, cat.pattern === 'tuxedo' ? '#ffffff' : cat.fur, dk(cat.fur), 3.5)).join('')) : '';
+  const grip = held && held.grip ? at(438, 566, [-13, 1, 15].map(x => E(x, 0, 8.5, 12, cat.pattern === 'tuxedo' ? '#ffffff' : cat.fur, dk(cat.fur), 3.5)).join('')) : '';
   return {
     scenes: () => cat.scenes ? drawItem('scenes', cat.scenes, cat) : R(0, 0, 600, 800, 0, '#fff4f8'),
     back: () => E(300, 747, 150, 17, 'rgba(50,20,60,.2)') + drawItem('outfits', cat.outfits, cat, 'back'),
@@ -1205,7 +1298,7 @@ function change(edit, { live = false, sound = '', pop = '' } = {}) {
 function travel(from, to) {
   if (before !== null) { past.push(before); before = null; }
   if (!from.length) return;
-  to.push(JSON.stringify(look)); look = clean(JSON.parse(from.pop())); play('back'); drawStage(); drawPanel(true);
+  to.push(JSON.stringify(look)); look = clean(JSON.parse(from.pop())); play('back'); drawStage(); drawTabs(); drawPanel(true);
 }
 
 /* Redraw only the layers that changed, so the tail and snow keep moving smoothly. */
@@ -1238,11 +1331,12 @@ const matches = key => ITEMS[key].filter(i => (!holiday || i.holidays.includes(h
 const holidayName = id => (HOLIDAYS.find(h => h[0] === id) || [])[1];
 
 function drawTabs() {
-  const art = { cat: capture('tabcat', () => G('translate(300 0)', drawHead(look) + drawFace(look))), looks: capture('tablooks', () => star(300, 400, 210, GOLD, '#9a6408', 22) + star(480, 170, 80, '#ff8fb5', '#a53a60', 18)) };
+  const art = { cat: capture('tabcat', () => G('translate(300 0)', drawHead(look) + drawFace(look))), looks: capture('tablooks', () => star(300, 400, 210, GOLD, '#9a6408', 22) + star(480, 170, 80, '#ff8fb5', '#a53a60', 18)),
+    makeup: capture('tabmakeup', () => P('M22 34V16L40 4V34Z', '#f5338c', '#9c1747', 3) + R(18, 34, 26, 16, 2, GOLD, '#9a6408', 3) + R(14, 50, 34, 30, 4, '#56264a', '#2f1129', 3) + C(74, 58, 21, '#ffb3cd', '#b34a78', 3) + C(74, 58, 12, '#ff7fae') + twinkle(72, 20, 11, '#ffc83d')) };
   const icons = { hats: 'wizard', glasses: 'hearts', collars: 'bowtie', outfits: 'tee', shoes: 'hightops', held: 'wand', scenes: 'rainbowhill' };
-  const list = [['cat', 'Cat'], ['looks', 'Looks'], ...CATEGORIES];
+  const list = [['cat', 'Cat'], ['makeup', 'Makeup'], ['looks', 'Looks'], ...CATEGORIES];
   $('tabs').innerHTML = list.map(([k, n]) => `<button type="button" class="tab" role="tab" id="tab-${k}" data-tab="${k}" aria-controls="body" aria-selected="${k === tab}" tabindex="${k === tab ? 0 : -1}">` +
-    (art[k] ? `<svg viewBox="${k === 'cat' ? '130 95 340 305' : '60 80 500 540'}" aria-hidden="true">${art[k]}</svg>` : thumb(k, startStyle(FIND[k].get(icons[k]))).replace('0 0 600 800', '100 300 400 360')) + `${n}</button>`).join('');
+    (art[k] ? `<svg viewBox="${k === 'cat' ? '130 95 340 305' : k === 'makeup' ? '6 0 94 84' : '60 80 500 540'}" aria-hidden="true">${art[k]}</svg>` : thumb(k, startStyle(FIND[k].get(icons[k]))).replace('0 0 600 800', '100 300 400 360')) + `${n}</button>`).join('');
   $('body').setAttribute('aria-labelledby', 'tab-' + tab);
 }
 function drawHolidays() {
@@ -1259,7 +1353,7 @@ function drawPanel(keep = false) {
   $('search').hidden = $('count').hidden = !isItem; $('bar').hidden = !isItem && !holiday;
   if (isItem && keep && box.dataset.tab === tab) updateGrid(active);
   else if (isItem) { drawGrid(); box.dataset.tab = tab; }
-  else { box.innerHTML = tab === 'cat' ? catForm() : lookCards(); box.dataset.tab = tab; }
+  else { box.innerHTML = tab === 'cat' ? catForm() : tab === 'makeup' ? makeupForm() : lookCards(); box.dataset.tab = tab; }
   if (!keep) panel.scrollTop = Math.min(panel.scrollTop, $('tabs').previousElementSibling.offsetHeight);
   /* Keep sideways swipes where they were. */
   if (at0.length) { const now = [...box.querySelectorAll(strips)]; if (now.length === at0.length) now.forEach((e, i) => { if (e.className === at0[i][0] && e.scrollLeft !== at0[i][1]) e.scrollLeft = at0[i][1]; }); }
@@ -1327,6 +1421,7 @@ function styleBox(it, st) {
     (it.prints ? opt('Print', Object.keys(PRINTS).map(k => tile('print', k, PRINTS[k].name, k === 'none' ? L('M-20 20L20-20', '#d9a0b6', 8) : PRINTS[k].draw(), '-56 -56 112 112')).join('')) : '') +
     (textLimit(it) ? opt(it.text === 'number' ? 'Number' : 'Words on the front (8 letters at most)', `<input type="text" data-text="1" maxlength="${textLimit(it)}" ${it.text === 'number' ? 'inputmode="numeric" ' : ''}autocomplete="off" aria-label="${it.text === 'number' ? 'Number' : 'Words on the front'}" value="${esc(st.text)}">`, it.text === 'number' ? 'Number' : 'Words') : ''));
   return `<div class="stylebox" role="group" aria-label="Style it: ${esc(it.name)}"><div class="styletop"><b>Style it</b>${menu}` +
+    (tab === 'shoes' && hidesFeet(look) ? '<span class="note">Hidden by the mermaid tail</span>' : '') +
     (tab === 'outfits' || it.garment ? `<button class="btn sun small" id="shuffle">${PHONE.matches ? 'Shuffle' : 'Shuffle style'}</button>` : '') + `<button class="btn small" id="takeoff">Take off</button></div>${choices}</div>`;
 }
 function catForm() {
@@ -1339,6 +1434,19 @@ function catForm() {
     opt('Expression', EXPRESSIONS.map(([v, n]) => face('expression', v, n)).join('')));
   return `<div class="catform">${menu}${choices}</div>`;
 }
+function makeupForm() {
+  const face = (kind, id, name) => { const c = { ...look, makeup: { ...look.makeup, [kind]: id ? { id, color: look.makeup[kind]?.color || makeupColor(kind, id) } : null } };
+    return button('item', '', `data-makeup="${kind}" data-v="${id}"`, (look.makeup[kind]?.id || '') === id, `<svg viewBox="${kind === 'paint' ? '140 130 320 270' : '150 196 300 200'}" aria-hidden="true">${capture('m' + (pictures++) + '_', () => G('translate(300 0)', drawHead(c) + drawFace(c)))}</svg><span>${name}</span>`); };
+  const [menu, choices] = optMenu('makeup', Object.keys(MAKEUP).map(k => { const m = MAKEUP[k], now = look.makeup[k]?.color;
+    return `<div class="opt" data-opt="${m.name}" role="group" aria-label="${m.name}"><span>${m.name}</span><div class="row">${face(k, '', 'None') + m.items.map(i => face(k, i[0], i[1])).join('')}</div><div class="row">` +
+      MAKEUP_COLORS.map(([n, c]) => swatch(n, [c], `data-makeupcolor="${k}" data-v="${c}"`, c === now)).join('') + customColor(`Custom ${m.name.toLowerCase()} color`, `data-makeuppick="${k}"`, now || m.color) + '</div></div>'; }).join(''));
+  return `<div class="catform makeup">${menu}${choices}</div>`;
+}
+/* Picking a color before a style puts on the first style in that color. */
+const paintOn = (kind, part) => c => {
+  const old = c.makeup[kind], id = part.id || old?.id || MAKEUP[kind].items[0][0];
+  c.makeup = { ...c.makeup, [kind]: { id, color: part.color || old?.color || makeupColor(kind, id) } };
+};
 function holidayCat(id, cat = look) {
   const set = LOOKS[id], out = { ...cat, snow: !!set.snow };
   for (const k of KEYS) out[k] = set[k] ? dress(k, ...set[k]) : null;
@@ -1369,9 +1477,10 @@ function randomize() {
   const odds = { hats: .8, glasses: .5, collars: .6, outfits: .97, shoes: .8, held: .6, scenes: 1 };
   change(c => {
     for (const k of KEYS) c[k] = Math.random() < odds[k] ? shuffled(k, startStyle(pick(ITEMS[k]))) : null;
+    c.makeup = Object.fromEntries(Object.keys(MAKEUP).map(k => [k, Math.random() < (k === 'paint' ? .25 : .4) ? { id: pick(MAKEUP[k].items)[0], color: pick(MAKEUP_COLORS)[1] } : null]));
     if ($('randcat').getAttribute('aria-pressed') === 'true') Object.assign(c, { fur: pick(FURS)[1], pattern: pick(FUR_PATTERNS)[0], eyes: pick(EYES)[1], expression: pick(EXPRESSIONS)[0] });
   }, { sound: 'shuffle', pop: 'all' });
-  if (tab === 'cat') drawTabs();
+  drawTabs();
 }
 
 $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) { play('tap'); openTab(b.dataset.tab, true); } });
@@ -1379,7 +1488,7 @@ $('tabs').addEventListener('keydown', e => {
   const list = [...$('tabs').children].map(b => b.dataset.tab), i = list.indexOf(tab), to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: list.length - 1 }[e.key];
   if (to !== undefined) { e.preventDefault(); openTab(list[(to + list.length) % list.length], true); }
 });
-function setHoliday(id) { holiday = id; if (id && tab === 'cat') { tab = 'looks'; drawTabs(); } drawHolidays(); drawPanel(); }
+function setHoliday(id) { holiday = id; if (id && (tab === 'cat' || tab === 'makeup')) { tab = 'looks'; drawTabs(); } drawHolidays(); drawPanel(); }
 $('holidays').addEventListener('click', e => {
   const b = e.target.closest('[data-holiday]'); if (!b) return;
   play('tap'); const id = b.dataset.holiday, x = $('holidays').scrollLeft; setHoliday(id === holiday ? '' : id);
@@ -1407,6 +1516,8 @@ $('content').addEventListener('click', e => {
   } else if (d.set) change(c => { c[tab] = { ...c[tab], [d.set]: d.v }; }, { sound: 'tap' });
   else if (d.preset) change(c => { const [a, z = a] = FIND[tab].get(c[tab].id).colors[+d.preset]; c[tab] = { ...c[tab], color: a, color2: z }; }, { sound: 'tap' });
   else if (d.cat) { change(c => { c[d.cat] = d.v; }, { sound: 'tap' }); drawTabs(); }
+  else if (d.makeup) { change(d.v ? paintOn(d.makeup, { id: d.v }) : c => { c.makeup = { ...c.makeup, [d.makeup]: null }; }, { sound: d.v ? 'on' : 'off' }); drawTabs(); }
+  else if (d.makeupcolor) { change(paintOn(d.makeupcolor, { color: d.v }), { sound: 'tap' }); drawTabs(); }
   else if (d.look) wearLook(d.look);
   else if (d.tab) openTab(d.tab, true);
   else if (b.id === 'shuffle') change(c => { c[tab] = shuffled(tab, c[tab]); }, { sound: 'shuffle', pop: tab });
@@ -1418,6 +1529,7 @@ function typed(e, live) {
   const t = e.target, d = t.dataset, opts = { live };
   if (d.pick) change(c => { c[tab] = { ...c[tab], [d.pick]: t.value }; }, opts);
   else if (d.catpick) { change(c => { c.fur = t.value; }, opts); if (!live) drawTabs(); }
+  else if (d.makeuppick) { change(paintOn(d.makeuppick, { color: t.value }), opts); if (!live) drawTabs(); }
   else if (d.text) change(c => { const it = FIND[tab].get(c[tab].id), v = cleanText(it, t.value); if (v !== t.value) t.value = v; c[tab] = { ...c[tab], text: v }; }, opts);
   else if (t.id === 'name') { const edit = c => { c.name = [...t.value].slice(0, 14).join(''); }; if (live) change(edit, opts); else { edit(look); if (before !== null) { past.push(before); future.length = 0; before = null; } drawStage(); } }
 }
@@ -1425,7 +1537,7 @@ $('content').addEventListener('input', e => typed(e, true));
 $('content').addEventListener('change', e => typed(e, false));
 /* Arrow keys move around the grid. Enter or Space puts the item on. */
 $('content').addEventListener('keydown', e => {
-  const b = e.target; if (!b.classList.contains('item') || b.dataset.cat) return;
+  const b = e.target; if (!b.classList.contains('item') || b.dataset.cat || b.dataset.makeup) return;
   const all = [...$('content').querySelectorAll('.item')], i = all.indexOf(b), y = b.offsetTop;
   const near = list => list.sort((p, q) => Math.abs(p.offsetLeft - b.offsetLeft) - Math.abs(q.offsetLeft - b.offsetLeft))[0];
   const row = dir => { const ys = all.map(x => x.offsetTop).filter(v => dir > 0 ? v > y : v < y); if (!ys.length) return; const to = dir > 0 ? Math.min(...ys) : Math.max(...ys); return near(all.filter(x => x.offsetTop === to)); };
@@ -1519,14 +1631,17 @@ $('png').addEventListener('click', async () => {
 /* Share code: a short list of values as base64 that is safe in messages and links. */
 function encode(cat) {
   const list = [1, cat.name, cat.fur.slice(1), cat.pattern, cat.eyes.slice(1), cat.expression, cat.snow ? 1 : 0, ...KEYS.map(k => { const s = cat[k]; if (!s) return 0; const a = [s.id, s.color.slice(1), s.color2.slice(1)], it = FIND[k].get(s.id); if (it.patterns || it.text) a.push(s.pattern, s.print, s.text); return a; })];
+  if (Object.values(cat.makeup).some(Boolean)) list.push(Object.values(cat.makeup).map(m => m ? [m.id, m.color.slice(1)] : 0));      // left out when bare, like older codes
   return btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(list)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 function decode(code) {
   const raw = atob(code.replace(/\s+/g, '').replace(/-/g, '+').replace(/_/g, '/'));
   const v = JSON.parse(new TextDecoder().decode(Uint8Array.from(raw, c => c.charCodeAt(0))));
-  if (!Array.isArray(v) || v[0] !== 1 || v.length !== 7 + KEYS.length) throw new Error('Not a cat');
+  if (!Array.isArray(v) || v[0] !== 1 || v.length < 7 + KEYS.length) throw new Error('Not a cat');
   const cat = { name: v[1], fur: '#' + v[2], pattern: v[3], eyes: '#' + v[4], expression: v[5], snow: v[6] === 1 };
   KEYS.forEach((k, i) => { const s = v[7 + i]; cat[k] = Array.isArray(s) ? { id: s[0], color: '#' + s[1], color2: '#' + s[2], pattern: s[3], print: s[4], text: s[5] } : null; });
+  const worn = v[7 + KEYS.length];
+  if (Array.isArray(worn)) cat.makeup = Object.fromEntries(Object.keys(MAKEUP).map((k, i) => [k, Array.isArray(worn[i]) ? { id: worn[i][0], color: '#' + worn[i][1] } : null]));
   return clean(cat);
 }
 $('share').addEventListener('click', () => { play('tap'); $('codeout').value = encode(look); $('codein').value = ''; $('codemsg').textContent = ''; $('sharedlg').showModal(); $('codeout').select(); });
