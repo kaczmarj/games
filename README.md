@@ -20,3 +20,7 @@ On GitHub Pages, the site is served straight from the repository with no build s
 ## Publish on GitHub Pages
 
 In the GitHub repository, go to **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
+
+## License
+
+[MIT](LICENSE)
