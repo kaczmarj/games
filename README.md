@@ -5,6 +5,7 @@ Fun games that run in your browser, with nothing to install.
 ## Games
 
 - [Feed the Fat Cat](feed-the-fat-cat/): slide the cat along the kitchen table, catch the good food and dodge the bad.
+- [Dress the Cat](dress-the-cat/): dress up a cat with hats, outfits, shoes and holiday looks, then save or share it.
 
 ## Play locally
 

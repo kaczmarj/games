@@ -9,6 +9,7 @@ const FILES = [
   'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
   // Add each game's page, cover and other files here.
   'feed-the-fat-cat/', 'feed-the-fat-cat/cover.jpg',
+  'dress-the-cat/', 'dress-the-cat/cover.jpg',
 ];
 
 self.addEventListener('install', e => {
