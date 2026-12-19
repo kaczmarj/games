@@ -106,6 +106,7 @@ const CONFIG = {
   },
 
   lives: 3,
+  maxMisses: 10,                             // dropping this many good foods ends the game (catnip is free)
   combo: { foodsPerStep: 3, max: 5 },        // every 3 foods in a row: x2, x3 ... x5
   power: { magnet: 5, zoomies: 5, zoomSpeed: 1.6, magnetPull: 2.6, magnetRange: 0.75 },
   effects: {
@@ -1326,8 +1327,8 @@ let screen = 'start';                   // start | select | howto | play | pause
 let screenAge = 0;                      // seconds since the screen changed
 const factsSeen = {};
 const game = {
-  time: 0, score: 0, shownScore: 0, scoreText: '0', streak: 0, mult: 1, lives: CONFIG.lives, level: 0, slope: 1, drift: 0,
-  spawnIn: 0, spawned: 0, badRun: 0, powerGap: 0, shake: 0, speedRamp: 1, comboPop: 0, lifePop: 0,
+  time: 0, score: 0, shownScore: 0, scoreText: '0', streak: 0, mult: 1, lives: CONFIG.lives, misses: 0, level: 0, slope: 1, drift: 0,
+  spawnIn: 0, spawned: 0, badRun: 0, powerGap: 0, shake: 0, speedRamp: 1, comboPop: 0, lifePop: 0, missPop: 0,
   fact: '', factTime: 0, hintTime: 0, autoPaused: false, newBest: false, startBest: 0,
 };
 let selected = Math.max(0, CATS.findIndex(c => c.id === store.get('cat', 'tabby')));
@@ -1340,7 +1341,7 @@ function clearField() {
 }
 function startGame() {
   clearField(); resetCat();
-  Object.assign(game, { time: 0, score: 0, shownScore: 0, scoreText: '0', streak: 0, mult: 1, lives: CONFIG.lives, spawnIn: .5, spawned: 0, badRun: 0, powerGap: 6, shake: 0, speedRamp: 1, comboPop: 0, lifePop: 0, factTime: 0, hintTime: 4, newBest: false, startBest: bestOf(coat()) });
+  Object.assign(game, { time: 0, score: 0, shownScore: 0, scoreText: '0', streak: 0, mult: 1, lives: CONFIG.lives, misses: 0, missPop: 0, spawnIn: .5, spawned: 0, badRun: 0, powerGap: 6, shake: 0, speedRamp: 1, comboPop: 0, lifePop: 0, factTime: 0, hintTime: 4, newBest: false, startBest: bestOf(coat()) });
   updateDifficulty();
   if (input.mode === 'mouse') cat.target = input.mouseX;
   setScreen('play');
@@ -1356,9 +1357,16 @@ function breakCombo() {
   if (game.mult > 1) popup('combo lost', cat.x, CONFIG.table.nearY - 84, 24, COL.soft, .8);
   game.streak = 0; game.mult = 1;
 }
-function missFood() { breakCombo(); }
+function missFood(it) {
+  if (screen !== 'play') return;          // the game may have ended earlier in this frame
+  breakCombo();
+  game.misses++; game.missPop = 1;
+  popup('Missed!', clamp(it.x, 60, CONFIG.width - 60), CONFIG.cat.groundY - 30, 25, COL.tomato, .8);
+  if (game.misses >= CONFIG.maxMisses) endGame();
+}
 
 function eat(def) {
+  if (screen !== 'play') return;
   const a = cat.anim, y = CONFIG.cat.groundY - CONFIG.cat.mouthHeight, E = CONFIG.effects;
   burst(cat.x, y, def.golden ? 14 : 9, def.crumb, !!def.power);
   if (def.good) {
@@ -1613,6 +1621,10 @@ function drawHUD(c) {
     c.fillStyle = full ? COL.tomato : just > 0 ? '#8fb84a' : '#e6d5b6';
     drawPaw(c, 332 + i * 44, y + 33, 19 + just * 9);
   }
+  // missed food, turning red when there are only three left
+  const danger = game.misses >= CONFIG.maxMisses - 3;
+  panel(c, 300, y + 78, 152, 38, 16);
+  text(c, 'Missed ' + game.misses + '/' + CONFIG.maxMisses, 376, y + 98, 20 + game.missPop * 4, danger || game.missPop > 0 ? COL.tomato : COL.ink);
   // pause button
   const pb = buttons[0]; if (pb && pb.icon) { pb.y = y; drawButton(c, pb); }
   // active power-ups
@@ -1691,7 +1703,7 @@ function drawHowTo(c) {
   text(c, 'Slows', 362, 588, 21, COL.ink, 'left'); text(c, 'the cat', 362, 612, 21, COL.ink, 'left');
   c.fillStyle = COL.line; c.fillRect(50, 660, 440, 3);
   text(c, input.touchUI ? 'Drag anywhere to move, or tap left / right' : '← → , A / D or mouse to move · P to pause', 270, 692, 20.5, COL.ink);
-  text(c, 'Don’t drop good food, or the combo resets.', 270, 726, 20.5, COL.soft, 'center', 700);
+  text(c, 'Miss ' + CONFIG.maxMisses + ' good foods and the game ends!', 270, 726, 20.5, COL.soft, 'center', 700);
   drawButtons(c);
 }
 function drawPaused(c) {
@@ -1705,10 +1717,12 @@ function drawOver(c) {
   const e = 1 - Math.pow(1 - t, 3);
   c.save(); c.globalAlpha = e; c.translate(0, (1 - e) * 46);
   panel(c, 70, 196, 400, 494, 32);
-  text(c, 'Full belly!', 270, 250, 46, COL.ink, 'center', 900);
+  const hungry = game.misses >= CONFIG.maxMisses;
+  text(c, hungry ? 'Still hungry!' : 'Full belly!', 270, 250, 46, COL.ink, 'center', 900);
   text(c, 'Final score', 270, 302, 22, COL.soft, 'center', 700);
   text(c, game.scoreText, 270, 358, 76, COL.tomato, 'center', 900);
   text(c, game.newBest ? 'New best for ' + coat().name + '!' : coat().name + '’s best: ' + bestOf(coat()), 270, 428, 25, game.newBest ? '#d58b00' : COL.ink);
+  text(c, hungry ? CONFIG.maxMisses + ' good foods got away' : 'Too much toxic food', 270, 464, 21, COL.soft, 'center', 700);
   drawButtons(c); c.restore();
 }
 
@@ -1761,7 +1775,7 @@ function update(dt) {
     if (cat.zoomies > 0 && Math.abs(cat.vx) > 200) burst(cat.x - Math.sign(cat.vx) * 70, CONFIG.cat.groundY - 12, 2, '#e9d5b0', false, 90);
   }
   watchFood(dt); updateEffects(dt);
-  game.shake = Math.max(0, game.shake - dt * 3.4); game.comboPop = Math.max(0, game.comboPop - dt * 4); game.lifePop = Math.max(0, game.lifePop - dt * 2);
+  game.shake = Math.max(0, game.shake - dt * 3.4); game.comboPop = Math.max(0, game.comboPop - dt * 4); game.lifePop = Math.max(0, game.lifePop - dt * 2); game.missPop = Math.max(0, game.missPop - dt * 3);
   game.factTime = Math.max(0, game.factTime - dt); game.hintTime = Math.max(0, game.hintTime - dt);
 }
 
