@@ -2,10 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Browser Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jakub's Games</title>
 <meta name="description" content="A small collection of fun games that run in your browser.">
 <meta name="theme-color" content="#1f5c58">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jakub's Games">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
 <style>
   * { box-sizing: border-box; }
@@ -14,6 +20,8 @@
     background: #1f5c58; color: #fff6e3;
     font: 18px/1.5 ui-rounded, "SF Pro Rounded", "Nunito", "Trebuchet MS", system-ui, sans-serif;
   }
+  /* Keep clear of the notch and home bar in the installed app. */
+  main { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   main { max-width: 720px; margin: 0 auto; }
   h1 { margin: 0; font-size: clamp(36px, 8vw, 56px); line-height: 1.1; font-weight: 900; }
   header p { margin: 10px 0 36px; }
@@ -41,7 +49,7 @@
 <body>
 <main>
   <header>
-    <h1>Browser Games</h1>
+    <h1>Jakub’s Games</h1>
     <p>Fun little games. Nothing to install, just click and play.</p>
   </header>
 
@@ -59,5 +67,11 @@
     </li>
   </ul>
 </main>
+<script>
+  // Makes the whole collection installable and playable offline. Needs https or localhost.
+  if ('serviceWorker' in navigator && window.isSecureContext && location.protocol !== 'file:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
+</script>
 </body>
 </html>

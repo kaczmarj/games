@@ -11,11 +11,20 @@ Fun games that run in your browser, with nothing to install.
 Open `index.html` in a browser.
 On GitHub Pages, the site is served straight from the repository with no build step.
 
+## Install on a phone
+
+The whole collection installs as one app, and the games work offline. Open the site, then:
+
+- **iPhone:** in Safari, tap Share, then **Add to Home Screen**.
+- **Android:** in Chrome, open the menu, then tap **Add to Home screen** or **Install app**.
+
 ## Add a game
 
 1. Create a directory with the game's `index.html` and a 9:16 `cover.jpg`. Use relative paths for any other files.
 2. Copy the `<li>` in the root `index.html` and update its link, cover, title and description.
-3. Add the game to the list above.
+3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline.
+4. Copy the manifest, icon and `apple-mobile-web-app` tags from Feed the Fat Cat's `<head>`. Give the game its own link back to `../`, because the installed app has no back button on iPhone.
+5. Add the game to the list above.
 
 ## Publish on GitHub Pages
 
