@@ -1,0 +1,22 @@
+# Browser Games
+
+Fun games that run in your browser, with nothing to install.
+
+## Games
+
+- [Feed the Fat Cat](feed-the-fat-cat/): slide the cat along the kitchen table, catch the good food and dodge the bad.
+
+## Play locally
+
+Open `index.html` in a browser.
+On GitHub Pages, the site is served straight from the repository with no build step.
+
+## Add a game
+
+1. Create a directory with the game's `index.html` and a 9:16 `cover.jpg`. Use relative paths for any other files.
+2. Copy the `<li>` in the root `index.html` and update its link, cover, title and description.
+3. Add the game to the list above.
+
+## Publish on GitHub Pages
+
+In the GitHub repository, go to **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.

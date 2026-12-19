@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser Games</title>
+<meta name="description" content="A small collection of fun games that run in your browser.">
+<meta name="theme-color" content="#1f5c58">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; padding: 56px 20px;
+    background: #1f5c58; color: #fff6e3;
+    font: 18px/1.5 ui-rounded, "SF Pro Rounded", "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { margin: 0; font-size: clamp(36px, 8vw, 56px); line-height: 1.1; font-weight: 900; }
+  header p { margin: 10px 0 36px; }
+  .games { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
+  .game {
+    display: flex; overflow: hidden; border-radius: 20px;
+    background: #fff6e3; color: #54301c; text-decoration: none;
+    box-shadow: 0 7px 0 #123f3c; transition: transform .15s, box-shadow .15s;
+  }
+  .game:hover { transform: translateY(-3px); box-shadow: 0 10px 0 #123f3c; }
+  .game:active { transform: translateY(4px); box-shadow: 0 3px 0 #123f3c; }
+  .game:focus-visible { outline: 4px solid #ffc83d; outline-offset: 4px; }
+  .game img { width: 38%; max-width: 230px; aspect-ratio: 9 / 16; height: auto; object-fit: cover; flex: none; }
+  .info { padding: 24px; align-self: center; min-width: 0; }
+  h2 { margin: 0 0 8px; font-size: clamp(23px, 5vw, 32px); line-height: 1.15; font-weight: 900; }
+  .info p { margin: 0 0 20px; }
+  .play {
+    display: inline-block; padding: 8px 26px; border-radius: 12px;
+    background: #c93c29; color: #fff; font-weight: 800; box-shadow: 0 4px 0 #8f2818;
+  }
+  @media (max-width: 480px) { body { padding-top: 36px; font-size: 16px; } .info { padding: 16px; } }
+  @media (prefers-reduced-motion: reduce) { .game { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Browser Games</h1>
+    <p>Fun little games. Nothing to install, just click and play.</p>
+  </header>
+
+  <ul class="games">
+    <!-- To add a game, copy this <li> and point it at the new directory. -->
+    <li>
+      <a class="game" href="feed-the-fat-cat/">
+        <img src="feed-the-fat-cat/cover.jpg" alt="" width="540" height="960">
+        <div class="info">
+          <h2>Feed the Fat Cat</h2>
+          <p>Slide the cat along the kitchen table, catch the good food and dodge the bad.</p>
+          <span class="play">Play</span>
+        </div>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
