@@ -12,6 +12,7 @@ const FILES = [
   'feed-the-fat-cat/', 'feed-the-fat-cat/cover.jpg',
   'dress-the-cat/', 'dress-the-cat/cover.jpg',
   'downhill-cats/', 'downhill-cats/cover.jpg',
+  'jump-the-cat/', 'jump-the-cat/cover.jpg',
 ];
 
 // Each file is saved by itself, so a dropped connection doesn't lose the ones that made it.
