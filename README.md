@@ -33,7 +33,7 @@ Updates download in the background when the menu or a game opens with a connecti
 1. Create a directory with the game's `index.html` and a 9:16 `cover.jpg`. Use relative paths for any other files.
 2. Copy the `<li>` in the root `index.html` and update its link, cover, title and description.
 3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline. Don't load fonts, scripts or images from other sites.
-4. Copy the manifest, icon and `apple-mobile-web-app` tags from Feed the Fat Cat's `<head>`. Give the game its own link back to `../`, because the installed app has no back button on iPhone.
+4. Copy the manifest, icon and `apple-mobile-web-app` tags from Feed the Fat Cat's `<head>`. Give the game's home screen an **All games** link back to `../` that always shows, in the browser as well as the installed app.
 5. Add the game to the list above.
 
 ## Publish on GitHub Pages

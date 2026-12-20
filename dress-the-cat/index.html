@@ -237,7 +237,7 @@
     h1 { font-size: 19px; line-height: .95; white-space: normal; }
     header .btn { flex-direction: column; gap: 0; width: 50px; min-height: 44px; padding: 4px 0 3px; border-radius: 14px; font-size: 11px; line-height: 1.15; }
     header .btn::after { content: attr(data-short); }
-    #home { width: auto; padding: 4px 10px; font-size: 13px; } #home:not([hidden]) + h1 { font-size: 0; }
+    #home { width: auto; padding: 4px 10px; font-size: 13px; } #home + h1 { font-size: 0; }
 
     .panel { position: relative; z-index: 2; display: flex; flex-direction: column; overflow: hidden; margin-top: -14px; border-radius: 22px 22px 0 0; padding-bottom: max(4px, env(safe-area-inset-bottom) - 16px); }
     .filters { display: flex; align-items: center; gap: 7px; padding: 7px 0 3px 10px; flex: none; }
@@ -315,7 +315,7 @@
 </head>
 <body>
 <header>
-  <a class="btn" id="home" href="../" hidden>All games</a>
+  <a class="btn" id="home" href="../">All games</a>
   <h1>Dress the Cat</h1>
   <button class="btn pink" id="save" data-short="Save" data-icon="save" aria-label="Save my cat"><span>Save my cat</span></button>
   <button class="btn" id="cats" data-short="My Cats" data-icon="cats" aria-label="My Cats"><span>My Cats</span></button>
@@ -1801,8 +1801,6 @@ function drawMute() { $('mute').innerHTML = icon(muted ? 'quiet' : 'loud'); $('m
 $('mute').addEventListener('click', () => { muted = !muted; store.set('muted', muted); drawMute(); play('tap'); });
 $('randcat').setAttribute('aria-pressed', store.get('randcat', false) === true);
 
-/* An installed app on iPhone has no back button, so offer a way back to the collection. */
-$('home').hidden = !(navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches);
 drawMute(); drawStage(); drawTabs(); drawHolidays(); drawPanel();
 $('tabs').scrollLeft = $('tab-' + tab).offsetLeft - $('tabs').clientWidth / 2 + 30;
 

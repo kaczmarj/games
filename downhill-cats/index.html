@@ -142,7 +142,7 @@
         <div class="levels" id="levels" role="radiogroup" aria-label="Difficulty"></div>
         <button class="go" id="play" data-px="PLAY" data-k="4"></button>
         <p class="how" id="how"></p>
-        <div class="links" id="homeRow" hidden><a class="btn" href="../">All games</a></div>
+        <div class="links"><a class="btn" href="../">All games</a></div>
       </div>
     </section>
 
@@ -1544,7 +1544,6 @@ const UI = {
     this.px($('jump'), 'JUMP', 2); $('jump').prepend(this.pix(['.....x.....', '....xxx....', '...xxxxx...', '..xxxxxxx..', '.xxxxxxxxx.', '....xxx....', '....xxx....', '....xxx....']));
     const tip = (c, t) => { const e = document.createElement('span'); e.className = c; e.textContent = t; return e; };
     $('how').replaceChildren(tip('short', this.touch ? 'Hold left or right to steer. Tap JUMP to hop.' : 'Grab fish. Hit ramps. Outrun the rat.'), tip('long', this.touch ? 'Hold left or right to steer. Tap JUMP or flick up to hop. Grab fish, hit ramps, outrun the rat.' : 'Steer with ← → or A D. Space jumps, and jumps again to spin. Grab fish, hit ramps, outrun the rat.'));
-    $('homeRow').hidden = !(navigator.standalone === true || matchMedia('(display-mode: standalone)').matches);
     $('levels').replaceChildren(...LEVELS.map(l => {
       const b = document.createElement('button'); b.textContent = l.name; b.setAttribute('role', 'radio');
       b.addEventListener('click', e => { this.setLevel(l); Sound.trick(); if (e.detail) b.blur(); });      // after a click, Space still means play
