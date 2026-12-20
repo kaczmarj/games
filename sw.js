@@ -11,6 +11,7 @@ const FILES = [
   // Add each game's page, cover and other files here.
   'feed-the-fat-cat/', 'feed-the-fat-cat/cover.jpg',
   'dress-the-cat/', 'dress-the-cat/cover.jpg',
+  'downhill-cats/', 'downhill-cats/cover.jpg',
 ];
 
 // Each file is saved by itself, so a dropped connection doesn't lose the ones that made it.
