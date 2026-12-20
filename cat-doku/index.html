@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cat-doku</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Sudoku with whiskers: cute cat-themed puzzles in four levels, with notes, checks and offline saves.">
+<meta name="theme-color" content="#ffe6da">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jakub's Games">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M12 44 L18 4 L46 26Z M88 44 L82 4 L54 26Z' fill='%23f4a259'/><ellipse cx='50' cy='60' rx='42' ry='34' fill='%23f4a259'/><ellipse cx='35' cy='56' rx='5.5' ry='7.5' fill='%233b2416'/><ellipse cx='65' cy='56' rx='5.5' ry='7.5' fill='%233b2416'/><path d='M44 67h12l-6 7z' fill='%23e86a7a'/></svg>">
+<style>
+  :root {
+    --bg: #ffe6da; --paper: #fffaf3; --cream: #fff2e4; --ink: #5a3522; --soft: #9b7461;
+    --line: #c98d6d; --thin: #ecd0bb; --coral: #ef6f5e; --coral-dark: #c4513f; --sun: #ffc96b;
+    --teal: #2a7f80; --green: #3c9a5f; --red: #d6443f; --pink: #ff9aa8;
+    --face: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", "Trebuchet MS", system-ui, sans-serif;
+    --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px);
+    --sl: env(safe-area-inset-left, 0px); --sr: env(safe-area-inset-right, 0px);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none;
+    -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    position: fixed; inset: 0; font-family: var(--face); color: var(--ink);
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23f7cdb9' opacity='.55'%3E%3Cg transform='translate(18 20) rotate(-18)'%3E%3Cellipse cx='12' cy='16' rx='5.5' ry='4.6'/%3E%3Cellipse cx='5.5' cy='10' rx='2.3' ry='3'/%3E%3Cellipse cx='9.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='14.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='18.5' cy='10' rx='2.3' ry='3'/%3E%3C/g%3E%3Cg transform='translate(76 74) rotate(22)'%3E%3Cellipse cx='12' cy='16' rx='5.5' ry='4.6'/%3E%3Cellipse cx='5.5' cy='10' rx='2.3' ry='3'/%3E%3Cellipse cx='9.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='14.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='18.5' cy='10' rx='2.3' ry='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  [hidden] { display: none !important; }
+  button, a.btn { font-family: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+  svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  .screen {
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+    padding: calc(var(--st) + 10px) calc(var(--sr) + 10px) calc(var(--sb) + 10px) calc(var(--sl) + 10px);
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 8px 18px;
+    border: 0; border-radius: 16px; background: var(--paper); color: var(--ink); text-decoration: none;
+    font-size: 17px; font-weight: 800; box-shadow: 0 4px 0 var(--thin), 0 5px 14px rgba(150,80,50,.12);
+    transition: transform .08s, box-shadow .08s;
+  }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
+  .btn.main { background: var(--coral); color: #fff; box-shadow: 0 4px 0 var(--coral-dark), 0 6px 16px rgba(239,111,94,.3); }
+  .btn.main:active { box-shadow: 0 1px 0 var(--coral-dark); }
+  .btn.wide { width: 100%; }
+  .row { display: flex; gap: 10px; width: 100%; }
+  .row > * { flex: 1 1 0; }
+
+  /* ---------- Home ---------- */
+  #home { overflow-y: auto; -webkit-overflow-scrolling: touch; padding-top: calc(var(--st) + 18px); }
+  #home > div { width: 100%; max-width: 460px; display: flex; flex-direction: column; align-items: center; }
+  .logo { display: flex; flex-direction: column; align-items: center; margin-bottom: 6px; }
+  .logo .cat { width: 150px; height: 107px; }
+  h1 { margin: -6px 0 0; font-size: 54px; line-height: 1; font-weight: 900; letter-spacing: -.01em; position: relative; z-index: 1; }
+  h1 span { display: inline-block; text-shadow: 0 4px 0 #fff, 0 6px 0 var(--thin); }
+  h1 span:nth-child(1) { color: var(--coral); transform: rotate(-6deg); }
+  h1 span:nth-child(2) { color: #f39a4a; transform: translateY(-3px) rotate(4deg); }
+  h1 span:nth-child(3) { color: var(--teal); transform: rotate(-3deg); }
+  h1 span:nth-child(4) { color: var(--soft); }
+  h1 span:nth-child(5) { color: #d56a9a; transform: rotate(5deg); }
+  h1 span:nth-child(6) { color: #8a63c9; transform: translateY(-2px) rotate(-4deg); }
+  h1 span:nth-child(7) { color: var(--green); transform: rotate(6deg); }
+  .tagline { margin: 10px 0 16px; font-size: 17px; font-weight: 700; color: var(--soft); }
+  #levels { display: grid; gap: 12px; width: 100%; }
+  .level {
+    position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 14px;
+    padding: 14px 16px; border-radius: 22px; background: var(--paper);
+    box-shadow: 0 5px 0 var(--thin), 0 8px 20px rgba(150,80,50,.1);
+  }
+  .level .badge {
+    grid-row: span 2; width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center;
+    font-size: 34px; line-height: 1; background: var(--c, #ffe1cf);
+  }
+  .level h2 { margin: 0; font-size: 21px; line-height: 1.1; font-weight: 900; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .level h2 small { font-size: 13px; font-weight: 800; color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
+  .level .meta { font-size: 14px; font-weight: 700; color: var(--soft); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .paws { display: inline-flex; gap: 1px; color: var(--coral); }
+  .paws svg { width: 15px; height: 15px; fill: currentColor; }
+  .paws .off { color: var(--thin); }
+  .level .row { grid-column: 1 / -1; margin-top: 8px; }
+  .level .btn { min-height: 46px; font-size: 16px; padding: 6px 10px; }
+  .level .btn small { font-weight: 700; opacity: .85; font-variant-numeric: tabular-nums; }
+  .home-foot { margin: 18px 0 8px; }
+
+  /* ---------- Game ---------- */
+  #play { --size: min(calc(100vw - 20px - var(--sl) - var(--sr)), calc(100vh - 330px - var(--st) - var(--sb)), 540px); }
+  @supports (height: 100dvh) {
+    #play { --size: min(calc(100vw - 20px - var(--sl) - var(--sr)), calc(100dvh - 330px - var(--st) - var(--sb)), 540px); }
+  }
+  #play { justify-content: center; gap: 0; }
+  #play > * { width: max(var(--size), min(100%, 340px)); }
+  .bar { display: flex; align-items: center; gap: 8px; flex: none; }
+  .bar .btn { min-height: 44px; padding: 6px 12px; font-size: 15px; }
+  .bar .title { flex: 1; min-width: 0; text-align: center; line-height: 1.1; }
+  .bar .title b { display: block; font-size: 18px; font-weight: 900; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar .title span { font-size: 13px; font-weight: 800; color: var(--soft); font-variant-numeric: tabular-nums; }
+  #timer { letter-spacing: .02em; }
+
+  .stage { position: relative; flex: none; display: flex; justify-content: center; margin-top: calc(var(--size) * .2 + 6px); }
+  #mascot {
+    position: absolute; right: 5%; bottom: 100%; width: calc(var(--size) * .27); max-width: 140px; z-index: 3;
+    transform: translateY(9%); cursor: pointer; transform-origin: 50% 100%;
+  }
+  #mascot.bounce { animation: bounce .5s cubic-bezier(.3,1.6,.5,1); }
+  #mascot.shake { animation: shake .45s; }
+  @keyframes bounce { 30% { transform: translateY(-4%) scale(1.05, .96); } 60% { transform: translateY(-10%); } }
+  @keyframes shake { 20%, 60% { transform: translateY(9%) rotate(-5deg); } 40%, 80% { transform: translateY(9%) rotate(5deg); } }
+  .bubble {
+    position: absolute; bottom: calc(100% + 4px); right: calc(5% + min(var(--size) * .27, 140px) + 6px); z-index: 4;
+    max-width: min(60%, 300px); padding: 9px 14px; border-radius: 18px 18px 4px 18px;
+    background: #fff; color: var(--ink); font-size: 15px; font-weight: 800; line-height: 1.25;
+    box-shadow: 0 3px 0 var(--thin), 0 6px 16px rgba(150,80,50,.15);
+    opacity: 0; transform: translateY(6px) scale(.95); transform-origin: 100% 100%; transition: opacity .18s, transform .18s;
+    pointer-events: none;
+  }
+  .bubble.show { opacity: 1; transform: none; }
+  .bubble.good { background: #e3f6e8; color: #23683b; }
+  .bubble.bad { background: #ffe4e1; color: #a5302b; }
+
+  .cat .eh, .cat .ew, .cat .es, .cat .mo { display: none; }
+  .cat.happy .eo, .cat.shock .eo, .cat.sleep .eo { display: none; }
+  .cat.happy .eh, .cat.shock .ew, .cat.sleep .es, .cat.shock .mo { display: inline; }
+  .cat.shock .mn { display: none; }
+  .cat .eo { animation: blink 5s infinite; transform-origin: 50% 56%; transform-box: view-box; }
+  .cat .tail { animation: swish 3s ease-in-out infinite; transform-origin: 120px 86px; transform-box: view-box; }
+  @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+  @keyframes swish { 50% { transform: rotate(14deg); } }
+
+  #board {
+    position: relative; width: var(--size); height: var(--size); padding: calc(var(--size) * .009);
+    display: grid; grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr)); gap: calc(var(--size) * .009);
+    background: var(--line); border-radius: calc(var(--size) * .045);
+    box-shadow: 0 6px 0 #b0745a, 0 12px 30px rgba(150,80,50,.22);
+  }
+  .box { display: grid; grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr)); gap: 1.5px; background: var(--thin); border-radius: calc(var(--size) * .022); overflow: hidden; }
+  .cell {
+    position: relative; display: grid; place-items: center; border: 0; padding: 0; margin: 0; min-width: 0; min-height: 0;
+    background: var(--paper); color: var(--teal); font-size: calc(var(--size) * .064); font-weight: 750; line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .box:nth-child(even) .cell { background: var(--cream); }
+  .box .cell.peer { background: #fbe4d2; }
+  .box .cell.same { background: #ffd8b5; }
+  .box .cell.sel { background: var(--sun); }
+  .cell.given { color: var(--ink); font-weight: 900; }
+  .cell.clash .v { color: var(--red); }
+  .box .cell.clash { background-image: radial-gradient(circle, rgba(214,68,63,.16) 0 60%, transparent 62%); }
+  .cell.ok .v { color: var(--green); }
+  .cell.ok::after, .cell.wrong::after {
+    content: ""; position: absolute; right: 7%; top: 7%; width: 26%; height: 26%; border-radius: 50%;
+  }
+  .cell.ok::after { background: var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat; }
+  .cell.wrong::after { background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E") center/70% no-repeat; }
+  .cell.wrong .v { color: var(--red); }
+  .cell .v { display: block; }
+  .faces .cell:not(.given) .v.face, .faces .cell .v.face { font-size: .82em; }
+  .cell.pop .v { animation: pop .25s cubic-bezier(.3,1.8,.5,1); }
+  @keyframes pop { from { transform: scale(.4); } }
+  .notes { position: absolute; inset: 4%; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); }
+  .notes span { display: grid; place-items: center; font-size: calc(var(--size) * .028); font-weight: 800; color: var(--soft); border-radius: 50%; }
+  .notes span.hl { background: var(--coral); color: #fff; }
+  .solved .cell { animation: wave .6s both; }
+  @keyframes wave { 40% { transform: scale(.85); background: var(--sun); } }
+
+  .tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 18px; flex: none; }
+  .tool {
+    position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-height: 56px; padding: 6px 2px; border: 0; border-radius: 16px; background: var(--paper);
+    font-size: 13px; font-weight: 800; box-shadow: 0 4px 0 var(--thin);
+  }
+  .tool:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
+  .tool .flag {
+    position: absolute; top: -7px; right: 6px; padding: 1px 7px; border-radius: 10px; font-size: 11px; font-weight: 900;
+    background: var(--thin); color: var(--soft);
+  }
+  .tool.on { background: var(--teal); color: #fff; box-shadow: 0 4px 0 #1b5a5b; }
+  .tool.on .flag { background: var(--sun); color: var(--ink); }
+  #checkBtn { background: #e3f6e8; color: #23683b; box-shadow: 0 4px 0 #b9e2c5; }
+
+  .pad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 5px; margin-top: 12px; flex: none; }
+  .pad button {
+    position: relative; min-width: 0; height: clamp(52px, calc(var(--size) * .15), 66px); padding: 0; border: 0; border-radius: 14px;
+    background: #fff; color: var(--ink); font-size: clamp(24px, calc(var(--size) * .075), 34px); font-weight: 900;
+    box-shadow: 0 4px 0 var(--thin); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1;
+  }
+  .pad button:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
+  .pad button small { position: absolute; top: 3px; right: 5px; font-size: 10px; font-weight: 800; color: var(--soft); }
+  .pad button i { font-style: normal; font-size: .5em; font-weight: 800; color: var(--soft); margin-top: 2px; }
+  .faces .pad button { font-size: clamp(21px, calc(var(--size) * .06), 30px); }
+  .pad.notes-on button { color: var(--teal); background: #eef8f7; box-shadow: 0 4px 0 #c4e3e1; }
+  .pad button.done { opacity: .35; }
+
+  /* ---------- Sheets ---------- */
+  .sheet { justify-content: center; background: rgba(90,53,34,.42); z-index: 10; backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+  .card {
+    width: 100%; max-width: 380px; max-height: 100%; overflow-y: auto; padding: 24px 22px 22px; border-radius: 28px;
+    background: var(--paper); text-align: center; box-shadow: 0 8px 0 var(--thin), 0 20px 50px rgba(90,53,34,.3);
+    animation: up .3s cubic-bezier(.2,1.4,.5,1) both;
+  }
+  @keyframes up { from { transform: translateY(30px) scale(.94); opacity: 0; } }
+  .card h2 { margin: 0 0 6px; font-size: 28px; font-weight: 900; }
+  .card p { margin: 0 0 16px; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--soft); }
+  .card .btn { margin-top: 10px; }
+  .card .cat { width: 120px; height: 86px; margin: -4px auto 2px; display: block; }
+  .switch {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; margin-top: 10px;
+    padding: 10px 14px; border: 0; border-radius: 14px; background: var(--cream); font-size: 15px; font-weight: 800; text-align: left;
+  }
+  .switch i { flex: none; position: relative; width: 46px; height: 28px; border-radius: 14px; background: var(--thin); transition: background .15s; }
+  .switch i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .15s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+  .switch[aria-checked="true"] i { background: var(--teal); }
+  .switch[aria-checked="true"] i::after { transform: translateX(18px); }
+  .rule { height: 2px; margin: 14px 0 4px; background: var(--cream); border: 0; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 6px 0 14px; }
+  .stats div { padding: 10px 4px; border-radius: 14px; background: var(--cream); font-size: 12px; font-weight: 800; color: var(--soft); text-transform: uppercase; letter-spacing: .04em; }
+  .stats b { display: block; font-size: 22px; color: var(--ink); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+  .stats .new b { color: var(--coral); }
+  .help { text-align: left; margin: 0 0 6px; padding: 0; list-style: none; }
+  .help li { display: flex; gap: 10px; margin: 0 0 12px; font-size: 15px; font-weight: 600; line-height: 1.4; }
+  .help li > b:first-child { flex: none; width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; background: var(--cream); font-size: 18px; }
+
+  #loading .yarn {
+    width: 72px; height: 72px; margin: 6px auto 12px; border-radius: 50%; animation: roll 1s linear infinite;
+    background: repeating-linear-gradient(35deg, #ef6f5e 0 6px, #f59585 6px 10px);
+    box-shadow: inset -8px -8px 0 rgba(0,0,0,.08);
+  }
+  @keyframes roll { to { transform: rotate(360deg); } }
+
+  .confetti { position: fixed; inset: 0; pointer-events: none; z-index: 20; overflow: hidden; }
+  .confetti svg { position: absolute; top: -40px; width: 26px; height: 26px; animation: fall var(--t) linear var(--d) both; }
+  @keyframes fall { to { transform: translate(var(--x), 115vh) rotate(var(--r)); } }
+
+  @media (max-height: 640px) {
+    #play { --size: min(calc(100vw - 20px - var(--sl) - var(--sr)), calc(100vh - 290px - var(--st) - var(--sb)), 540px); }
+    @supports (height: 100dvh) { #play { --size: min(calc(100vw - 20px - var(--sl) - var(--sr)), calc(100dvh - 290px - var(--st) - var(--sb)), 540px); } }
+    .tools { margin-top: 14px; } .tool { min-height: 48px; font-size: 12px; } .tool svg.i { width: 20px; height: 20px; }
+    .pad { margin-top: 8px; } .pad button { height: 48px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16.2" rx="5.6" ry="4.7"/><ellipse cx="4.8" cy="10" rx="2.4" ry="3.1"/><ellipse cx="9.3" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="14.7" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="19.2" cy="10" rx="2.4" ry="3.1"/></symbol>
+</svg>
+
+<!-- ============ Home ============ -->
+<section id="home" class="screen">
+  <div>
+    <div class="logo">
+      <svg class="cat" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <h1 aria-label="Cat-doku"><span>C</span><span>a</span><span>t</span><span>-</span><span>d</span><span>o</span><span>k</span><span>u</span></h1>
+    </div>
+    <p class="tagline">Sudoku, with whiskers.</p>
+    <div id="levels"></div>
+    <div class="row home-foot">
+      <button class="btn" type="button" id="helpBtn">How to play</button>
+      <a class="btn" href="../">All games</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Game ============ -->
+<section id="play" class="screen" hidden>
+  <div class="bar">
+    <button class="btn" type="button" id="menuBtn" aria-label="Back to levels">
+      <svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="title"><b id="levelName"></b><span><span id="levelLabel"></span> · <span id="timer">0:00</span></span></div>
+    <button class="btn" type="button" id="pauseBtn" aria-label="Pause and settings">
+      <svg class="i" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg>
+    </button>
+  </div>
+
+  <div class="stage">
+    <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
+    <svg id="mascot" class="cat" viewBox="0 0 140 100" role="button" aria-label="Pet the cat" tabindex="-1"></svg>
+    <div id="board" role="grid" aria-label="Sudoku board"></div>
+  </div>
+
+  <div class="tools">
+    <button class="tool" type="button" id="undoBtn"><svg class="i" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 010 11H11"/></svg>Undo</button>
+    <button class="tool" type="button" id="eraseBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 20H9L4 15a2 2 0 010-2.8l8.4-8.4a2 2 0 012.8 0l4.4 4.4a2 2 0 010 2.8L11 19"/><path d="M8.5 9.5l6 6"/></svg>Erase</button>
+    <button class="tool" type="button" id="notesBtn" aria-pressed="false"><span class="flag">OFF</span><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1-5L15.5 4.5a2.1 2.1 0 013 3L8 18z"/><path d="M13.5 6.5l3 3"/></svg>Notes</button>
+    <button class="tool" type="button" id="checkBtn"><svg class="i" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/><path d="M7.8 10.8l2 2 3.6-4"/></svg>Check</button>
+  </div>
+  <div class="pad" id="pad"></div>
+</section>
+
+<!-- ============ Sheets ============ -->
+<section id="pause" class="screen sheet" role="dialog" aria-labelledby="pauseHead" hidden>
+  <div class="card">
+    <svg class="cat sleep" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <h2 id="pauseHead">Cat nap</h2>
+    <p>The clock is paused. Your game is saved on this device.</p>
+    <button class="btn main wide" type="button" id="resumeBtn">Keep playing</button>
+    <button class="switch" type="button" role="switch" data-setting="faces" aria-checked="false">Show cat faces instead of numbers <i></i></button>
+    <button class="switch" type="button" role="switch" data-setting="clashes" aria-checked="true">Show numbers that clash in red <i></i></button>
+    <button class="switch" type="button" role="switch" data-setting="tidy" aria-checked="true">Clear notes when a number is placed <i></i></button>
+    <hr class="rule">
+    <button class="btn wide" type="button" id="fillNotesBtn">Pencil in every possible note</button>
+    <div class="row">
+      <button class="btn" type="button" id="restartBtn">Restart</button>
+      <button class="btn" type="button" id="levelsBtn">Levels</button>
+    </div>
+  </div>
+</section>
+
+<section id="win" class="screen sheet" role="dialog" aria-labelledby="winHead" hidden>
+  <div class="card">
+    <svg class="cat happy" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <h2 id="winHead">Purr-fect!</h2>
+    <p id="winText"></p>
+    <div class="stats">
+      <div id="winTimeBox">Time<b id="winTime"></b></div>
+      <div>Best<b id="winBest"></b></div>
+      <div>Checks<b id="winChecks"></b></div>
+    </div>
+    <button class="btn main wide" type="button" id="againBtn">New puzzle</button>
+    <button class="btn wide" type="button" id="winLevelsBtn">Levels</button>
+  </div>
+</section>
+
+<section id="confirm" class="screen sheet" role="dialog" aria-labelledby="confirmHead" hidden>
+  <div class="card">
+    <svg class="cat shock" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <h2 id="confirmHead"></h2>
+    <p id="confirmText"></p>
+    <div class="row">
+      <button class="btn" type="button" id="confirmNo">Never mind</button>
+      <button class="btn main" type="button" id="confirmYes"></button>
+    </div>
+  </div>
+</section>
+
+<section id="help" class="screen sheet" role="dialog" aria-labelledby="helpHead" hidden>
+  <div class="card">
+    <h2 id="helpHead">How to play</h2>
+    <ul class="help">
+      <li><b>🐾</b><span>Fill every row, column and 3×3 box with the numbers 1 to 9, using each number once.</span></li>
+      <li><b>👆</b><span>Tap a square, then tap a number. Tap the same number again to take it out.</span></li>
+      <li><b>✏️</b><span>Turn on <b>Notes</b> to jot down small numbers that might fit. Tap a note again to remove it.</span></li>
+      <li><b>🔍</b><span>Not sure? Tap a square and press <b>Check</b>. The cat tells you if that one number is right.</span></li>
+      <li><b>💾</b><span>Every level saves on its own, right on this device. No internet needed.</span></li>
+      <li><b>⌨️</b><span>On a keyboard: arrows move, 1–9 type, N switches notes, C checks, Backspace erases.</span></li>
+    </ul>
+    <button class="btn main wide" type="button" id="helpDone">Got it</button>
+  </div>
+</section>
+
+<section id="loading" class="screen sheet" role="dialog" aria-label="Making a puzzle" hidden>
+  <div class="card">
+    <div class="yarn"></div>
+    <h2>Untangling yarn…</h2>
+    <p>Making a fresh puzzle with exactly one answer.</p>
+  </div>
+</section>
+
+<script>
+'use strict';
+// ===== ENGINE START =====
+// Sudoku engine: no DOM here, so it can be tested on its own.
+// A grid is an array of 81 numbers, 0 for an empty square.
+const Engine = (() => {
+  const ALL = 0x1ff;
+  const R = [], C = [], B = [], UNITS = [], PEERS = [];
+  for (let i = 0; i < 81; i++) { R[i] = (i / 9) | 0; C[i] = i % 9; B[i] = ((R[i] / 3) | 0) * 3 + ((C[i] / 3) | 0); }
+  for (let u = 0; u < 27; u++) UNITS.push([]);
+  for (let i = 0; i < 81; i++) { UNITS[R[i]].push(i); UNITS[9 + C[i]].push(i); UNITS[18 + B[i]].push(i); }
+  for (let i = 0; i < 81; i++) {
+    const s = new Set([...UNITS[R[i]], ...UNITS[9 + C[i]], ...UNITS[18 + B[i]]]);
+    s.delete(i); PEERS.push([...s]);
+  }
+  const POP = new Uint8Array(512), ONE = new Int8Array(512);   // bit count; the digit of a one-bit mask
+  for (let m = 0; m < 512; m++) { let n = 0; for (let d = 0; d < 9; d++) if (m >> d & 1) n++; POP[m] = n; }
+  for (let d = 1; d <= 9; d++) ONE[1 << (d - 1)] = d;
+  const bit = d => 1 << (d - 1);
+  const digits = m => { const out = []; for (let d = 1; d <= 9; d++) if (m & bit(d)) out.push(d); return out; };
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  // Backtracking search. Counts solutions up to `limit` and keeps the first one.
+  function solve(grid, limit = 2, random = false) {
+    const g = grid.slice(), rows = new Int32Array(9), cols = new Int32Array(9), boxs = new Int32Array(9);
+    for (let i = 0; i < 81; i++) {
+      const d = g[i]; if (!d) continue;
+      const b = bit(d);
+      if ((rows[R[i]] | cols[C[i]] | boxs[B[i]]) & b) return { count: 0, solution: null };  // givens clash
+      rows[R[i]] |= b; cols[C[i]] |= b; boxs[B[i]] |= b;
+    }
+    const ctx = { count: 0, solution: null };
+    (function search() {
+      let best = -1, bestMask = 0, bestN = 10;
+      for (let i = 0; i < 81; i++) {
+        if (g[i]) continue;
+        const m = ALL & ~(rows[R[i]] | cols[C[i]] | boxs[B[i]]), n = POP[m];
+        if (n < bestN) { best = i; bestMask = m; bestN = n; if (n < 2) break; }
+      }
+      if (best < 0) { if (!ctx.solution) ctx.solution = g.slice(); return ++ctx.count >= limit; }
+      if (!bestN) return false;
+      const ds = digits(bestMask); if (random) shuffle(ds);
+      for (const d of ds) {
+        const b = bit(d);
+        g[best] = d; rows[R[best]] |= b; cols[C[best]] |= b; boxs[B[best]] |= b;
+        const stop = search();
+        g[best] = 0; rows[R[best]] &= ~b; cols[C[best]] &= ~b; boxs[B[best]] &= ~b;
+        if (stop) return true;
+      }
+      return false;
+    })();
+    return ctx;
+  }
+  const countSolutions = (grid, limit = 2) => solve(grid, limit).count;
+
+  // Solves like a person would, to measure how hard a puzzle is.
+  //   1: only singles (a square with one option, or a number with one home in a row, column or box)
+  //   2: also needs locked candidates, naked pairs and triples, or hidden pairs
+  //   3: needs something harder than that
+  function grade(puzzle) {
+    const v = puzzle.slice(), cand = new Int32Array(81);
+    for (let i = 0; i < 81; i++) if (!v[i]) {
+      let m = ALL; for (const p of PEERS[i]) if (v[p]) m &= ~bit(v[p]); cand[i] = m;
+    }
+    let left = v.filter(x => !x).length, used = 1;
+    const place = (i, d) => { v[i] = d; cand[i] = 0; left--; const b = bit(d); for (const p of PEERS[i]) cand[p] &= ~b; };
+    const singles = () => {
+      for (let i = 0; i < 81; i++) if (!v[i]) {
+        if (!cand[i]) return -1;
+        if (POP[cand[i]] === 1) { place(i, ONE[cand[i]]); return 1; }
+      }
+      for (const unit of UNITS) for (let d = 1; d <= 9; d++) {
+        const b = bit(d); let spot = -1, n = 0, placed = false;
+        for (const i of unit) { if (v[i] === d) { placed = true; break; } if (cand[i] & b) { spot = i; n++; } }
+        if (placed) continue;
+        if (!n) return -1;
+        if (n === 1) { place(spot, d); return 1; }
+      }
+      return 0;
+    };
+    const strip = (cells, mask) => {   // removes mask from cells, says whether anything changed
+      let changed = false;
+      for (const i of cells) if (!v[i] && cand[i] & mask) { cand[i] &= ~mask; changed = true; }
+      return changed;
+    };
+    const advanced = () => {
+      // Locked candidates: a number confined to one line inside a box, or one box inside a line.
+      for (let u = 0; u < 27; u++) for (let d = 1; d <= 9; d++) {
+        const b = bit(d), spots = UNITS[u].filter(i => !v[i] && cand[i] & b);
+        if (spots.length < 2) continue;
+        const others = [];
+        if (u >= 18) {
+          if (spots.every(i => R[i] === R[spots[0]])) others.push(UNITS[R[spots[0]]]);
+          if (spots.every(i => C[i] === C[spots[0]])) others.push(UNITS[9 + C[spots[0]]]);
+        } else if (spots.every(i => B[i] === B[spots[0]])) others.push(UNITS[18 + B[spots[0]]]);
+        for (const unit of others) if (strip(unit.filter(i => !spots.includes(i)), b)) return true;
+      }
+      for (const unit of UNITS) {
+        const open = unit.filter(i => !v[i]);
+        // Naked pairs and triples: n squares that share only n options.
+        for (const size of [2, 3]) {
+          const small = open.filter(i => POP[cand[i]] <= size);
+          const pick = (start, chosen, mask) => {
+            if (POP[mask] > size) return false;
+            if (chosen.length === size) return POP[mask] === size && strip(open.filter(i => !chosen.includes(i)), mask);
+            for (let k = start; k < small.length; k++) if (pick(k + 1, [...chosen, small[k]], mask | cand[small[k]])) return true;
+            return false;
+          };
+          if (pick(0, [], 0)) return true;
+        }
+        // Hidden pairs: two numbers that can only go in the same two squares.
+        const where = [];
+        for (let d = 1; d <= 9; d++) where[d] = open.filter(i => cand[i] & bit(d));
+        for (let a = 1; a <= 9; a++) for (let b = a + 1; b <= 9; b++) {
+          if (where[a].length !== 2 || where[b].length !== 2 || where[a][0] !== where[b][0] || where[a][1] !== where[b][1]) continue;
+          const keep = bit(a) | bit(b);
+          let changed = false;
+          for (const i of where[a]) if (cand[i] & ~keep) { cand[i] &= keep; changed = true; }
+          if (changed) return true;
+        }
+      }
+      return false;
+    };
+    while (left) {
+      const s = singles();
+      if (s < 0) return 3;            // stuck in a contradiction: not a fair puzzle for logic
+      if (s) continue;
+      if (advanced()) { used = 2; continue; }
+      return 3;
+    }
+    return used;
+  }
+
+  const LEVELS = {
+    // clues: stop removing at this many givens; maxGrade: the hardest step allowed while removing;
+    // want: the grade the finished puzzle must have; fewest/most: the clue range to aim for
+    easy:   { clues: 40, maxGrade: 1, want: 1, fewest: 36, most: 45 },
+    medium: { clues: 31, maxGrade: 1, want: 1, fewest: 27, most: 34 },
+    hard:   { clues: 0,  maxGrade: 2, want: 2, fewest: 0,  most: 30 },
+    expert: { clues: 0,  maxGrade: 3, want: 3, fewest: 0,  most: 28 },
+  };
+
+  function attempt(spec) {
+    const solution = solve(new Array(81).fill(0), 1, true).solution;
+    const puzzle = solution.slice();
+    let clues = 81;
+    // Remove squares in mirrored pairs, which looks tidy, keeping only removals that leave
+    // exactly one solution and no step harder than the level allows.
+    const order = shuffle([...Array(41).keys()]);
+    for (const i of order) {
+      if (clues <= spec.clues) break;
+      const j = 80 - i, pair = i === j ? [i] : [i, j];
+      const saved = pair.map(k => puzzle[k]);
+      pair.forEach(k => { puzzle[k] = 0; });
+      const ok = (spec.maxGrade < 3 ? grade(puzzle) <= spec.maxGrade : true) && countSolutions(puzzle) === 1;
+      if (ok) clues -= pair.length; else pair.forEach((k, n) => { puzzle[k] = saved[n]; });
+    }
+    return { puzzle, solution, clues, grade: grade(puzzle) };
+  }
+
+  // Makes a puzzle for a level. Every puzzle returned has exactly one solution.
+  function generate(level, budgetMs = 2500) {
+    const spec = LEVELS[level], start = Date.now();
+    let best = null;
+    const score = p => (p.grade === spec.want ? 100 : -Math.abs(p.grade - spec.want) * 10) - (p.clues > spec.most ? p.clues - spec.most : 0) - (p.clues < spec.fewest ? spec.fewest - p.clues : 0);
+    for (;;) {
+      const p = attempt(spec);
+      if (verify(p.puzzle, p.solution)) {
+        p.score = score(p);
+        if (!best || p.score > best.score) best = p;
+        if (p.grade === spec.want && p.clues >= spec.fewest && p.clues <= spec.most) break;
+      }
+      if (best && Date.now() - start > budgetMs) break;
+    }
+    return { puzzle: best.puzzle, solution: best.solution, grade: best.grade, clues: best.clues };
+  }
+
+  // A board is good when the solution is a full, valid grid, the givens agree with it,
+  // and the givens allow no other solution.
+  function verify(puzzle, solution) {
+    if (!Array.isArray(puzzle) || !Array.isArray(solution) || puzzle.length !== 81 || solution.length !== 81) return false;
+    for (let i = 0; i < 81; i++) {
+      const s = solution[i], p = puzzle[i];
+      if (!Number.isInteger(s) || s < 1 || s > 9 || !Number.isInteger(p) || p < 0 || p > 9) return false;
+      if (p && p !== s) return false;
+      for (const q of PEERS[i]) if (solution[q] === s) return false;
+    }
+    const r = solve(puzzle, 2);
+    return r.count === 1 && r.solution.every((d, i) => d === solution[i]);
+  }
+
+  return { R, C, B, PEERS, bit, digits, solve, countSolutions, grade, generate, verify, LEVELS };
+})();
+// ===== ENGINE END =====
+
+/* ================= Look ================= */
+const CAT_SVG = `
+  <g class="tail"><path d="M116 88 q24 -4 18 -30 q-3 -12 7 -16" fill="none" stroke="#e08a43" stroke-width="10" stroke-linecap="round"/></g>
+  <path d="M26 50 L30 6 L62 30 Z" fill="#f4a259"/><path d="M33 40 L35 16 L53 31 Z" fill="#ffb4b4"/>
+  <path d="M114 50 L110 6 L78 30 Z" fill="#f4a259"/><path d="M107 40 L105 16 L87 31 Z" fill="#ffb4b4"/>
+  <ellipse cx="70" cy="58" rx="50" ry="38" fill="#f4a259"/>
+  <path d="M70 21 v11 M59 23 l3 9 M81 23 l-3 9" stroke="#d9762f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="38" cy="70" r="8" fill="#ff8f8f" opacity=".45"/><circle cx="102" cy="70" r="8" fill="#ff8f8f" opacity=".45"/>
+  <g class="eo"><ellipse cx="50" cy="56" rx="6.5" ry="8.5" fill="#3b2416"/><ellipse cx="90" cy="56" rx="6.5" ry="8.5" fill="#3b2416"/>
+    <circle cx="52.5" cy="52.5" r="2.4" fill="#fff"/><circle cx="92.5" cy="52.5" r="2.4" fill="#fff"/></g>
+  <g class="eh" fill="none" stroke="#3b2416" stroke-width="4" stroke-linecap="round"><path d="M42 59 q8 -11 16 0 M82 59 q8 -11 16 0"/></g>
+  <g class="ew"><circle cx="50" cy="55" r="10" fill="#fff" stroke="#3b2416" stroke-width="2.5"/><circle cx="90" cy="55" r="10" fill="#fff" stroke="#3b2416" stroke-width="2.5"/>
+    <circle cx="50" cy="56" r="4.5" fill="#3b2416"/><circle cx="90" cy="56" r="4.5" fill="#3b2416"/></g>
+  <g class="es" fill="none" stroke="#3b2416" stroke-width="4" stroke-linecap="round"><path d="M42 56 q8 7 16 0 M82 56 q8 7 16 0"/></g>
+  <path d="M64.5 65 h11 l-5.5 6.5 z" fill="#e86a7a" stroke="#e86a7a" stroke-width="2" stroke-linejoin="round"/>
+  <g class="mn" fill="none" stroke="#5a3522" stroke-width="2.6" stroke-linecap="round"><path d="M70 72 q-4 7 -10 3 M70 72 q4 7 10 3"/></g>
+  <g class="mo"><path d="M70 72 v2" stroke="#5a3522" stroke-width="2.6"/><ellipse cx="70" cy="80" rx="5.5" ry="6" fill="#8a3434"/></g>
+  <g stroke="#8a5535" stroke-width="1.8" stroke-linecap="round" opacity=".6"><path d="M30 68 l-24 -5 M30 74 l-24 2 M110 68 l24 -5 M110 74 l24 2"/></g>
+  <g fill="#ffd6a6" stroke="#d9762f" stroke-width="2.2"><ellipse cx="43" cy="93" rx="15" ry="8.5"/><ellipse cx="97" cy="93" rx="15" ry="8.5"/></g>
+  <path d="M37 89 v6 M43 88 v7 M49 89 v6 M91 89 v6 M97 88 v7 M103 89 v6" stroke="#d9762f" stroke-width="2" stroke-linecap="round"/>`;
+document.querySelectorAll('svg.cat').forEach(svg => { svg.innerHTML = CAT_SVG; });
+
+const LEVELS = {
+  easy:   { name: 'Kitten',    label: 'Easy',   paws: 1, face: '🐱', color: '#ffe1cf', blurb: 'A gentle warm-up' },
+  medium: { name: 'House Cat', label: 'Medium', paws: 2, face: '😺', color: '#fff0c2', blurb: 'A little more thinking' },
+  hard:   { name: 'Alley Cat', label: 'Hard',   paws: 3, face: '😼', color: '#dff1ec', blurb: 'Needs clever tricks' },
+  expert: { name: 'Lion',      label: 'Expert', paws: 4, face: '🦁', color: '#efe3ff', blurb: 'For the bravest cats' },
+};
+const FACES = ['', '😺', '😸', '😹', '😻', '😼', '😽', '🙀', '😿', '😾'];
+const paw = cls => `<svg class="${cls || ''}" viewBox="0 0 24 24"><use href="#paw"/></svg>`;
+
+/* ================= Saving ================= */
+// Everything lives in this device's localStorage. Nothing is ever sent anywhere.
+const store = {
+  get(key) { try { return JSON.parse(localStorage.getItem('cat-doku:' + key)); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem('cat-doku:' + key, JSON.stringify(value)); } catch { /* storage is full or blocked */ } },
+  del(key) { try { localStorage.removeItem('cat-doku:' + key); } catch { /* blocked */ } },
+};
+const settings = Object.assign({ faces: false, clashes: true, tidy: true }, store.get('settings'));
+const stats = store.get('stats') || {};
+
+const isGrid = (a, max) => Array.isArray(a) && a.length === 81 && a.every(x => Number.isInteger(x) && x >= 0 && x <= max);
+const savedCache = {};
+// Loads a level's saved game, but only if it is whole and its board still checks out.
+function loadSaved(level) {
+  if (level in savedCache) return savedCache[level];
+  let g = store.get('game:' + level);
+  const ok = g && !g.done && Engine.verify(g.puzzle, g.solution) && isGrid(g.values, 9) && isGrid(g.notes, 511) && isGrid(g.marks, 2)
+    && g.puzzle.every((d, i) => !d || g.values[i] === d) && Array.isArray(g.history);
+  if (!ok) { if (g) store.del('game:' + level); g = null; }
+  if (g) g.elapsed = Math.max(0, +g.elapsed || 0), g.checks = Math.max(0, +g.checks || 0);
+  return (savedCache[level] = g);
+}
+function save() {
+  if (!game) return;
+  if (game.done) store.del('game:' + game.level); else store.set('game:' + game.level, game);
+  savedCache[game.level] = game.done ? null : game;
+}
+
+/* ================= Helpers ================= */
+const $ = s => document.querySelector(s);
+const { PEERS, bit } = Engine;
+const clock = ms => {
+  const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, sec = String(s % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${sec}` : `${m}:${sec}`;
+};
+const pick = list => list[Math.floor(Math.random() * list.length)];
+const sheets = ['pause', 'win', 'confirm', 'help', 'loading'];
+const openSheet = () => sheets.some(id => !$('#' + id).hidden);
+function show(id) { $('#' + id).hidden = false; $('#' + id).querySelector('button')?.focus({ preventScroll: true }); }
+function hide(id) { $('#' + id).hidden = true; }
+
+/* ================= Home ================= */
+function renderHome() {
+  $('#levels').innerHTML = Object.entries(LEVELS).map(([key, L]) => {
+    const g = loadSaved(key), s = stats[key] || {};
+    const pawRow = [1, 2, 3, 4].map(n => paw(n > L.paws ? 'off' : '')).join('');
+    const record = s.won ? ` · Solved ${s.won} · Best ${clock(s.best)}` : '';
+    const buttons = g
+      ? `<button class="btn main" type="button" data-go="continue" data-level="${key}">Continue <small>${clock(g.elapsed)}</small></button>
+         <button class="btn" type="button" data-go="new" data-level="${key}">New puzzle</button>`
+      : `<button class="btn main" type="button" data-go="new" data-level="${key}">Play</button>`;
+    return `<div class="level" style="--c:${L.color}">
+      <div class="badge" aria-hidden="true">${L.face}</div>
+      <h2>${L.name} <small>${L.label}</small></h2>
+      <div class="meta"><span class="paws" aria-hidden="true">${pawRow}</span>${L.blurb}${record}</div>
+      <div class="row">${buttons}</div>
+    </div>`;
+  }).join('');
+}
+$('#levels').addEventListener('click', e => {
+  const b = e.target.closest('[data-go]'); if (!b) return;
+  const level = b.dataset.level;
+  if (b.dataset.go === 'continue') return startGame(loadSaved(level));
+  if (loadSaved(level)) {
+    confirmThen('Start a new puzzle?', `Your ${LEVELS[level].name} game in progress will be replaced.`, 'New puzzle', () => newGame(level));
+  } else newGame(level);
+});
+$('#helpBtn').onclick = () => show('help');
+$('#helpDone').onclick = () => hide('help');
+
+let confirmAction = null;
+function confirmThen(title, text, yes, action) {
+  $('#confirmHead').textContent = title; $('#confirmText').textContent = text; $('#confirmYes').textContent = yes;
+  confirmAction = action; show('confirm');
+}
+$('#confirmNo').onclick = () => { hide('confirm'); confirmAction = null; resume(); };
+$('#confirmYes').onclick = () => { hide('confirm'); const a = confirmAction; confirmAction = null; a?.(); };
+
+/* ================= Game state ================= */
+let game = null, sel = -1, notesMode = false, running = false, lastTick = 0, lastSave = 0;
+
+function newGame(level) {
+  show('loading');
+  // Let the loading card paint before the work starts.
+  setTimeout(() => {
+    let p;
+    do { p = Engine.generate(level); } while (!Engine.verify(p.puzzle, p.solution));
+    hide('loading');
+    startGame({
+      level, puzzle: p.puzzle, solution: p.solution, values: p.puzzle.slice(),
+      notes: new Array(81).fill(0), marks: new Array(81).fill(0), // marks: 1 checked right, 2 checked wrong
+      elapsed: 0, checks: 0, history: [], done: false,
+    });
+    say(pick(['A fresh puzzle! Tap a square to start.', 'Meow! Let’s play.', 'New puzzle, same whiskers.']), '', 2600);
+  }, 60);
+}
+
+function startGame(g) {
+  game = g; sel = game.values.findIndex(v => !v); notesMode = false;
+  $('#home').hidden = true; $('#play').hidden = false;
+  $('#levelName').textContent = LEVELS[game.level].name;
+  $('#levelLabel').textContent = LEVELS[game.level].label;
+  $('#board').classList.remove('solved');
+  cells.forEach(c => { c.style.animationDelay = ''; });
+  save(); render(); resume();
+}
+
+function toHome() {
+  pause(); save(); game = null;
+  sheets.forEach(hide); $('#play').hidden = true; $('#home').hidden = false;
+  renderHome();
+}
+
+/* ---------- Timer ---------- */
+function resume() {
+  if (!game || game.done || $('#play').hidden || openSheet() || document.hidden) return;
+  if (!running) { running = true; lastTick = performance.now(); }
+}
+function pause() { tick(); running = false; }
+function tick() {
+  if (!running || !game) return;
+  const now = performance.now();
+  game.elapsed += now - lastTick; lastTick = now;
+  $('#timer').textContent = clock(game.elapsed);
+  if (now - lastSave > 5000) { lastSave = now; save(); }
+}
+setInterval(tick, 250);
+document.addEventListener('visibilitychange', () => { if (document.hidden) { pause(); save(); } else resume(); });
+window.addEventListener('pagehide', () => { pause(); save(); });
+
+/* ================= Board ================= */
+const cells = [];
+(function buildBoard() {
+  const boxes = [];
+  for (let b = 0; b < 9; b++) { const box = document.createElement('div'); box.className = 'box'; boxes.push(box); $('#board').append(box); }
+  for (let i = 0; i < 81; i++) {
+    const cell = document.createElement('button');
+    cell.type = 'button'; cell.className = 'cell'; cell.dataset.i = i; cell.setAttribute('role', 'gridcell');
+    cells[i] = cell;
+  }
+  // Each box holds its own 3×3 squares, in reading order.
+  for (let b = 0; b < 9; b++) for (let k = 0; k < 9; k++) {
+    const r = Math.floor(b / 3) * 3 + Math.floor(k / 3), c = (b % 3) * 3 + k % 3;
+    boxes[b].append(cells[r * 9 + c]);
+  }
+  for (let d = 1; d <= 9; d++) {
+    const btn = document.createElement('button'); btn.type = 'button'; btn.dataset.d = d;
+    $('#pad').append(btn);
+  }
+})();
+const shown = new Array(81).fill(null);
+
+function render() {
+  if (!game) return;
+  document.body.classList.toggle('faces', settings.faces);
+  const v = game.values, sv = sel >= 0 ? v[sel] : 0;
+  const counts = new Array(10).fill(0);
+  v.forEach(d => counts[d]++);
+  for (let i = 0; i < 81; i++) {
+    const d = v[i], given = !!game.puzzle[i];
+    const clash = settings.clashes && d && PEERS[i].some(p => v[p] === d);
+    const peer = sel >= 0 && i !== sel && (Engine.R[i] === Engine.R[sel] || Engine.C[i] === Engine.C[sel] || Engine.B[i] === Engine.B[sel]);
+    const cl = cells[i].classList;
+    cl.toggle('given', given); cl.toggle('sel', i === sel); cl.toggle('peer', peer);
+    cl.toggle('same', !!sv && d === sv && i !== sel); cl.toggle('clash', !!clash);
+    cl.toggle('ok', !given && game.marks[i] === 1); cl.toggle('wrong', !given && game.marks[i] === 2);
+    const key = `${d}|${d ? '' : game.notes[i]}|${d ? '' : sv}|${settings.faces}`;
+    if (shown[i] !== key) {
+      shown[i] = key;
+      if (d) cells[i].innerHTML = settings.faces ? `<span class="v face">${FACES[d]}</span>` : `<span class="v">${d}</span>`;
+      else if (game.notes[i]) {
+        let html = '<span class="notes">';
+        for (let n = 1; n <= 9; n++) html += game.notes[i] & bit(n) ? `<span class="${n === sv ? 'hl' : ''}">${n}</span>` : '<span></span>';
+        cells[i].innerHTML = html + '</span>';
+      } else cells[i].innerHTML = '';
+    }
+    const r = Engine.R[i] + 1, c = Engine.C[i] + 1;
+    const notes = !d && game.notes[i] ? `, notes ${Engine.digits(game.notes[i]).join(' ')}` : '';
+    const mark = game.marks[i] === 1 ? ', checked right' : game.marks[i] === 2 ? ', checked wrong' : '';
+    cells[i].setAttribute('aria-label', `Row ${r}, column ${c}: ${d ? d : 'empty'}${given ? ', given' : ''}${notes}${mark}`);
+  }
+  [...$('#pad').children].forEach(btn => {
+    const d = +btn.dataset.d, left = 9 - counts[d];
+    btn.innerHTML = settings.faces ? `${FACES[d]}<i>${d}</i>${left > 0 ? `<small>${left}</small>` : ''}` : `${d}${left > 0 ? `<small>${left}</small>` : ''}`;
+    btn.classList.toggle('done', left <= 0);
+    btn.setAttribute('aria-label', `${notesMode ? 'Note' : 'Number'} ${d}, ${Math.max(left, 0)} left`);
+  });
+  $('#pad').classList.toggle('notes-on', notesMode);
+  $('#notesBtn').classList.toggle('on', notesMode);
+  $('#notesBtn').setAttribute('aria-pressed', notesMode);
+  $('#notesBtn .flag').textContent = notesMode ? 'ON' : 'OFF';
+  $('#timer').textContent = clock(game.elapsed);
+}
+
+/* ---------- Moves ---------- */
+// Each move saves what it changed, so Undo can put it back.
+const snapshot = list => list.map(i => [i, game.values[i], game.notes[i], game.marks[i]]);
+function commit(before) {
+  game.history.push(before);
+  if (game.history.length > 400) game.history.shift();
+  save(); render();
+}
+
+function enter(d) {
+  if (!game || game.done) return;
+  if (sel < 0) return say('Tap a square first.');
+  if (game.puzzle[sel]) return say('That one came with the puzzle, so it stays.');
+  if (notesMode) {
+    if (game.values[sel]) return say('Erase the number first, then add notes.');
+    const before = snapshot([sel]);
+    game.notes[sel] ^= bit(d);
+    return commit(before);
+  }
+  if (game.values[sel] === d) return erase();
+  const cleaned = settings.tidy ? PEERS[sel].filter(p => !game.values[p] && game.notes[p] & bit(d)) : [];
+  const before = snapshot([sel, ...cleaned]);
+  game.values[sel] = d; game.marks[sel] = 0;
+  for (const p of cleaned) game.notes[p] &= ~bit(d);
+  commit(before);
+  cells[sel].classList.remove('pop'); void cells[sel].offsetWidth; cells[sel].classList.add('pop');
+  afterPlace();
+}
+
+function erase() {
+  if (!game || game.done || sel < 0) return;
+  if (game.puzzle[sel]) return say('That one came with the puzzle, so it stays.');
+  if (!game.values[sel] && !game.notes[sel]) return;
+  const before = snapshot([sel]);
+  if (game.values[sel]) { game.values[sel] = 0; game.marks[sel] = 0; } else game.notes[sel] = 0;
+  commit(before);
+}
+
+function undo() {
+  if (!game || game.done) return;
+  const step = game.history.pop();
+  if (!step) return say('Nothing to undo yet.');
+  for (const [i, v, n, m] of step) { game.values[i] = v; game.notes[i] = n; game.marks[i] = m; }
+  if (step.length) sel = step[0][0];
+  save(); render();
+}
+
+function check() {
+  if (!game || game.done) return;
+  if (sel < 0) return say('Tap a square, then press Check.');
+  if (game.puzzle[sel]) return say('That one came with the puzzle. It’s always right!', 'good', 2200, 'happy');
+  const d = game.values[sel];
+  if (!d) return say('That square is empty. Put a number in, then check it.');
+  game.checks++;
+  if (d === game.solution[sel]) {
+    game.marks[sel] = 1;
+    say(pick(['Purr-fect! That one’s right.', 'Yes! That’s the one.', 'Correct! Have a treat. 🐟', 'Right on! *happy purring*']), 'good', 2400, 'happy');
+  } else {
+    game.marks[sel] = 2;
+    say(pick(['Hiss! That one isn’t right.', 'Nope, not that one. 🙀', 'Hmm, that number doesn’t belong there.']), 'bad', 2600, 'shock');
+  }
+  save(); render();
+}
+
+function afterPlace() {
+  const v = game.values;
+  if (v.some(d => !d)) return;
+  if (v.every((d, i) => d === game.solution[i])) return win();
+  say('Every square is full, but something’s off. Try Check!', 'bad', 3200, 'shock');
+}
+
+function win() {
+  pause();
+  game.done = true;
+  const s = stats[game.level] || (stats[game.level] = { won: 0, best: 0 });
+  const record = !s.best || game.elapsed < s.best;
+  s.won++; if (record) s.best = game.elapsed;
+  store.set('stats', stats);
+  save();
+  sel = -1; render();
+  $('#board').classList.add('solved');
+  cells.forEach((c, i) => { c.style.animationDelay = (Engine.R[i] + Engine.C[i]) * 35 + 'ms'; });
+  say('You did it! 🎉', 'good', 2500, 'happy');
+  $('#winTime').textContent = clock(game.elapsed);
+  $('#winBest').textContent = clock(s.best);
+  $('#winTimeBox').classList.toggle('new', record && s.won > 1);
+  $('#winChecks').textContent = game.checks;
+  $('#winText').textContent = record && s.won > 1 ? `A new best time for ${LEVELS[game.level].name}!`
+    : s.won === 1 ? `Your first ${LEVELS[game.level].name} puzzle, solved!`
+    : `That makes ${s.won} ${LEVELS[game.level].name} puzzles solved.`;
+  setTimeout(() => { confetti(); show('win'); }, 900);
+}
+
+function confetti() {
+  const box = document.createElement('div'); box.className = 'confetti';
+  const colors = ['#ef6f5e', '#ffc96b', '#2a7f80', '#d56a9a', '#8a63c9', '#3c9a5f', '#f39a4a'];
+  for (let k = 0; k < 40; k++) {
+    const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('viewBox', '0 0 24 24'); s.innerHTML = '<use href="#paw"/>';
+    s.style.cssText = `left:${Math.random() * 100}%;fill:${pick(colors)};--x:${(Math.random() - .5) * 200}px;--r:${(Math.random() - .5) * 720}deg;--t:${2.2 + Math.random() * 1.8}s;--d:${Math.random() * .8}s;transform:scale(${.7 + Math.random() * .8})`;
+    box.append(s);
+  }
+  document.body.append(box);
+  setTimeout(() => box.remove(), 5000);
+}
+
+/* ---------- The cat talks ---------- */
+let sayTimer = 0;
+function say(text, tone = '', ms = 2200, mood = '') {
+  const b = $('#bubble'), cat = $('#mascot');
+  b.textContent = text; b.className = 'bubble show ' + tone;
+  cat.classList.remove('happy', 'shock', 'bounce', 'shake'); void cat.getBoundingClientRect();
+  if (mood) cat.classList.add(mood, mood === 'happy' ? 'bounce' : 'shake');
+  clearTimeout(sayTimer);
+  sayTimer = setTimeout(() => { b.className = 'bubble ' + tone; cat.classList.remove('happy', 'shock'); }, ms);
+}
+$('#mascot').addEventListener('click', () => say(pick(['Meow!', 'Purrr…', 'Mrrp?', 'You’re doing great!', '*slow blink*', 'Feed me after this puzzle.']), '', 1800, 'happy'));
+
+/* ---------- Input ---------- */
+$('#board').addEventListener('click', e => {
+  const c = e.target.closest('.cell'); if (!c || !game || game.done) return;
+  sel = +c.dataset.i; render();
+});
+$('#pad').addEventListener('click', e => { const b = e.target.closest('button'); if (b) enter(+b.dataset.d); });
+$('#undoBtn').onclick = undo;
+$('#eraseBtn').onclick = erase;
+$('#checkBtn').onclick = check;
+$('#notesBtn').onclick = () => { notesMode = !notesMode; render(); };
+$('#menuBtn').onclick = toHome;
+$('#pauseBtn').onclick = () => { pause(); save(); show('pause'); };
+$('#resumeBtn').onclick = () => { hide('pause'); resume(); };
+$('#levelsBtn').onclick = toHome;
+$('#winLevelsBtn').onclick = toHome;
+$('#againBtn').onclick = () => { hide('win'); newGame(game.level); };
+$('#restartBtn').onclick = () => {
+  hide('pause');
+  confirmThen('Restart this puzzle?', 'All your numbers and notes will be cleared, and the clock starts over.', 'Restart', () => {
+    startGame(Object.assign(game, {
+      values: game.puzzle.slice(), notes: new Array(81).fill(0), marks: new Array(81).fill(0), elapsed: 0, checks: 0, history: [],
+    }));
+  });
+};
+$('#fillNotesBtn').onclick = () => {
+  hide('pause');
+  const open = [...Array(81).keys()].filter(i => !game.values[i]);
+  const before = snapshot(open);
+  for (const i of open) {
+    let m = 0x1ff; for (const p of PEERS[i]) if (game.values[p]) m &= ~bit(game.values[p]);
+    game.notes[i] = m;
+  }
+  commit(before); resume();
+  say('All the possible notes are in. Undo takes them back.', '', 2600);
+};
+document.querySelectorAll('.switch').forEach(sw => {
+  const key = sw.dataset.setting;
+  sw.setAttribute('aria-checked', settings[key]);
+  sw.onclick = () => {
+    settings[key] = !settings[key]; sw.setAttribute('aria-checked', settings[key]);
+    store.set('settings', settings); render();
+  };
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (!$('#help').hidden) return hide('help');
+    if (!$('#pause').hidden) { hide('pause'); return resume(); }
+    if (!$('#confirm').hidden) return $('#confirmNo').click();
+    if (!$('#play').hidden && game && !game.done && !openSheet()) { pause(); save(); return show('pause'); }
+    return;
+  }
+  if ($('#play').hidden || openSheet() || !game || game.done) return;
+  const k = e.key.toLowerCase();
+  if ((e.metaKey || e.ctrlKey) && k === 'z') { e.preventDefault(); return undo(); }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const moves = { arrowup: -9, arrowdown: 9, arrowleft: -1, arrowright: 1 };
+  if (k in moves) {
+    e.preventDefault();
+    if (sel < 0) sel = 0;
+    else {
+      const r = Engine.R[sel], c = Engine.C[sel];
+      sel = k === 'arrowup' ? ((r + 8) % 9) * 9 + c : k === 'arrowdown' ? ((r + 1) % 9) * 9 + c
+        : k === 'arrowleft' ? r * 9 + (c + 8) % 9 : r * 9 + (c + 1) % 9;
+    }
+    cells[sel].focus({ preventScroll: true });
+    return render();
+  }
+  const digit = /^Digit([1-9])$|^Numpad([1-9])$/.exec(e.code);
+  if (digit) { e.preventDefault(); return enter(+(digit[1] || digit[2])); }
+  if (k === 'backspace' || k === 'delete' || k === '0') { e.preventDefault(); return erase(); }
+  if (k === 'n') { notesMode = !notesMode; return render(); }
+  if (k === 'c') return check();
+  if (k === 'u') return undo();
+});
+
+renderHome();
+</script>
+</body>
+</html>
