@@ -10,6 +10,7 @@ const FILES = [
   // Add each game's page, cover and other files here.
   'feed-the-fat-cat/', 'feed-the-fat-cat/cover.jpg',
   'dress-the-cat/', 'dress-the-cat/cover.jpg',
+  'downhill-cats/', 'downhill-cats/cover.jpg',
 ];
 
 self.addEventListener('install', e => {
