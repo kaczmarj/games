@@ -1548,13 +1548,11 @@ let howToNext = 'start';                 // where the how-to card leads
 const button = (label, y, action, style, w, h) => ({ label, w: w || 280, h: h || 70, x: 270 - (w || 280) / 2, y, action, style: style || 'main', press: 0 });
 const previews = CATS.map(() => newAnim(.28));   // idle cats on the start and select screens
 
-/** Opened from the home screen: there is no browser back button, so offer a way out. */
-const installed = navigator.standalone === true || !!(window.matchMedia && matchMedia('(display-mode: standalone)').matches);
 function setScreen(name) {
   screen = name; screenAge = 0; input.hover = null; input.pressed = null; input.focus = 0; input.showFocus = false;
   canvas.style.cursor = 'default'; buttons = [];
-  if (name === 'start') buttons = [button('', 404, () => setScreen('select'), 'main', 320, 78), button('How to play', 500, () => openHowTo('start'), 'light', 220, 64)];
-  if (name === 'start' && installed) {
+  if (name === 'start') {
+    buttons = [button('', 404, () => setScreen('select'), 'main', 320, 78), button('How to play', 500, () => openHowTo('start'), 'light', 220, 64)];
     const all = button('All games', 500, () => { location.href = '../'; }, 'light', 190, 64);
     buttons[1].x = 54; all.x = 296; buttons.push(all);
   }
