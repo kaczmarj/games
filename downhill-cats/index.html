@@ -72,6 +72,9 @@
   .pick { justify-content: flex-start; text-align: left; padding: 5px 8px; min-height: 64px; line-height: 1.2; font-size: 13px; min-width: 0; }
   .pick small { display: block; color: #4e5d84; font-size: 11px; margin-bottom: 2px; }
   .pick canvas { flex: none; width: 48px; height: 48px; object-fit: contain; }
+  .levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .levels button { padding: 4px; }
+  .levels [aria-checked="true"] { background: var(--gold); box-shadow: inset 3px 3px 0 #ffe995, inset -3px -3px 0 var(--gold-dk), 0 4px 0 var(--ink); }
   .how { margin: 0; padding: 7px 10px; background: rgba(245,250,255,.94); border: 3px solid var(--ink); font-size: 12.5px; text-align: center; text-wrap: balance; }
   .links { display: flex; justify-content: center; gap: 14px; }
 
@@ -102,7 +105,8 @@
   #pause .panel { max-width: 300px; display: grid; gap: 14px; text-align: center; } #pause canvas { margin: 0 auto; }
 
   .short { display: none; }
-  @container (min-width: 440px) and (max-height: 720px) { #title .logo { margin-top: 2px; } .long { display: none; } .short { display: inline; } }
+  @container (min-width: 440px) and (max-height: 720px) { #title .logo { margin-top: 2px; } .framed #how { display: none; } }
+  @container (max-height: 720px) { .long { display: none; } .short { display: inline; } #title .dock { gap: 8px; } #title .pick { min-height: 50px; } #title .pick canvas { width: 38px; height: 38px; } #title .go { min-height: 54px; } }
   /* Short screens, such as a phone on its side: two columns. */
   @container (max-height: 560px) and (min-width: 560px) {
     #title { flex-direction: row; gap: 18px; align-items: center; } .logo { margin: 0; flex: 1; align-self: flex-start; } .tag { margin-top: 2px; font-size: 13px; padding: 2px 10px; } .dock { width: 340px; gap: 9px; margin-top: 46px; } .go { min-height: 50px; } .pick { min-height: 54px; }
@@ -135,6 +139,7 @@
           <button class="pick" id="pickCat"></button>
           <button class="pick" id="pickBoard"></button>
         </div>
+        <div class="levels" id="levels" role="radiogroup" aria-label="Difficulty"></div>
         <button class="go" id="play" data-px="PLAY" data-k="4"></button>
         <p class="how" id="how"></p>
         <div class="links" id="homeRow" hidden><a class="btn" href="../">All games</a></div>
@@ -737,6 +742,15 @@ const T = {
 };
 const targetSpeed = t => T.speed0 + (T.speed1 - T.speed0) * (1 - Math.exp(-t / T.speedTau));
 
+/* Easy is the plain game; the others scale it. speed: how fast the slope goes. n: how many obstacles.
+   lane: extra room in the safe lanes. start, near: the rat's head start and how close it settles in.
+   pace, lunge: its running and charging speed. down: its speed while you are in the snow. */
+const LEVELS = [
+  { id: 'easy', name: 'Easy', speed: 1, n: 1, lane: 0, start: 1, near: 1, pace: 1, lunge: 1, down: 1 },
+  { id: 'medium', name: 'Medium', speed: 1.14, n: 1.22, lane: -3, start: .8, near: .86, pace: 1.025, lunge: 1.02, down: 1.1 },
+  { id: 'hard', name: 'Hard', speed: 1.27, n: 1.4, lane: -5, start: .68, near: .78, pace: 1.04, lunge: 1.03, down: 1.15 },
+];
+
 const ZONES = [                                  // weights for what grows where; each lasts 500 m
   { name: 'Kitten Slope', n: .8, w: { pine: 4, sapling: 3, drift: 3, rock: 1, snowman: 1 } },
   { name: 'Whisker Woods', n: 1.25, w: { pine: 10, sapling: 3, log: 2, rock: 1, drift: 1 } },
@@ -886,7 +900,7 @@ const Input = {
    them, and fish and ramps are laid along them, so following fish is safe.
    --------------------------------------------------------------------- */
 class World {
-  constructor(seed) { this.seed = seed; this.cells = new Set(); this.ents = []; this.nextLift = 2600; this.liftNo = 0; }
+  constructor(seed, level) { this.seed = seed; this.level = level; this.cells = new Set(); this.ents = []; this.nextLift = 2600; this.liftNo = 0; }
   laneX(k, y) { return k * T.lane + 58 * Math.sin(y / 175 + k * 1.7) + 24 * Math.sin(y / 69 + k * 2.9); }
   nearestLane(x, y) { let best = 0, d = 1e9; const c = Math.round(x / T.lane); for (let k = c - 1; k <= c + 1; k++) { const q = Math.abs(this.laneX(k, y) - x); if (q < d) { d = q; best = k; } } return best; }
   laneGap(x, y) { return Math.abs(this.laneX(this.nearestLane(x, y), y) - x); }
@@ -916,8 +930,8 @@ class World {
     }
     if (Y < 330) { if (r() < .5) this.add('tuft', X + r() * S, Y + r() * S, { v: Math.floor(r() * 3) }); return; }
     // Obstacles
-    const zone = this.zoneAt(Y), room = lerp(31, 22, hard), placed = [];
-    let n = zone.n * lerp(1.5, 2.5, hard) + r() * .9;
+    const zone = this.zoneAt(Y), room = lerp(31, 22, hard) + this.level.lane, placed = [];
+    let n = (zone.n * lerp(1.5, 2.5, hard) + r() * .9) * this.level.n;
     while (n > r()) {
       n--;
       let sum = 0, type = 'pine';
@@ -993,15 +1007,15 @@ class Rider {
    12. RAT: gap is how far the rat's nose is behind the cat's board.
    --------------------------------------------------------------------- */
 class Rat {
-  constructor(start) { Object.assign(this, { gap: start, x: 0, t: 0, run: 0, lunge: 0, next: 24, cheese: 0, warned: 0, stomped: 0 }); }
-  limit(t) { return T.gapMin + (T.gapMax - T.gapMin) * Math.exp(-t / T.gapTau); }
+  constructor(start, level) { Object.assign(this, { level, gap: start, x: 0, t: 0, run: 0, lunge: 0, next: 24, cheese: 0, warned: 0, stomped: 0 }); }
+  limit(t) { const min = T.gapMin * this.level.near; return min + (T.gapMax - min) * Math.exp(-t / T.gapTau); }
   /** Returns 'lunge' on the frame a charge starts. */
   update(dt, t, cat, target) {
-    let pace = target * T.ratPace, event = null;
+    let pace = target * T.ratPace * this.level.pace, event = null;
     this.lunge = Math.max(0, this.lunge - dt); this.cheese = Math.max(0, this.cheese - dt);
-    if (cat.down) pace *= .45;                           // savoring the moment, and giving you a chance
+    if (cat.down) pace *= .45 * this.level.down;                           // savoring the moment, and giving you a chance
     else if (this.cheese) pace *= .3;
-    else if (this.lunge) pace = target * T.lungePace;
+    else if (this.lunge) pace = target * T.lungePace * this.level.lunge;
     else if ((this.next -= dt) <= 0) { if (this.gap > 130 && this.gap < 470) { this.lunge = T.lungeTime; event = 'lunge'; } this.next = rnd(15, 24); }
     this.gap += (cat.vy - pace) * dt;
     const max = this.limit(t);
@@ -1040,15 +1054,18 @@ const FX = {
 const Game = {
   state: 'title', time: 0, track: [],
   cat: CATS.find(c => c.id === Store.get('cat', 'waffles')) || CATS[0], board: BOARDS.find(b => b.id === Store.get('board', 'tuna')) || BOARDS[0],
-  best: Store.get('best', 0), bestDist: Store.get('bestDist', 0),
+  level: LEVELS.find(l => l.id === Store.get('level', 'easy')) || LEVELS[0],
+  /** Each level keeps its own records. Easy uses the original names, so older scores carry over. */
+  bestKey(k) { return this.level.id === 'easy' ? k : k + '.' + this.level.id; },
+  setLevel(l) { this.level = l; this.best = Store.get(this.bestKey('best'), 0); this.bestDist = Store.get(this.bestKey('bestDist'), 0); },
 
   reset(state) {
     this.state = state; this.time = 0; this.fish = 0; this.bonus = 0; this.streak = 0; this.streakT = 0; this.zone = -1; this.banner = null; this.caught = 0; this.record = false;
-    this.world = new World(state === 'title' ? 20 : Math.floor(Math.random() * 1e9));
+    this.world = new World(state === 'title' ? 20 : Math.floor(Math.random() * 1e9), this.level);
     this.rider = new Rider(this.cat, this.board); this.rider.x = this.world.laneX(0, 0); this.rider.v = 70;
-    this.rat = new Rat(state === 'title' ? 34 : T.gapStart * (this.cat.fx.start || 1)); this.rat.x = this.rider.x;
+    this.rat = new Rat(state === 'title' ? 34 : T.gapStart * (this.cat.fx.start || 1) * this.level.start, this.level); this.rat.x = this.rider.x;
     this.power = {}; this.track.length = 0; FX.clear(); View.camX = this.rider.x;
-    if (state === 'play') { this.say2(ZONES[0].name, 'Go go go!'); this.zone = 0; }
+    if (state === 'play') { this.say2(ZONES[0].name, this.level.name + ' mode. Go go go!'); this.zone = 0; }
   },
   say2(a, b) { this.banner = { a, b, t: 0 }; },
   get dist() { return Math.floor(this.rider.y / T.perMeter); },
@@ -1060,7 +1077,7 @@ const Game = {
   /** One fixed physics step. */
   step(dt) {
     this.time += dt;
-    const r = this.rider, w = this.world, demo = this.state === 'title', target = demo ? 105 : targetSpeed(this.time) * View.pace;
+    const r = this.rider, w = this.world, demo = this.state === 'title', target = demo ? 105 : targetSpeed(this.time) * this.level.speed * View.pace;
     if (this.state === 'caught') {
       this.caught += dt; this.rat.gap += (-34 - this.rat.gap) * ease(7, dt); this.rat.x += (r.x - this.rat.x) * ease(8, dt); this.rat.cheese = 0;
       if (Math.floor(this.caught * 16) !== Math.floor((this.caught - dt) * 16)) FX.puff(r.x + rnd(-24, 24), r.y - rnd(20), 3, 1.1, ['#ffffff', SHADE, this.cat.fur]);
@@ -1083,7 +1100,7 @@ const Game = {
     if (!demo && this.coast > 2.4) { const y = r.y + View.ahead + 30; if (y > 500 && w.laneGap(r.x, y) > 34) { this.coast = 0; w.add(pick(['rock', 'snowman', 'sapling', 'pine']), r.x + rnd(-5, 5), y, { v: Math.floor(rnd(12)) }); } }
     this.trail(dt, brake);
     this.collide(demo);
-    if (demo) { this.rat.x += (r.x - this.rat.x) * ease(2, dt); this.rat.run += dt * 2.6; this.rat.gap = 30 + Math.sin(this.time * .8) * 12; return; }
+    if (demo) { this.rat.x += (r.x - this.rat.x) * ease(2, dt); this.rat.run += dt * 2.6; this.rat.gap = 12 + Math.sin(this.time * .8) * 7; return; }
 
     // Rat
     const rat = this.rat;
@@ -1236,8 +1253,8 @@ const View = {
     const title = Game.state === 'title', wide = this.W > this.H;
     this.catY = Math.round(this.H * (title ? (wide ? .57 : .47) : wide ? .62 : .57)); this.catX = Math.round(title && wide ? this.W * .29 : this.W / 2);
     if (title && !$('title').hidden) {                     // keep the cat's head clear of the tagline
-      const under = (document.querySelector('.tag').getBoundingClientRect().bottom - $('stage').getBoundingClientRect().top) / (this.css || 1) + 60;
-      if (under > 60) this.catY = Math.round(wide ? under : Math.max(this.catY, under));
+      const under = (document.querySelector('.tag').getBoundingClientRect().bottom - $('stage').getBoundingClientRect().top) / (this.css || 1) + 55;
+      if (under > 55) this.catY = Math.round(wide ? under : Math.max(this.catY, under));
     }
     this.ahead = this.H * (title ? .5 : wide ? .62 : .57); this.behind = this.H - this.catY; this.pace = clamp(this.ahead / 265, .78, 1); this.gapK = Math.min(1, this.behind / 215);
   },
@@ -1465,11 +1482,11 @@ const UI = {
   resume() { if (Game.state !== 'pause') return; document.activeElement.blur(); Game.state = 'play'; Game.countdown = 1.5; Sound.hush(false); this.show(null); this.playing(true); },
   over() {
     const G = Game, best = G.score > G.best; this.overAt = performance.now();
-    if (best) Store.set('best', G.best = G.score); if (G.dist > G.bestDist) Store.set('bestDist', G.bestDist = G.dist);
+    if (best) Store.set(G.bestKey('best'), G.best = G.score); if (G.dist > G.bestDist) Store.set(G.bestKey('bestDist'), G.bestDist = G.dist);
     const name = G.cat.name, [head, quip] = pick([['DINNER TIME', `${name} pairs well with a light cheddar.`], ['SHREDDED', `${name} has asked to speak to the manager of this rat.`], ['RAT-A-TOUILLE', `Big Cheddar gives ${name} four stars. Too much hat.`], ['CAT-ASTROPHE', `${name} would like it known the trees moved first.`], ['SERVED COLD', `${name} refuses to be eaten without a wine list.`], ['CHECKMEOW-T', `Nine lives minus one. ${name} likes those odds.`]]);
     this.px($('headline'), head, 3, '#e0393e', INK); $('quip').textContent = quip;
     $('oDist').textContent = G.dist + ' m'; $('oScore').textContent = G.score.toLocaleString('en'); $('oFish').textContent = G.fish;
-    $('best').textContent = best ? 'New high score!' : 'Best score: ' + G.best.toLocaleString('en'); $('best').className = best ? 'new' : '';
+    $('best').textContent = best ? `New high score on ${G.level.name}!` : `Best on ${G.level.name}: ` + G.best.toLocaleString('en'); $('best').className = best ? 'new' : '';
     this.scene(); this.show('over'); this.playing(false);
   },
   /** Dinner is served, and dinner is not happy about it. */
@@ -1489,6 +1506,8 @@ const UI = {
     const fill = (id, label, item, art) => { const el = $(id), d = document.createElement('div'), s = document.createElement('small'); s.textContent = label; d.append(s, item.name); el.replaceChildren(art, d); el.setAttribute('aria-label', label + ': ' + item.name + '. Change'); };
     fill('pickCat', 'Your cat', Game.cat, this.head(Game.cat)); fill('pickBoard', 'Your board', Game.board, this.plank(Game.board));
   },
+  setLevel(l) { Game.setLevel(l); Store.set('level', l.id); this.markLevel(); },
+  markLevel() { [...$('levels').children].forEach((b, i) => b.setAttribute('aria-checked', LEVELS[i] === Game.level)); },
   openPicker(tab, from) { this.from = from; this.show('picker'); this.setTab(tab); $('picker').scrollTop = 0; },
   closePicker() { Store.set('cat', Game.cat.id); Store.set('board', Game.board.id); },
   setTab(tab) {
@@ -1526,6 +1545,12 @@ const UI = {
     const tip = (c, t) => { const e = document.createElement('span'); e.className = c; e.textContent = t; return e; };
     $('how').replaceChildren(tip('short', this.touch ? 'Hold left or right to steer. Tap JUMP to hop.' : 'Grab fish. Hit ramps. Outrun the rat.'), tip('long', this.touch ? 'Hold left or right to steer. Tap JUMP or flick up to hop. Grab fish, hit ramps, outrun the rat.' : 'Steer with ← → or A D. Space jumps, and jumps again to spin. Grab fish, hit ramps, outrun the rat.'));
     $('homeRow').hidden = !(navigator.standalone === true || matchMedia('(display-mode: standalone)').matches);
+    $('levels').replaceChildren(...LEVELS.map(l => {
+      const b = document.createElement('button'); b.textContent = l.name; b.setAttribute('role', 'radio');
+      b.addEventListener('click', e => { this.setLevel(l); Sound.trick(); if (e.detail) b.blur(); });      // after a click, Space still means play
+      return b;
+    }));
+    Game.setLevel(Game.level); this.markLevel();
     const i = View.catFace(CATS[0]); const ic = document.createElement('canvas'); ic.width = i.width; ic.height = i.height; ic.getContext('2d').drawImage(i, 0, 0); ic.style.height = '22px'; $('winicon').append(ic);
     const on = (id, fn) => $(id).addEventListener('click', fn);
     on('play', () => this.start()); on('again', () => this.start()); on('restart', () => { Sound.hush(false); this.start(); }); on('resume', () => this.resume()); on('pauseBtn', () => this.pause());
