@@ -1055,8 +1055,8 @@ const Game = {
   state: 'title', time: 0, track: [],
   cat: CATS.find(c => c.id === Store.get('cat', 'waffles')) || CATS[0], board: BOARDS.find(b => b.id === Store.get('board', 'tuna')) || BOARDS[0],
   level: LEVELS.find(l => l.id === Store.get('level', 'easy')) || LEVELS[0],
-  /** Each level keeps its own records. Easy uses the original names, so older scores carry over. */
-  bestKey(k) { return this.level.id === 'easy' ? k : k + '.' + this.level.id; },
+  /** Each level keeps its own records. */
+  bestKey(k) { return k + '.' + this.level.id; },
   setLevel(l) { this.level = l; this.best = Store.get(this.bestKey('best'), 0); this.bestDist = Store.get(this.bestKey('bestDist'), 0); },
 
   reset(state) {
