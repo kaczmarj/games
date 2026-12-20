@@ -14,16 +14,24 @@ On GitHub Pages, the site is served straight from the repository with no build s
 
 ## Install on a phone
 
-The whole collection installs as one app, and the games work offline. Open the site, then:
+The whole collection installs as one app. Open the site, then:
 
 - **iPhone:** in Safari, tap Share, then **Add to Home Screen**.
 - **Android:** in Chrome, open the menu, then tap **Add to Home screen** or **Install app**.
+
+## Play offline
+
+Open the site once with a good connection and wait for **✓ Saved. Every game works offline.** After that, games open from the phone straight away, with a weak signal or none.
+
+Install it on iPhone: Safari can delete the saved games after a week or so without a visit, but not from an app on the Home Screen. The installed app keeps its own copy, so open it once while connected too.
+
+Updates download in the background when the menu or a game opens with a connection, and show up the next time that page opens.
 
 ## Add a game
 
 1. Create a directory with the game's `index.html` and a 9:16 `cover.jpg`. Use relative paths for any other files.
 2. Copy the `<li>` in the root `index.html` and update its link, cover, title and description.
-3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline.
+3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline. Don't load fonts, scripts or images from other sites.
 4. Copy the manifest, icon and `apple-mobile-web-app` tags from Feed the Fat Cat's `<head>`. Give the game its own link back to `../`, because the installed app has no back button on iPhone.
 5. Add the game to the list above.
 

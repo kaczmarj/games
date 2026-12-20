@@ -24,7 +24,8 @@
   main { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   main { max-width: 720px; margin: 0 auto; }
   h1 { margin: 0; font-size: clamp(36px, 8vw, 56px); line-height: 1.1; font-weight: 900; }
-  header p { margin: 10px 0 36px; }
+  header p { margin: 10px 0 0; }
+  header #offline { min-height: 1.5em; margin: 4px 0 30px; font-weight: 800; color: #ffd76a; }
   .games { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
   .game {
     display: flex; overflow: hidden; border-radius: 20px;
@@ -51,6 +52,7 @@
   <header>
     <h1>Jakub’s Games</h1>
     <p>Fun little games. Nothing to install, just click and play.</p>
+    <p id="offline" role="status"></p>
   </header>
 
   <ul class="games">
@@ -80,7 +82,23 @@
 <script>
   // Makes the whole collection installable and playable offline. Needs https or localhost.
   if ('serviceWorker' in navigator && window.isSecureContext && location.protocol !== 'file:') {
-    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    // update() looks for new games right away; browsers may otherwise put that off.
+    const register = () => navigator.serviceWorker.register('sw.js').then(reg => reg.update()).catch(() => {});
+    window.addEventListener('load', register);
+    window.addEventListener('online', register);      // picks up a download that was cut off
+
+    // Ask the browser not to clear the saved games when the phone runs low on space.
+    if (navigator.standalone === true || matchMedia('(display-mode: standalone)').matches) navigator.storage?.persist?.().catch(() => {});
+
+    // Say when it is safe to go underground: every game on this page is saved, and so is the menu.
+    const needed = [new URL('./', location).href, ...[...document.querySelectorAll('.game, .game img')].map(el => el.href || el.src)];
+    (async function check() {
+      const found = await Promise.all(needed.map(url => caches.match(url)));
+      const ready = found.every(Boolean) && !!(await navigator.serviceWorker.getRegistration())?.active;
+      document.getElementById('offline').textContent = ready ? '✓ Saved. Every game works offline.'
+        : navigator.onLine ? 'Saving the games for offline play…' : 'Some games aren’t saved yet. Connect to finish.';
+      if (!ready) setTimeout(check, 1500);
+    })().catch(() => {});
   }
 </script>
 </body>
