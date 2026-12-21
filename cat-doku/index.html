@@ -18,6 +18,10 @@
     --bg: #ffe6da; --paper: #fffaf3; --cream: #fff2e4; --ink: #5a3522; --soft: #9b7461;
     --line: #c98d6d; --thin: #ecd0bb; --coral: #ef6f5e; --coral-dark: #c4513f; --sun: #ffc96b;
     --teal: #2a7f80; --green: #3c9a5f; --red: #d6443f; --pink: #ff9aa8;
+    --peer: #fbe4d2; --same: #ffd8b5; --line-dark: #b0745a; --key: #fff; --bubble: #fff; --on-accent: #fff;
+    --teal-dark: #1b5a5b; --notes-bg: #eef8f7; --notes-line: #c4e3e1;
+    --good-bg: #e3f6e8; --good-ink: #23683b; --good-line: #b9e2c5; --bad-bg: #ffe4e1; --bad-ink: #a5302b;
+    --shade: rgba(150,80,50,.14); --scrim: rgba(90,53,34,.42); --pattern: none;
     --face: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", "Trebuchet MS", system-ui, sans-serif;
     --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px);
     --sl: env(safe-area-inset-left, 0px); --sr: env(safe-area-inset-right, 0px);
@@ -31,7 +35,7 @@
   body {
     position: fixed; inset: 0; font-family: var(--face); color: var(--ink);
     background-color: var(--bg);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23f7cdb9' opacity='.55'%3E%3Cg transform='translate(18 20) rotate(-18)'%3E%3Cellipse cx='12' cy='16' rx='5.5' ry='4.6'/%3E%3Cellipse cx='5.5' cy='10' rx='2.3' ry='3'/%3E%3Cellipse cx='9.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='14.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='18.5' cy='10' rx='2.3' ry='3'/%3E%3C/g%3E%3Cg transform='translate(76 74) rotate(22)'%3E%3Cellipse cx='12' cy='16' rx='5.5' ry='4.6'/%3E%3Cellipse cx='5.5' cy='10' rx='2.3' ry='3'/%3E%3Cellipse cx='9.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='14.5' cy='5.5' rx='2.3' ry='3'/%3E%3Cellipse cx='18.5' cy='10' rx='2.3' ry='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    background-image: var(--pattern); transition: background-color .3s;
   }
   [hidden] { display: none !important; }
   button, a.btn { font-family: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
@@ -47,11 +51,11 @@
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 8px 18px;
     border: 0; border-radius: 16px; background: var(--paper); color: var(--ink); text-decoration: none;
-    font-size: 17px; font-weight: 800; box-shadow: 0 4px 0 var(--thin), 0 5px 14px rgba(150,80,50,.12);
+    font-size: 17px; font-weight: 800; box-shadow: 0 4px 0 var(--thin), 0 5px 14px var(--shade);
     transition: transform .08s, box-shadow .08s;
   }
   .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
-  .btn.main { background: var(--coral); color: #fff; box-shadow: 0 4px 0 var(--coral-dark), 0 6px 16px rgba(239,111,94,.3); }
+  .btn.main { background: var(--coral); color: var(--on-accent); box-shadow: 0 4px 0 var(--coral-dark), 0 6px 16px var(--shade); }
   .btn.main:active { box-shadow: 0 1px 0 var(--coral-dark); }
   .btn.wide { width: 100%; }
   .row { display: flex; gap: 10px; width: 100%; }
@@ -63,7 +67,7 @@
   .logo { display: flex; flex-direction: column; align-items: center; margin-bottom: 6px; }
   .logo .cat { width: 150px; height: 107px; }
   h1 { margin: -6px 0 0; font-size: 54px; line-height: 1; font-weight: 900; letter-spacing: -.01em; position: relative; z-index: 1; }
-  h1 span { display: inline-block; text-shadow: 0 4px 0 #fff, 0 6px 0 var(--thin); }
+  h1 span { display: inline-block; text-shadow: 0 4px 0 var(--paper), 0 6px 0 var(--thin); }
   h1 span:nth-child(1) { color: var(--coral); transform: rotate(-6deg); }
   h1 span:nth-child(2) { color: #f39a4a; transform: translateY(-3px) rotate(4deg); }
   h1 span:nth-child(3) { color: var(--teal); transform: rotate(-3deg); }
@@ -76,11 +80,11 @@
   .level {
     position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 14px;
     padding: 14px 16px; border-radius: 22px; background: var(--paper);
-    box-shadow: 0 5px 0 var(--thin), 0 8px 20px rgba(150,80,50,.1);
+    box-shadow: 0 5px 0 var(--thin), 0 8px 20px var(--shade);
   }
   .level .badge {
     grid-row: span 2; width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center;
-    font-size: 34px; line-height: 1; background: var(--c, #ffe1cf);
+    font-size: 34px; line-height: 1; background: var(--c, var(--cream));
   }
   .level h2 { margin: 0; font-size: 21px; line-height: 1.1; font-weight: 900; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
   .level h2 small { font-size: 13px; font-weight: 800; color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
@@ -92,6 +96,7 @@
   .level .btn { min-height: 46px; font-size: 16px; padding: 6px 10px; }
   .level .btn small { font-weight: 700; opacity: .85; font-variant-numeric: tabular-nums; }
   .home-foot { margin: 18px 0 8px; }
+  .home-foot .btn { font-size: 15px; padding: 6px 8px; }
 
   /* ---------- Game ---------- */
   #play { --size: min(calc(100vw - 20px - var(--sl) - var(--sr)), calc(100vh - 330px - var(--st) - var(--sb)), 540px); }
@@ -119,29 +124,73 @@
   .bubble {
     position: absolute; bottom: calc(100% + 4px); right: calc(5% + min(var(--size) * .27, 140px) + 6px); z-index: 4;
     max-width: min(60%, 300px); padding: 9px 14px; border-radius: 18px 18px 4px 18px;
-    background: #fff; color: var(--ink); font-size: 15px; font-weight: 800; line-height: 1.25;
-    box-shadow: 0 3px 0 var(--thin), 0 6px 16px rgba(150,80,50,.15);
+    background: var(--bubble); color: var(--ink); font-size: 15px; font-weight: 800; line-height: 1.25;
+    box-shadow: 0 3px 0 var(--thin), 0 6px 16px var(--shade);
     opacity: 0; transform: translateY(6px) scale(.95); transform-origin: 100% 100%; transition: opacity .18s, transform .18s;
     pointer-events: none;
   }
   .bubble.show { opacity: 1; transform: none; }
-  .bubble.good { background: #e3f6e8; color: #23683b; }
-  .bubble.bad { background: #ffe4e1; color: #a5302b; }
+  .bubble.good { background: var(--good-bg); color: var(--good-ink); }
+  .bubble.bad { background: var(--bad-bg); color: var(--bad-ink); }
+  .dark .cell.given { font-weight: 800; }
 
-  .cat .eh, .cat .ew, .cat .es, .cat .mo { display: none; }
-  .cat.happy .eo, .cat.shock .eo, .cat.sleep .eo { display: none; }
-  .cat.happy .eh, .cat.shock .ew, .cat.sleep .es, .cat.shock .mo { display: inline; }
-  .cat.shock .mn { display: none; }
-  .cat .eo { animation: blink 5s infinite; transform-origin: 50% 56%; transform-box: view-box; }
+  /* Cats: a mood shows some face parts and hides the rest. */
+  .cat { overflow: visible; }
+  .cat [data-part] { display: none; }
+  .cat [data-part].on { display: inline; }
+  .cat .blink { animation: blink 5s infinite; transform-origin: center; transform-box: fill-box; }
+  .cat .look { transition: transform .35s cubic-bezier(.3,1.3,.5,1); }
+  .cat .body { transform-origin: 70px 96px; transform-box: view-box; transition: transform .4s; }
   .cat .tail { animation: swish 3s ease-in-out infinite; transform-origin: 120px 86px; transform-box: view-box; }
+  .cat .earL, .cat .earR { transform-box: view-box; transition: transform .25s; }
+  .cat .earL { transform-origin: 42px 46px; } .cat .earR { transform-origin: 98px 46px; }
+  .cat.twitch .earL { animation: twitchL .4s; } .cat.twitch .earR { animation: twitchR .4s .12s; }
+  .cat[data-mood="frown"] .earL, .cat[data-mood="shock"] .earL { transform: rotate(-10deg); }
+  .cat[data-mood="frown"] .earR, .cat[data-mood="shock"] .earR { transform: rotate(10deg); }
+  .cat[data-mood="think"] .body { transform: rotate(-4deg); }
+  .cat[data-mood="yawn"] .body { animation: yawn 2.2s ease-in-out; }
+  .cat[data-mood="sleep"] .body { animation: breathe 3.2s ease-in-out infinite; }
+  .cat[data-mood="sleep"] .tail, .cat[data-mood="drowsy"] .tail { animation-duration: 8s; }
+  .cat[data-mood="happy"] .tail, .cat[data-mood="love"] .tail { animation-duration: .8s; }
+  .cat .zzz text { animation: zfloat 2.7s ease-in-out infinite; }
+  .cat .zzz text:nth-child(2) { animation-delay: .4s; } .cat .zzz text:nth-child(3) { animation-delay: .8s; }
+  .cat .dots > * { animation: dotIn .35s both; transform-box: fill-box; transform-origin: center; }
+  .cat .dots > :nth-child(2) { animation-delay: .25s; } .cat .dots > :nth-child(n+3) { animation-delay: .5s; }
+  .cat .hearts path { animation: heartUp 1.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  .cat .hearts path:nth-child(2) { animation-delay: .5s; }
   @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
   @keyframes swish { 50% { transform: rotate(14deg); } }
+  @keyframes twitchL { 40% { transform: rotate(-14deg); } }
+  @keyframes twitchR { 40% { transform: rotate(14deg); } }
+  @keyframes yawn { 30%, 70% { transform: scale(1.04, 1.08); } }
+  @keyframes breathe { 50% { transform: scale(1.02, .97); } }
+  @keyframes zfloat { 0% { opacity: 0; transform: translate(-6px, 8px); } 30%, 70% { opacity: 1; } 100% { opacity: 0; transform: translate(4px, -6px); } }
+  @keyframes dotIn { from { transform: scale(0); } }
+  @keyframes heartUp { 0% { transform: translateY(6px) scale(.6); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-10px) scale(1); opacity: 0; } }
+
+  /* Themes sheet */
+  #themes .card { max-width: 460px; }
+  #previewCat { width: 120px; height: 86px; margin: 0 auto; }
+  .card h3 { margin: 14px 2px 8px; font-size: 13px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: var(--soft); text-align: left; }
+  .choices { display: grid; gap: 8px; }
+  .choices.cats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .choices.bgs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .choices button {
+    display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; padding: 8px 4px 6px;
+    border: 3px solid transparent; border-radius: 16px; background: var(--cream); color: var(--ink);
+    font-size: 12.5px; font-weight: 800; line-height: 1.15;
+  }
+  .choices button[aria-pressed="true"] { border-color: var(--coral); background: var(--paper); }
+  .choices .cat { width: 100%; max-width: 72px; height: auto; aspect-ratio: 140 / 100; }
+  .swatch { display: grid; place-items: center; width: 100%; height: 62px; border-radius: 11px; }
+  .swatch i { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; width: 46px; padding: 3px; border-radius: 7px; }
+  .swatch b { display: grid; place-items: center; height: 19px; border-radius: 3px; font-size: 12px; font-weight: 900; font-style: normal; }
 
   #board {
     position: relative; width: var(--size); height: var(--size); padding: calc(var(--size) * .009);
     display: grid; grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr)); gap: calc(var(--size) * .009);
     background: var(--line); border-radius: calc(var(--size) * .045);
-    box-shadow: 0 6px 0 #b0745a, 0 12px 30px rgba(150,80,50,.22);
+    box-shadow: 0 6px 0 var(--line-dark), 0 12px 30px var(--shade);
   }
   .box { display: grid; grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr)); gap: 1.5px; background: var(--thin); border-radius: calc(var(--size) * .022); overflow: hidden; }
   .cell {
@@ -150,8 +199,8 @@
     font-variant-numeric: tabular-nums;
   }
   .box:nth-child(even) .cell { background: var(--cream); }
-  .box .cell.peer { background: #fbe4d2; }
-  .box .cell.same { background: #ffd8b5; }
+  .box .cell.peer { background: var(--peer); }
+  .box .cell.same { background: var(--same); }
   .box .cell.sel { background: var(--sun); }
   .cell.given { color: var(--ink); font-weight: 900; }
   .cell.clash .v { color: var(--red); }
@@ -169,7 +218,7 @@
   @keyframes pop { from { transform: scale(.4); } }
   .notes { position: absolute; inset: 4%; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); }
   .notes span { display: grid; place-items: center; font-size: calc(var(--size) * .028); font-weight: 800; color: var(--soft); border-radius: 50%; }
-  .notes span.hl { background: var(--coral); color: #fff; }
+  .notes span.hl { background: var(--coral); color: var(--on-accent); }
   .solved .cell { animation: wave .6s both; }
   @keyframes wave { 40% { transform: scale(.85); background: var(--sun); } }
 
@@ -184,28 +233,28 @@
     position: absolute; top: -7px; right: 6px; padding: 1px 7px; border-radius: 10px; font-size: 11px; font-weight: 900;
     background: var(--thin); color: var(--soft);
   }
-  .tool.on { background: var(--teal); color: #fff; box-shadow: 0 4px 0 #1b5a5b; }
+  .tool.on { background: var(--teal); color: var(--paper); box-shadow: 0 4px 0 var(--teal-dark); }
   .tool.on .flag { background: var(--sun); color: var(--ink); }
-  #checkBtn { background: #e3f6e8; color: #23683b; box-shadow: 0 4px 0 #b9e2c5; }
+  #checkBtn { background: var(--good-bg); color: var(--good-ink); box-shadow: 0 4px 0 var(--good-line); }
 
   .pad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 5px; margin-top: 12px; flex: none; }
   .pad button {
     position: relative; min-width: 0; height: clamp(52px, calc(var(--size) * .15), 66px); padding: 0; border: 0; border-radius: 14px;
-    background: #fff; color: var(--ink); font-size: clamp(24px, calc(var(--size) * .075), 34px); font-weight: 900;
+    background: var(--key); color: var(--ink); font-size: clamp(24px, calc(var(--size) * .075), 34px); font-weight: 900;
     box-shadow: 0 4px 0 var(--thin); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1;
   }
   .pad button:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
   .pad button small { position: absolute; top: 3px; right: 5px; font-size: 10px; font-weight: 800; color: var(--soft); }
   .pad button i { font-style: normal; font-size: .5em; font-weight: 800; color: var(--soft); margin-top: 2px; }
   .faces .pad button { font-size: clamp(21px, calc(var(--size) * .06), 30px); }
-  .pad.notes-on button { color: var(--teal); background: #eef8f7; box-shadow: 0 4px 0 #c4e3e1; }
+  .pad.notes-on button { color: var(--teal); background: var(--notes-bg); box-shadow: 0 4px 0 var(--notes-line); }
   .pad button.done { opacity: .35; }
 
   /* ---------- Sheets ---------- */
-  .sheet { justify-content: center; background: rgba(90,53,34,.42); z-index: 10; backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+  .sheet { justify-content: center; background: var(--scrim); z-index: 10; backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
   .card {
     width: 100%; max-width: 380px; max-height: 100%; overflow-y: auto; padding: 24px 22px 22px; border-radius: 28px;
-    background: var(--paper); text-align: center; box-shadow: 0 8px 0 var(--thin), 0 20px 50px rgba(90,53,34,.3);
+    background: var(--paper); text-align: center; box-shadow: 0 8px 0 var(--thin), 0 20px 50px var(--shade);
     animation: up .3s cubic-bezier(.2,1.4,.5,1) both;
   }
   @keyframes up { from { transform: translateY(30px) scale(.94); opacity: 0; } }
@@ -218,7 +267,7 @@
     padding: 10px 14px; border: 0; border-radius: 14px; background: var(--cream); font-size: 15px; font-weight: 800; text-align: left;
   }
   .switch i { flex: none; position: relative; width: 46px; height: 28px; border-radius: 14px; background: var(--thin); transition: background .15s; }
-  .switch i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .15s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+  .switch i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--key); transition: transform .15s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
   .switch[aria-checked="true"] i { background: var(--teal); }
   .switch[aria-checked="true"] i::after { transform: translateX(18px); }
   .rule { height: 2px; margin: 14px 0 4px; background: var(--cream); border: 0; }
@@ -261,12 +310,13 @@
 <section id="home" class="screen">
   <div>
     <div class="logo">
-      <svg class="cat" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <svg class="cat lounge" viewBox="0 0 140 100" aria-hidden="true"></svg>
       <h1 aria-label="Cat-doku"><span>C</span><span>a</span><span>t</span><span>-</span><span>d</span><span>o</span><span>k</span><span>u</span></h1>
     </div>
     <p class="tagline">Sudoku, with whiskers.</p>
     <div id="levels"></div>
     <div class="row home-foot">
+      <button class="btn" type="button" id="themesBtn">🎨 Themes</button>
       <button class="btn" type="button" id="helpBtn">How to play</button>
       <a class="btn" href="../">All games</a>
     </div>
@@ -303,7 +353,7 @@
 <!-- ============ Sheets ============ -->
 <section id="pause" class="screen sheet" role="dialog" aria-labelledby="pauseHead" hidden>
   <div class="card">
-    <svg class="cat sleep" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <svg class="cat" data-start="sleep" viewBox="0 0 140 100" aria-hidden="true"></svg>
     <h2 id="pauseHead">Cat nap</h2>
     <p>The clock is paused. Your game is saved on this device.</p>
     <button class="btn main wide" type="button" id="resumeBtn">Keep playing</button>
@@ -311,6 +361,7 @@
     <button class="switch" type="button" role="switch" data-setting="clashes" aria-checked="true">Show numbers that clash in red <i></i></button>
     <button class="switch" type="button" role="switch" data-setting="tidy" aria-checked="true">Clear notes when a number is placed <i></i></button>
     <hr class="rule">
+    <button class="btn wide" type="button" id="pauseThemesBtn">🎨 Change cat &amp; background</button>
     <button class="btn wide" type="button" id="fillNotesBtn">Pencil in every possible note</button>
     <div class="row">
       <button class="btn" type="button" id="restartBtn">Restart</button>
@@ -321,7 +372,7 @@
 
 <section id="win" class="screen sheet" role="dialog" aria-labelledby="winHead" hidden>
   <div class="card">
-    <svg class="cat happy" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <svg class="cat" data-start="love" viewBox="0 0 140 100" aria-hidden="true"></svg>
     <h2 id="winHead">Purr-fect!</h2>
     <p id="winText"></p>
     <div class="stats">
@@ -336,7 +387,7 @@
 
 <section id="confirm" class="screen sheet" role="dialog" aria-labelledby="confirmHead" hidden>
   <div class="card">
-    <svg class="cat shock" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <svg class="cat" data-start="shock" viewBox="0 0 140 100" aria-hidden="true"></svg>
     <h2 id="confirmHead"></h2>
     <p id="confirmText"></p>
     <div class="row">
@@ -354,10 +405,23 @@
       <li><b>👆</b><span>Tap a square, then tap a number. Tap the same number again to take it out.</span></li>
       <li><b>✏️</b><span>Turn on <b>Notes</b> to jot down small numbers that might fit. Tap a note again to remove it.</span></li>
       <li><b>🔍</b><span>Not sure? Tap a square and press <b>Check</b>. The cat tells you if that one number is right.</span></li>
+      <li><b>🎨</b><span>Tap <b>Themes</b> to pick your cat and background. Your cat watches you play, so leave it alone for a while and see what it does.</span></li>
       <li><b>💾</b><span>Every level saves on its own, right on this device. No internet needed.</span></li>
       <li><b>⌨️</b><span>On a keyboard: arrows move, 1–9 type, N switches notes, C checks, Backspace erases.</span></li>
     </ul>
     <button class="btn main wide" type="button" id="helpDone">Got it</button>
+  </div>
+</section>
+
+<section id="themes" class="screen sheet" role="dialog" aria-labelledby="themesHead" hidden>
+  <div class="card">
+    <svg class="cat lounge" id="previewCat" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <h2 id="themesHead">Make it yours</h2>
+    <h3>Your cat</h3>
+    <div class="choices cats" id="catChoices"></div>
+    <h3>Background</h3>
+    <div class="choices bgs" id="bgChoices"></div>
+    <button class="btn main wide" type="button" id="themesDone">Done</button>
   </div>
 </section>
 
@@ -564,27 +628,158 @@ const Engine = (() => {
 })();
 // ===== ENGINE END =====
 
-/* ================= Look ================= */
-const CAT_SVG = `
-  <g class="tail"><path d="M116 88 q24 -4 18 -30 q-3 -12 7 -16" fill="none" stroke="#e08a43" stroke-width="10" stroke-linecap="round"/></g>
-  <path d="M26 50 L30 6 L62 30 Z" fill="#f4a259"/><path d="M33 40 L35 16 L53 31 Z" fill="#ffb4b4"/>
-  <path d="M114 50 L110 6 L78 30 Z" fill="#f4a259"/><path d="M107 40 L105 16 L87 31 Z" fill="#ffb4b4"/>
-  <ellipse cx="70" cy="58" rx="50" ry="38" fill="#f4a259"/>
-  <path d="M70 21 v11 M59 23 l3 9 M81 23 l-3 9" stroke="#d9762f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="38" cy="70" r="8" fill="#ff8f8f" opacity=".45"/><circle cx="102" cy="70" r="8" fill="#ff8f8f" opacity=".45"/>
-  <g class="eo"><ellipse cx="50" cy="56" rx="6.5" ry="8.5" fill="#3b2416"/><ellipse cx="90" cy="56" rx="6.5" ry="8.5" fill="#3b2416"/>
-    <circle cx="52.5" cy="52.5" r="2.4" fill="#fff"/><circle cx="92.5" cy="52.5" r="2.4" fill="#fff"/></g>
-  <g class="eh" fill="none" stroke="#3b2416" stroke-width="4" stroke-linecap="round"><path d="M42 59 q8 -11 16 0 M82 59 q8 -11 16 0"/></g>
-  <g class="ew"><circle cx="50" cy="55" r="10" fill="#fff" stroke="#3b2416" stroke-width="2.5"/><circle cx="90" cy="55" r="10" fill="#fff" stroke="#3b2416" stroke-width="2.5"/>
-    <circle cx="50" cy="56" r="4.5" fill="#3b2416"/><circle cx="90" cy="56" r="4.5" fill="#3b2416"/></g>
-  <g class="es" fill="none" stroke="#3b2416" stroke-width="4" stroke-linecap="round"><path d="M42 56 q8 7 16 0 M82 56 q8 7 16 0"/></g>
-  <path d="M64.5 65 h11 l-5.5 6.5 z" fill="#e86a7a" stroke="#e86a7a" stroke-width="2" stroke-linejoin="round"/>
-  <g class="mn" fill="none" stroke="#5a3522" stroke-width="2.6" stroke-linecap="round"><path d="M70 72 q-4 7 -10 3 M70 72 q4 7 10 3"/></g>
-  <g class="mo"><path d="M70 72 v2" stroke="#5a3522" stroke-width="2.6"/><ellipse cx="70" cy="80" rx="5.5" ry="6" fill="#8a3434"/></g>
-  <g stroke="#8a5535" stroke-width="1.8" stroke-linecap="round" opacity=".6"><path d="M30 68 l-24 -5 M30 74 l-24 2 M110 68 l24 -5 M110 74 l24 2"/></g>
-  <g fill="#ffd6a6" stroke="#d9762f" stroke-width="2.2"><ellipse cx="43" cy="93" rx="15" ry="8.5"/><ellipse cx="97" cy="93" rx="15" ry="8.5"/></g>
-  <path d="M37 89 v6 M43 88 v7 M49 89 v6 M91 89 v6 M97 88 v7 M103 89 v6" stroke="#d9762f" stroke-width="2" stroke-linecap="round"/>`;
-document.querySelectorAll('svg.cat').forEach(svg => { svg.innerHTML = CAT_SVG; });
+/* ================= Look: cats and backgrounds ================= */
+// Every cat is drawn from one template. Coats change the colors and markings;
+// faces are parts (data-part) that a mood switches on and off.
+const COATS = {
+  ginger:    { name: 'Ginger', fur: '#f4a259', stripe: '#d9762f', paw: '#ffd6a6', pawLine: '#d9762f', ear: '#ffb4b4', iris: '#3b2416',
+               lid: '#3b2416', mouth: '#5a3522', brow: '#a85a22', nose: '#e86a7a', whisker: '#8a5535', blush: '#ff8f8f' },
+  midnight:  { name: 'Midnight', fur: '#36313d', paw: '#4b4554', pawLine: '#211d27', ear: '#d97f90', iris: '#d6e65a', slit: '#16131a',
+               lid: '#d9d2e3', mouth: '#e9e1ee', brow: '#e9e1ee', nose: '#e98a9a', whisker: '#cfc8d8', blush: '#ff8fa8' },
+  smokey:    { name: 'Smokey', fur: '#a7afb9', stripe: '#7d8691', paw: '#e8ecf0', pawLine: '#7d8691', ear: '#f3a9b5', iris: '#7cc46a', slit: '#243028',
+               lid: '#2f3640', mouth: '#3c434c', brow: '#555e69', nose: '#e98a9a', whisker: '#555e69', blush: '#ff9aa8' },
+  siamese:   { name: 'Siamese', fur: '#f6ecdd', mask: '#6b4a3a', earFur: '#6b4a3a', ear: '#c98f84', paw: '#6b4a3a', pawLine: '#4a3226', tail: '#6b4a3a',
+               iris: '#5aa9e6', slit: '#1d2a38', lid: '#f6ecdd', lidFur: '#6b4a3a', mouth: '#f6ecdd', brow: '#6b4a3a', nose: '#3a2418', whisker: '#8a6a58', blush: '#ff9aa8' },
+  calico:    { name: 'Calico', fur: '#fffaf2', outline: '#e6d2bf', patchA: '#f4a259', patchB: '#3a3232', earL: '#f4a259', earR: '#3a3232', ear: '#ffb4b4',
+               paw: '#fffaf2', pawLine: '#d9b89c', tail: '#f4a259', iris: '#d99a2b', slit: '#2a1d12', lid: '#3b2416', mouth: '#5a3522', brow: '#8a6a58',
+               nose: '#e86a7a', whisker: '#b49580', blush: '#ff8f8f' },
+  tuxedo:    { name: 'Tuxedo', fur: '#2f2c33', bib: '#fffaf5', paw: '#fffaf5', pawLine: '#cfc6be', ear: '#e98a9a', iris: '#9ad46a', slit: '#16131a',
+               lid: '#e9e1ee', mouth: '#5a3a3a', brow: '#e9e1ee', nose: '#e98a9a', whisker: '#d9d2e3', blush: '#ff8fa8' },
+  snowball:  { name: 'Snowball', fur: '#fffdf9', outline: '#e6d8cc', tail: '#eee2d6', paw: '#ffffff', pawLine: '#dccbbd', ear: '#ffbfc8', iris: '#6fb4e8', iris2: '#e8b04a', slit: '#2a2a35',
+               lid: '#6b5a50', mouth: '#6b5a50', brow: '#b8a89c', nose: '#ff9aae', whisker: '#c8b8ac', blush: '#ffa0b4' },
+  bubblegum: { name: 'Bubblegum', fur: '#f8b9cf', stripe: '#ee93b5', paw: '#ffe3ee', pawLine: '#e27aa2', ear: '#fff0f6', iris: '#4b2a5a',
+               lid: '#6a2f4f', mouth: '#7a3456', brow: '#c4588a', nose: '#e2557f', whisker: '#c4588a', blush: '#ff6f9a' },
+};
+
+let catUid = 0;
+function catSVG(key) {
+  const c = COATS[key] || COATS.ginger, id = 'cat' + (++catUid);
+  const line = c.outline ? ` stroke="${c.outline}" stroke-width="2"` : '';
+  const ear = (side, color) => side < 0
+    ? `<g class="earL"><path d="M26 50 L30 6 L62 30 Z" fill="${color}"${line}/><path d="M33 40 L35 16 L53 31 Z" fill="${c.ear}"/></g>`
+    : `<g class="earR"><path d="M114 50 L110 6 L78 30 Z" fill="${color}"${line}/><path d="M107 40 L105 16 L87 31 Z" fill="${c.ear}"/></g>`;
+  const eye = (x, iris) => `<g class="blink"><ellipse cx="${x}" cy="56" rx="6.5" ry="8.5" fill="${iris}"/>`
+    + (c.slit ? `<ellipse cx="${x}" cy="56.5" rx="2.6" ry="6.4" fill="${c.slit}"/>` : '')
+    + `<circle cx="${x + 2.5}" cy="52.5" r="2.4" fill="#fff"/></g>`;
+  const lid = x => `<path d="M${x - 7.6} 56.5 A7.6 9.6 0 0 1 ${x + 7.6} 56.5 Z" fill="${c.lidFur || c.fur}"/><path d="M${x - 7} 56.5 H${x + 7}" stroke="${c.lid}" stroke-width="3" stroke-linecap="round"/>`;
+  const wide = (x, iris) => `<circle cx="${x}" cy="55" r="10" fill="#fff" stroke="${c.lid}" stroke-width="2.5"/><circle cx="${x}" cy="56" r="5.5" fill="${iris}"/><circle cx="${x}" cy="56" r="3" fill="${c.slit || '#3b2416'}"/>`;
+  const heart = x => `<path d="M${x} 65 C${x - 8} 59 ${x - 10} 55 ${x - 10} 52 A4.8 4.8 0 0 1 ${x} 50 A4.8 4.8 0 0 1 ${x + 10} 52 C${x + 10} 55 ${x + 8} 59 ${x} 65Z" fill="#ff5a7a"/>`;
+  const markings = [
+    c.stripe ? `<path d="M70 21 v11 M59 23 l3 9 M81 23 l-3 9 M20 56 l11 2 M20 63 l10 0 M120 56 l-11 2 M120 63 l-10 0" stroke="${c.stripe}" stroke-width="4" stroke-linecap="round"/>` : '',
+    c.patchA ? `<path d="M14 40 Q22 16 54 19 Q58 31 51 40 Q36 47 14 49Z" fill="${c.patchA}"/><path d="M88 22 Q112 20 124 46 Q110 52 97 46 Q86 37 88 22Z" fill="${c.patchB}"/>` : '',
+    c.mask ? `<ellipse cx="70" cy="68" rx="27" ry="23" fill="${c.mask}" opacity=".9"/><ellipse cx="70" cy="69" rx="33" ry="28" fill="${c.mask}" opacity=".25"/>` : '',
+    c.bib ? `<ellipse cx="70" cy="84" rx="27" ry="20" fill="${c.bib}"/><path d="M70 44 Q63 60 64 70 L76 70 Q77 60 70 44Z" fill="${c.bib}"/>` : '',
+  ].join('');
+  return `
+  <defs><clipPath id="${id}"><ellipse cx="70" cy="58" rx="50" ry="38"/></clipPath></defs>
+  <g class="body">
+  <g class="tail"><path d="M116 88 q24 -4 18 -30 q-3 -12 7 -16" fill="none" stroke="${c.tail || c.fur}" stroke-width="10" stroke-linecap="round"/></g>
+  ${ear(-1, c.earL || c.earFur || c.fur)}${ear(1, c.earR || c.earFur || c.fur)}
+  <ellipse cx="70" cy="58" rx="50" ry="38" fill="${c.fur}"${line}/>
+  <g clip-path="url(#${id})">${markings}</g>
+  <circle cx="38" cy="71" r="8" fill="${c.blush}" opacity=".42"/><circle cx="102" cy="71" r="8" fill="${c.blush}" opacity=".42"/>
+  <g data-part="bf" fill="none" stroke="${c.brow}" stroke-width="3.4" stroke-linecap="round"><path d="M40 41 l15 5 M100 41 l-15 5"/></g>
+  <g data-part="bt" fill="none" stroke="${c.brow}" stroke-width="3.4" stroke-linecap="round"><path d="M41 42 q8 -7 16 -3 M84 44 h14"/></g>
+  <g class="look">
+    <g data-part="eo">${eye(50, c.iris)}${eye(90, c.iris2 || c.iris)}</g>
+    <g data-part="lid">${lid(50)}${lid(90)}</g>
+    <g data-part="ew">${wide(50, c.iris)}${wide(90, c.iris2 || c.iris)}</g>
+  </g>
+  <g data-part="eh" fill="none" stroke="${c.lid}" stroke-width="4" stroke-linecap="round"><path d="M42 59 q8 -11 16 0 M82 59 q8 -11 16 0"/></g>
+  <g data-part="es" fill="none" stroke="${c.lid}" stroke-width="4" stroke-linecap="round"><path d="M42 56 q8 7 16 0 M82 56 q8 7 16 0"/></g>
+  <g data-part="heart">${heart(50)}${heart(90)}</g>
+  <path d="M64.5 65 h11 l-5.5 6.5 z" fill="${c.nose}" stroke="${c.nose}" stroke-width="2" stroke-linejoin="round"/>
+  <g data-part="mn" fill="none" stroke="${c.mouth}" stroke-width="2.6" stroke-linecap="round"><path d="M70 72 q-4 7 -10 3 M70 72 q4 7 10 3"/></g>
+  <g data-part="mh"><path d="M70 72 v1.5" stroke="${c.mouth}" stroke-width="2.6"/><path d="M60 74 Q70 90 80 74 Z" fill="#8a3434" stroke="${c.mouth}" stroke-width="2.4" stroke-linejoin="round"/><ellipse cx="70" cy="81" rx="4.5" ry="2.6" fill="#ff8fa0"/></g>
+  <g data-part="mf" fill="none" stroke="${c.mouth}" stroke-width="2.6" stroke-linecap="round"><path d="M70 72 v3 M61 81 q9 -8 18 0"/></g>
+  <g data-part="mo"><path d="M70 72 v2" stroke="${c.mouth}" stroke-width="2.6"/><ellipse cx="70" cy="80" rx="5.5" ry="6" fill="#8a3434"/></g>
+  <g data-part="my"><ellipse cx="70" cy="81" rx="9" ry="11" fill="#8a3434" stroke="${c.mouth}" stroke-width="2"/><ellipse cx="70" cy="87" rx="5.5" ry="3.5" fill="#ff8fa0"/></g>
+  <g data-part="mt" fill="none" stroke="${c.mouth}" stroke-width="2.6" stroke-linecap="round"><path d="M70 72 v3 M63 78 q3.5 -3 7 0 t7 0"/></g>
+  <g stroke="${c.whisker}" stroke-width="1.8" stroke-linecap="round" opacity=".6"><path d="M30 68 l-24 -5 M30 74 l-24 2 M110 68 l24 -5 M110 74 l24 2"/></g>
+  </g>
+  <g fill="${c.paw}" stroke="${c.pawLine}" stroke-width="2.2"><ellipse cx="43" cy="93" rx="15" ry="8.5"/><ellipse cx="97" cy="93" rx="15" ry="8.5"/></g>
+  <path d="M37 89 v6 M43 88 v7 M49 89 v6 M91 89 v6 M97 88 v7 M103 89 v6" stroke="${c.pawLine}" stroke-width="2" stroke-linecap="round"/>
+  <g data-part="zzz" class="zzz" font-weight="900" fill="#8a7bc0"><text x="112" y="26" font-size="13">z</text><text x="122" y="14" font-size="16">z</text><text x="134" y="0" font-size="20">Z</text></g>
+  <g data-part="dots" class="dots" fill="#fff" stroke="#d8c7bb" stroke-width="1.5"><circle cx="27" cy="27" r="2.6"/><circle cx="17" cy="17" r="3.8"/>
+    <path d="M-14 4 a8 8 0 0 1 8 -10 a9 9 0 0 1 16 -2 a8 8 0 0 1 12 10 a7 7 0 0 1 -6 10 h-24 a7 7 0 0 1 -6 -8z"/><text x="3" y="9" font-size="13" font-weight="900" fill="#8a7bc0" stroke="none" text-anchor="middle">?</text></g>
+  <g data-part="hearts" class="hearts" fill="#ff5a7a"><path d="M14 30 c-5 -4 -6 -6 -6 -8 a3 3 0 0 1 6 -1 a3 3 0 0 1 6 1 c0 2 -1 4 -6 8z"/><path d="M126 24 c-5 -4 -6 -6 -6 -8 a3 3 0 0 1 6 -1 a3 3 0 0 1 6 1 c0 2 -1 4 -6 8z"/></g>`;
+}
+
+// Which face parts each mood shows.
+const MOODS = {
+  idle: 'eo mn', smile: 'eo mh', happy: 'eh mh', love: 'heart mh hearts', frown: 'eo bf mf', shock: 'ew mo',
+  yawn: 'es my', sleep: 'es mn zzz', drowsy: 'eo lid mn', think: 'eo bt mt dots', smug: 'eo lid mh',
+};
+function setMood(svg, mood) {
+  if (svg.dataset.mood === mood) return;
+  svg.dataset.mood = mood;
+  const on = new Set(MOODS[mood].split(' '));
+  svg.querySelectorAll('[data-part]').forEach(el => el.classList.toggle('on', on.has(el.dataset.part)));
+}
+function drawCat(svg, key = svg.dataset.coat || settings.cat) {
+  const mood = svg.dataset.mood || svg.dataset.start || 'idle';
+  svg.innerHTML = catSVG(key); delete svg.dataset.mood; setMood(svg, mood);
+}
+// Points a cat's eyes at a spot on the screen, or straight ahead when there is none.
+function gaze(svg, x, y) {
+  const look = svg.querySelector('.look'); if (!look) return;
+  let dx = 0, dy = 0;
+  if (x != null) {
+    const r = svg.getBoundingClientRect();
+    const vx = x - (r.left + r.width / 2), vy = y - (r.top + r.height * .56), d = Math.hypot(vx, vy) || 1;
+    const k = Math.min(1, d / (r.width * 1.2));
+    dx = vx / d * 3.6 * k; dy = vy / d * 2.8 * k;
+  }
+  look.style.transform = `translate(${dx.toFixed(2)}px, ${dy.toFixed(2)}px)`;
+}
+
+const BACKGROUNDS = {
+  peach:  { name: 'Peach Paws', shape: 'paw', vars: {} },
+  garden: { name: 'Catnip Garden', shape: 'leaf', vars: { bg: '#e1f2e4', pat: '#c3e3cb', paper: '#fbfffa', cream: '#eff8f0', ink: '#2f4a3a', soft: '#6c8b75',
+    line: '#86b995', 'line-dark': '#5f9670', thin: '#d2e8d8', peer: '#ddeee1', same: '#c8e7d0', sun: '#ffe08a', teal: '#3a6db3', 'teal-dark': '#294f85',
+    coral: '#f08a5d', 'coral-dark': '#c86b40', 'notes-bg': '#eef3fb', 'notes-line': '#c9d7ee', shade: 'rgba(50,110,70,.14)', scrim: 'rgba(30,60,40,.4)' } },
+  yarn:   { name: 'Yarn Basket', shape: 'yarn', vars: { bg: '#ece5fb', pat: '#d9cdf5', paper: '#fdfbff', cream: '#f4f0fd', ink: '#43345f', soft: '#8475a6',
+    line: '#a693d6', 'line-dark': '#8370b8', thin: '#e0d8f4', peer: '#ebe4fb', same: '#dccff8', sun: '#ffd36e', teal: '#2c8585', 'teal-dark': '#1e6262',
+    coral: '#8a63c9', 'coral-dark': '#6a47a6', 'notes-bg': '#e8f5f5', 'notes-line': '#c4e2e2', shade: 'rgba(90,60,150,.14)', scrim: 'rgba(50,35,80,.42)' } },
+  pond:   { name: 'Fish Pond', shape: 'fish', vars: { bg: '#dbeefa', pat: '#bddcf2', paper: '#fbfdff', cream: '#edf6fd', ink: '#24425a', soft: '#678aa5',
+    line: '#74a9cf', 'line-dark': '#5389b0', thin: '#cde3f2', peer: '#e1eef8', same: '#cbe3f6', sun: '#ffd97a', teal: '#7a4fc0', 'teal-dark': '#5a3596',
+    coral: '#f28b52', 'coral-dark': '#c96b36', 'notes-bg': '#f3eefb', 'notes-line': '#d9cdf1', shade: 'rgba(40,90,140,.14)', scrim: 'rgba(20,45,70,.42)' } },
+  berry:  { name: 'Strawberry Milk', shape: 'heart', vars: { bg: '#ffe1ea', pat: '#fac6d5', paper: '#fffafb', cream: '#fff0f4', ink: '#6a2f45', soft: '#a56b80',
+    line: '#e497ae', 'line-dark': '#c97892', thin: '#f6d2dd', peer: '#fde4eb', same: '#fbd1de', sun: '#ffd27a', teal: '#6f55c0', 'teal-dark': '#4f3a92',
+    coral: '#e5587f', 'coral-dark': '#b93e62', 'notes-bg': '#f1edfb', 'notes-line': '#d8cef2', shade: 'rgba(170,60,100,.14)', scrim: 'rgba(80,30,50,.42)' } },
+  night:  { name: 'Moonlit Roof', shape: 'star', dark: true, vars: { bg: '#252949', pat: '#363c6c', paper: '#343a63', cream: '#2d3359', ink: '#f3eeff', soft: '#aaa7d2',
+    line: '#4d5494', 'line-dark': '#1a1d37', thin: '#454c80', peer: '#3e4577', same: '#565ea0', sun: '#7b62cc', teal: '#8fe3d2', 'teal-dark': '#4c9d8f',
+    coral: '#ffb85c', 'coral-dark': '#c98a35', key: '#3b4270', bubble: '#3d4476', 'on-accent': '#2a2142', 'notes-bg': '#2f4a55', 'notes-line': '#24414b',
+    'good-bg': '#2c4d4a', 'good-ink': '#93e8b0', 'good-line': '#203a38', 'bad-bg': '#4d2e45', 'bad-ink': '#ffb3ae', red: '#ff8a80', green: '#86e0a4',
+    shade: 'rgba(0,0,0,.3)', scrim: 'rgba(10,10,30,.55)' } },
+};
+const BASE_VARS = { bg: '#ffe6da', pat: '#f7cdb9', paper: '#fffaf3', cream: '#fff2e4', ink: '#5a3522', soft: '#9b7461', line: '#c98d6d', 'line-dark': '#b0745a',
+  thin: '#ecd0bb', peer: '#fbe4d2', same: '#ffd8b5', sun: '#ffc96b', teal: '#2a7f80', 'teal-dark': '#1b5a5b', coral: '#ef6f5e', 'coral-dark': '#c4513f',
+  key: '#fff', bubble: '#fff', 'on-accent': '#fff', 'notes-bg': '#eef8f7', 'notes-line': '#c4e3e1', 'good-bg': '#e3f6e8', 'good-ink': '#23683b',
+  'good-line': '#b9e2c5', 'bad-bg': '#ffe4e1', 'bad-ink': '#a5302b', red: '#d6443f', green: '#3c9a5f', shade: 'rgba(150,80,50,.14)', scrim: 'rgba(90,53,34,.42)' };
+const SHAPES = {
+  paw: '<ellipse cx="12" cy="16.2" rx="5.6" ry="4.7"/><ellipse cx="4.8" cy="10" rx="2.4" ry="3.1"/><ellipse cx="9.3" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="14.7" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="19.2" cy="10" rx="2.4" ry="3.1"/>',
+  leaf: '<path d="M12 1C21 6 21 18 12 23C3 18 3 6 12 1Z"/><path d="M12 5V21M12 10l-4-3M12 14l4-3" fill="none" stroke="BG" stroke-width="1.4" stroke-linecap="round"/>',
+  yarn: '<circle cx="12" cy="12" r="9"/><path d="M5 8q7 2 13 -2M4 13q8 1 15 -5M6 18q7 -2 13 -10" fill="none" stroke="BG" stroke-width="1.4"/><path d="M18 18q5 3 3 7" fill="none" stroke="FG" stroke-width="1.6" stroke-linecap="round"/>',
+  fish: '<path d="M2 12C6 5 14 5 18 12C14 19 6 19 2 12ZM17 12L23 6.5V17.5Z"/><circle cx="7" cy="11" r="1.4" fill="BG"/>',
+  heart: '<path d="M12 21C4 15 2 11 2 8A5 5 0 0 1 12 6A5 5 0 0 1 22 8C22 11 20 15 12 21Z"/>',
+  star: '<path d="M12 2L14.6 9L22 9.3L16.2 14L18.2 21.5L12 17.2L5.8 21.5L7.8 14L2 9.3L9.4 9Z"/><circle cx="34" cy="-6" r="1.6"/><circle cx="-14" cy="30" r="1.2"/>',
+};
+function pattern(shape, fg, bg) {
+  const body = SHAPES[shape].replaceAll('BG', bg).replaceAll('FG', fg);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><g fill="${fg}">`
+    + `<g transform="translate(18 20) rotate(-18)">${body}</g><g transform="translate(76 74) rotate(22)">${body}</g></g></svg>`;
+  return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+}
+function applyTheme() {
+  const bgTheme = BACKGROUNDS[settings.theme] || BACKGROUNDS.peach, vars = Object.assign({}, BASE_VARS, bgTheme.vars);
+  const root = document.documentElement.style;
+  for (const [k, v] of Object.entries(vars)) root.setProperty('--' + k, v);
+  root.setProperty('--pattern', pattern(bgTheme.shape, vars.pat, vars.bg));
+  document.querySelector('meta[name="theme-color"]').content = vars.bg;
+  document.body.classList.toggle('dark', !!bgTheme.dark);
+  document.querySelectorAll('svg.cat').forEach(svg => drawCat(svg));
+}
 
 const LEVELS = {
   easy:   { name: 'Kitten',    label: 'Easy',   paws: 1, face: '🐱', color: '#ffe1cf', blurb: 'A gentle warm-up' },
@@ -602,7 +797,9 @@ const store = {
   set(key, value) { try { localStorage.setItem('cat-doku:' + key, JSON.stringify(value)); } catch { /* storage is full or blocked */ } },
   del(key) { try { localStorage.removeItem('cat-doku:' + key); } catch { /* blocked */ } },
 };
-const settings = Object.assign({ faces: false, clashes: true, tidy: true }, store.get('settings'));
+const settings = Object.assign({ faces: false, clashes: true, tidy: true, cat: 'ginger', theme: 'peach' }, store.get('settings'));
+if (!COATS[settings.cat]) settings.cat = 'ginger';
+if (!BACKGROUNDS[settings.theme]) settings.theme = 'peach';
 const stats = store.get('stats') || {};
 
 const isGrid = (a, max) => Array.isArray(a) && a.length === 81 && a.every(x => Number.isInteger(x) && x >= 0 && x <= max);
@@ -631,7 +828,7 @@ const clock = ms => {
   return h ? `${h}:${String(m).padStart(2, '0')}:${sec}` : `${m}:${sec}`;
 };
 const pick = list => list[Math.floor(Math.random() * list.length)];
-const sheets = ['pause', 'win', 'confirm', 'help', 'loading'];
+const sheets = ['pause', 'win', 'confirm', 'help', 'loading', 'themes'];
 const openSheet = () => sheets.some(id => !$('#' + id).hidden);
 function show(id) { $('#' + id).hidden = false; $('#' + id).querySelector('button')?.focus({ preventScroll: true }); }
 function hide(id) { $('#' + id).hidden = true; }
@@ -699,6 +896,7 @@ function startGame(g) {
   $('#levelLabel').textContent = LEVELS[game.level].label;
   $('#board').classList.remove('solved');
   cells.forEach(c => { c.style.animationDelay = ''; });
+  brain.lastInput = performance.now(); brain.stage = 0; brain.feel = null;
   save(); render(); resume();
 }
 
@@ -815,6 +1013,7 @@ function enter(d) {
   for (const p of cleaned) game.notes[p] &= ~bit(d);
   commit(before);
   cells[sel].classList.remove('pop'); void cells[sel].offsetWidth; cells[sel].classList.add('pop');
+  react(sel, d);
   afterPlace();
 }
 
@@ -839,7 +1038,7 @@ function undo() {
 function check() {
   if (!game || game.done) return;
   if (sel < 0) return say('Tap a square, then press Check.');
-  if (game.puzzle[sel]) return say('That one came with the puzzle. It’s always right!', 'good', 2200, 'happy');
+  if (game.puzzle[sel]) return say('That one came with the puzzle. It’s always right!', 'good', 2200, 'smug');
   const d = game.values[sel];
   if (!d) return say('That square is empty. Put a number in, then check it.');
   game.checks++;
@@ -851,6 +1050,23 @@ function check() {
     say(pick(['Hiss! That one isn’t right.', 'Nope, not that one. 🙀', 'Hmm, that number doesn’t belong there.']), 'bad', 2600, 'shock');
   }
   save(); render();
+}
+
+// The cat notices clashes and full rows, columns and boxes. It never gives away the answer.
+function react(i, d) {
+  const v = game.values;
+  if (settings.clashes && PEERS[i].some(p => v[p] === d)) {
+    if (Math.random() < .5) say(pick(['Hiss… that number is already there!', 'Uh-oh, two of the same!', 'Mrr? Look again…']), 'bad', 1800, 'frown');
+    else feel('frown', 1400);
+    return;
+  }
+  const units = [['row', Engine.R], ['column', Engine.C], ['box', Engine.B]];
+  for (const [name, of] of units) {
+    const unit = [...Array(81).keys()].filter(p => of[p] === of[i]);
+    if (unit.every(p => v[p]) && new Set(unit.map(p => v[p])).size === 9)
+      return say(pick([`A whole ${name} filled! 🐾`, `That ${name} is full!`, `One ${name} done. Purr…`]), 'good', 1800, 'happy');
+  }
+  if (Math.random() < .25) feel('smile', 1200);
 }
 
 function afterPlace() {
@@ -871,7 +1087,7 @@ function win() {
   sel = -1; render();
   $('#board').classList.add('solved');
   cells.forEach((c, i) => { c.style.animationDelay = (Engine.R[i] + Engine.C[i]) * 35 + 'ms'; });
-  say('You did it! 🎉', 'good', 2500, 'happy');
+  say('You did it! 🎉', 'good', 2500, 'love');
   $('#winTime').textContent = clock(game.elapsed);
   $('#winBest').textContent = clock(s.best);
   $('#winTimeBox').classList.toggle('new', record && s.won > 1);
@@ -895,17 +1111,155 @@ function confetti() {
   setTimeout(() => box.remove(), 5000);
 }
 
+/* ---------- The cat's moods ---------- */
+// The cat on the board watches you and has moods. Left alone it starts to think,
+// then yawns, gets drowsy and falls asleep. Moves, checks and clashes make it react.
+const brain = { feel: null, until: 0, lastInput: performance.now(), stage: 0, nextFidget: 0, lookAt: null, lookUntil: 0 };
+const pointer = { x: 0, y: 0, t: -1e9 };
+const IDLE = { think: 8000, wander: 14000, yawn: 22000, sleep: 45000 };
+
+function feel(mood, ms = 1500) {
+  brain.feel = mood; brain.until = performance.now() + ms;
+  const cat = $('#mascot');
+  cat.classList.remove('bounce', 'shake'); void cat.getBoundingClientRect();
+  if (mood === 'happy' || mood === 'love') cat.classList.add('bounce');
+  if (mood === 'shock') cat.classList.add('shake');
+  catTick();
+}
+// Any touch or key wakes the cat up.
+function poke() {
+  const asleep = brain.stage >= 4;
+  brain.lastInput = performance.now(); brain.stage = 0;
+  brain.nextFidget = Math.max(brain.nextFidget, brain.lastInput + 4000);
+  if (asleep && game && !game.done) {
+    feel('shock', 800);
+    say(pick(['Mrrp! I’m awake!', 'Wha—? I wasn’t sleeping!', '*stretches* Okay, where were we?', 'Oh! You’re back!']), '', 2000);
+  }
+}
+const hasClash = () => game && game.values.some((d, i) => d && Engine.PEERS[i].some(p => game.values[p] === d));
+
+function catTick() {
+  const cat = $('#mascot');
+  if (!game || $('#play').hidden) return;
+  const now = performance.now(), idle = now - brain.lastInput;
+  let mood = 'idle';
+  if (game.done) mood = 'love';
+  else if (!running) mood = 'sleep';
+  else {
+    if (idle > IDLE.sleep) {
+      if (brain.stage < 4) { brain.stage = 4; say(pick(['Zzz…', '*snores softly*', 'Just resting my eyes…']), '', 2200); }
+      mood = 'sleep';
+    } else if (idle > IDLE.yawn) {
+      if (brain.stage < 3) { brain.stage = 3; feel('yawn', 2300); }
+      mood = 'drowsy';
+    } else if (idle > IDLE.wander) {
+      if (brain.stage < 2) brain.stage = 2;
+      mood = 'idle';
+    } else if (idle > IDLE.think) {
+      if (brain.stage < 1) {
+        brain.stage = 1;
+        if (Math.random() < .5) say(pick(['Hmm… tricky one.', 'Let me think…', 'Which number goes where?', 'Maybe try some notes?']), '', 2400);
+      }
+      mood = 'think';
+    } else if (settings.clashes && hasClash()) mood = 'frown';
+    // Little things it does now and then while you play.
+    if (now > brain.nextFidget) {
+      brain.nextFidget = now + 4500 + Math.random() * 7000;
+      if (idle < IDLE.think || brain.stage === 2) {
+        const r = Math.random();
+        if (r < .25) feel('smile', 1600);
+        else if (r < .45) { brain.lookAt = [Math.random() * innerWidth, Math.random() * innerHeight * .6]; brain.lookUntil = now + 1400; }
+        else if (r < .65) { cat.classList.remove('twitch'); void cat.getBoundingClientRect(); cat.classList.add('twitch'); }
+        else if (r < .78) feel('smug', 1300);                      // a slow, friendly blink
+        else if (r < .86 && game.elapsed > 180000) feel('yawn', 2300); // long games get a bit sleepy
+        else if (r < .93) feel('think', 1800);
+      }
+    }
+  }
+  if (brain.feel && now < brain.until) mood = brain.feel; else brain.feel = null;
+  setMood(cat, mood);
+  watch(cat, mood);
+}
+// Where the cat looks: at a thought, around the room, at your finger or mouse, or at the selected square.
+function watch(cat, mood) {
+  const now = performance.now();
+  if (mood === 'think') {
+    const r = cat.getBoundingClientRect(); return gaze(cat, r.left - 200, r.top - 200);
+  }
+  if (now < brain.lookUntil && brain.lookAt) return gaze(cat, ...brain.lookAt);
+  if (now - pointer.t < 2500) return gaze(cat, pointer.x, pointer.y);
+  if (sel >= 0) { const r = cells[sel].getBoundingClientRect(); return gaze(cat, r.left + r.width / 2, r.top + r.height / 2); }
+  gaze(cat);
+}
+setInterval(catTick, 250);
+
+// The other cats (title, theme preview) keep busy by themselves.
+const LOUNGE = ['idle', 'idle', 'smile', 'happy', 'think', 'smug', 'yawn', 'love', 'drowsy'];
+setInterval(() => {
+  document.querySelectorAll('svg.cat.lounge').forEach(svg => {
+    if (svg.getClientRects().length === 0) return;
+    const now = performance.now();
+    if (!svg._next || now > svg._next) {
+      const mood = svg.dataset.mood === 'idle' ? pick(LOUNGE) : 'idle';
+      setMood(svg, mood);
+      svg._next = now + (mood === 'idle' ? 2200 + Math.random() * 3000 : mood === 'yawn' ? 2200 : 1600);
+    }
+    if (now - pointer.t < 3000) gaze(svg, pointer.x, pointer.y);
+    else if (!svg._wander || now > svg._wander) {
+      svg._wander = now + 1500 + Math.random() * 2500;
+      Math.random() < .4 ? gaze(svg) : gaze(svg, Math.random() * innerWidth, Math.random() * innerHeight);
+    }
+  });
+}, 300);
+
+addEventListener('pointermove', e => { pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = performance.now(); }, { passive: true });
+addEventListener('pointerdown', e => { pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = performance.now(); poke(); }, { passive: true });
+addEventListener('keydown', () => poke());
+
 /* ---------- The cat talks ---------- */
 let sayTimer = 0;
 function say(text, tone = '', ms = 2200, mood = '') {
-  const b = $('#bubble'), cat = $('#mascot');
+  const b = $('#bubble');
   b.textContent = text; b.className = 'bubble show ' + tone;
-  cat.classList.remove('happy', 'shock', 'bounce', 'shake'); void cat.getBoundingClientRect();
-  if (mood) cat.classList.add(mood, mood === 'happy' ? 'bounce' : 'shake');
+  if (mood) feel(mood, ms);
   clearTimeout(sayTimer);
-  sayTimer = setTimeout(() => { b.className = 'bubble ' + tone; cat.classList.remove('happy', 'shock'); }, ms);
+  sayTimer = setTimeout(() => { b.className = 'bubble ' + tone; }, ms);
 }
-$('#mascot').addEventListener('click', () => say(pick(['Meow!', 'Purrr…', 'Mrrp?', 'You’re doing great!', '*slow blink*', 'Feed me after this puzzle.']), '', 1800, 'happy'));
+$('#mascot').addEventListener('click', () => {
+  const [line, mood] = pick([['Meow!', 'happy'], ['Purrr…', 'smug'], ['Mrrp?', 'smile'], ['You’re doing great!', 'love'],
+    ['*slow blink*', 'smug'], ['Feed me after this puzzle.', 'smile'], ['Hey! That tickles!', 'happy'], ['*purrs loudly*', 'love']]);
+  say(line, '', 1800, mood);
+});
+
+/* ---------- Themes ---------- */
+function renderThemes() {
+  $('#catChoices').innerHTML = Object.entries(COATS).map(([key, c]) =>
+    `<button type="button" data-cat="${key}" aria-pressed="${key === settings.cat}"><svg class="cat" viewBox="0 0 140 100" aria-hidden="true" data-start="idle" data-coat="${key}"></svg><span>${c.name}</span></button>`).join('');
+  $('#catChoices').querySelectorAll('svg').forEach(svg => drawCat(svg));
+  $('#bgChoices').innerHTML = Object.entries(BACKGROUNDS).map(([key, t]) => {
+    const v = Object.assign({}, BASE_VARS, t.vars);
+    return `<button type="button" data-bg="${key}" aria-pressed="${key === settings.theme}">
+      <span class="swatch" style="background:${v.bg} ${pattern(t.shape, v.pat, v.bg)} 0 0/60px 60px">
+        <i style="background:${v.line}"><b style="background:${v.paper}"></b><b style="background:${v.sun}"></b><b style="background:${v.cream};color:${v.teal}">7</b><b style="background:${v.paper};color:${v.ink}">3</b></i>
+      </span><span>${t.name}</span></button>`;
+  }).join('');
+}
+$('#catChoices').addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]'); if (!b) return;
+  settings.cat = b.dataset.cat; store.set('settings', settings); applyTheme();
+  $('#catChoices').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const preview = $('#previewCat'); setMood(preview, 'happy'); preview._next = performance.now() + 1400;
+});
+$('#bgChoices').addEventListener('click', e => {
+  const b = e.target.closest('[data-bg]'); if (!b) return;
+  settings.theme = b.dataset.bg; store.set('settings', settings); applyTheme();
+  $('#bgChoices').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+});
+let themesFrom = '';
+function openThemes(from) { themesFrom = from; renderThemes(); show('themes'); }
+$('#themesBtn').onclick = () => openThemes('home');
+$('#pauseThemesBtn').onclick = () => { hide('pause'); openThemes('pause'); };
+$('#themesDone').onclick = () => { hide('themes'); if (themesFrom === 'pause') show('pause'); };
 
 /* ---------- Input ---------- */
 $('#board').addEventListener('click', e => {
@@ -954,6 +1308,7 @@ document.querySelectorAll('.switch').forEach(sw => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
     if (!$('#help').hidden) return hide('help');
+    if (!$('#themes').hidden) return $('#themesDone').click();
     if (!$('#pause').hidden) { hide('pause'); return resume(); }
     if (!$('#confirm').hidden) return $('#confirmNo').click();
     if (!$('#play').hidden && game && !game.done && !openSheet()) { pause(); save(); return show('pause'); }
@@ -983,6 +1338,7 @@ document.addEventListener('keydown', e => {
   if (k === 'u') return undo();
 });
 
+applyTheme();
 renderHome();
 </script>
 </body>

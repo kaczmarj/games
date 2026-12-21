@@ -8,7 +8,7 @@ Fun games that run in your browser, with nothing to install.
 - [Dress the Cat](dress-the-cat/): dress up a cat with hats, outfits, shoes, makeup and holiday looks, then save or share it.
 - [Downhill Cats](downhill-cats/): snowboard down an endless mountain, grab fish and outrun a giant rat.
 - [Jump the Cat](jump-the-cat/): pick one of ten cats and bounce from the sofa to the night sky, as high as you can.
-- [Cat-doku](cat-doku/): cat-themed sudoku in four levels, with notes, a check button and saved games.
+- [Cat-doku](cat-doku/): cat-themed sudoku in four levels, with notes, a check button, saved games, eight cats with moods and six backgrounds.
 
 ## Play locally
 
