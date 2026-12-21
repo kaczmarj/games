@@ -77,7 +77,7 @@ An emulated iPhone doesn't show the real safe areas or Safari's bars. Say what w
 
 ## Git
 
-- Work on a branch and show the result, with how to try it, before merging. `main` is the live site, so merge and push to it only when Jakub says so.
+- Work on a branch and show the result, with how to try it, before merging. `main` is the live site, so **always ask Jakub before merging or pushing to it**. Praise for the work isn't a yes to merging, and each yes covers only that batch of changes.
 - "Clean up" means removing the merged branch and its worktree.
 - Write short commit messages that say what changed for the player.
 - When a game's features change, update its descriptions in `README.md` and the root `index.html`.
