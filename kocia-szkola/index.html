@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Kocia Szkoła</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Polska gramatyka z kotami. Practise Polish cases, spelling and slang with seven teacher cats.">
+<meta name="theme-color" content="#ffe6da">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jakub's Games">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M12 44 L18 4 L46 26Z M88 44 L82 4 L54 26Z' fill='%23f4a259'/><ellipse cx='50' cy='60' rx='42' ry='34' fill='%23f4a259'/><ellipse cx='35' cy='56' rx='5.5' ry='7.5' fill='%233b2416'/><ellipse cx='65' cy='56' rx='5.5' ry='7.5' fill='%233b2416'/><path d='M44 67h12l-6 7z' fill='%23e86a7a'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16.2" rx="5.6" ry="4.7"/><ellipse cx="4.8" cy="10" rx="2.4" ry="3.1"/><ellipse cx="9.3" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="14.7" cy="5.2" rx="2.4" ry="3.1"/><ellipse cx="19.2" cy="10" rx="2.4" ry="3.1"/></symbol></svg>
+
+<section id="home" class="screen">
+  <div>
+    <div class="logo">
+      <svg class="cat lounge" data-coat="ginger" viewBox="0 0 140 100" aria-hidden="true"></svg>
+      <h1><span>Kocia</span> <span>Szkoła</span></h1>
+      <p class="tagline">Polski z kotami. Masz <b id="fish"></b><br><span class="en">Polish with cats. Tap a cat to give it a fish.</span></p>
+    </div>
+    <div class="row top-buttons">
+      <button class="btn main" type="button" id="reviewBtn"></button>
+      <button class="btn" type="button" id="missedBtn"></button>
+    </div>
+    <div id="units"></div>
+    <div class="row home-foot">
+      <button class="btn" type="button" id="settingsBtn">Ustawienia</button>
+      <a class="btn" href="../" lang="en">All games</a>
+    </div>
+  </div>
+</section>
+
+<section id="lesson" class="screen" hidden>
+  <div class="bar">
+    <button class="btn" type="button" id="closeBtn" aria-label="Zakończ lekcję"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="progress" role="progressbar" aria-label="Postęp lekcji" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <span class="purse"></span>
+    <button class="btn" type="button" id="helpBtn">Ściąga</button>
+  </div>
+  <div class="stage">
+    <svg id="teacher" class="cat" viewBox="0 0 140 100" aria-hidden="true"></svg>
+    <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
+  </div>
+  <div class="exercise" id="exercise"></div>
+  <div class="keys" id="keys" hidden></div>
+  <div class="feedback" id="feedback" hidden></div>
+</section>
+
+<section id="intro" class="screen sheet" role="dialog" aria-modal="true" aria-label="Kiedy tego używamy" hidden><div class="card "></div></section>
+<section id="cheat" class="screen sheet" role="dialog" aria-modal="true" aria-label="Ściąga" hidden><div class="card cheat"></div></section>
+<section id="end" class="screen sheet" role="dialog" aria-modal="true" aria-label="Koniec lekcji" hidden><div class="card "></div></section>
+<section id="missed" class="screen sheet" role="dialog" aria-modal="true" aria-label="Moje błędy" hidden><div class="card "></div></section>
+<section id="settings" class="screen sheet" role="dialog" aria-modal="true" aria-label="Ustawienia" hidden><div class="card "></div></section>
+<section id="confirm" class="screen sheet" role="dialog" aria-modal="true" aria-label="Potwierdzenie" hidden><div class="card "></div></section>
+
+<script src="cats.js"></script>
+<script src="content/common.js"></script>
+<script src="content/01-rodzaj.js"></script>
+<script src="content/02-biernik.js"></script>
+<script src="content/03-dopelniacz.js"></script>
+<script src="content/04-miejscownik.js"></script>
+<script src="content/05-narzednik.js"></script>
+<script src="content/06-posiadanie.js"></script>
+<script src="content/slang.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

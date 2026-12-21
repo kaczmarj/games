@@ -9,6 +9,7 @@ Fun games that run in your browser, with nothing to install.
 - [Downhill Cats](downhill-cats/): snowboard down an endless mountain, grab fish and outrun a giant rat.
 - [Jump the Cat](jump-the-cat/): pick one of ten cats and bounce from the sofa to the night sky, as high as you can.
 - [Cat-doku](cat-doku/): cat-themed sudoku in four levels, with notes, a check button, saved games, eight cats with moods and six backgrounds.
+- [Kocia Szkoła](kocia-szkola/) (Cat School): practise Polish cases, spelling and slang with seven teacher cats, short stories and spaced review.
 
 ## Play locally
 
@@ -34,7 +35,7 @@ Updates download in the background when the menu or a game opens with a connecti
 
 1. Create a directory with the game's `index.html` and a 9:16 `cover.jpg`. Use relative paths for any other files.
 2. Copy the `<li>` in the root `index.html` and update its link, cover, title and description.
-3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline. Don't load fonts, scripts or images from other sites.
+3. Add the game's page, cover and other files to `FILES` in `sw.js`, so it works offline. Don't load fonts, scripts or images from other sites. If the game has more files than its page and cover, also list them in `data-files` on its link in the root `index.html`, so the menu waits for them before it says everything is saved.
 4. Copy the manifest, icon and `apple-mobile-web-app` tags from Feed the Fat Cat's `<head>`. Give the game's home screen an **All games** link back to `../` that always shows, in the browser as well as the installed app.
 5. Add the game to the list above.
 

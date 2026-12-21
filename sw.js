@@ -14,6 +14,10 @@ const FILES = [
   'downhill-cats/', 'downhill-cats/cover.jpg',
   'jump-the-cat/', 'jump-the-cat/cover.jpg',
   'cat-doku/', 'cat-doku/cover.jpg',
+  'kocia-szkola/', 'kocia-szkola/cover.jpg', 'kocia-szkola/style.css', 'kocia-szkola/cats.js', 'kocia-szkola/game.js',
+  'kocia-szkola/content/common.js', 'kocia-szkola/content/01-rodzaj.js', 'kocia-szkola/content/02-biernik.js',
+  'kocia-szkola/content/03-dopelniacz.js', 'kocia-szkola/content/04-miejscownik.js', 'kocia-szkola/content/05-narzednik.js',
+  'kocia-szkola/content/06-posiadanie.js', 'kocia-szkola/content/slang.js',
 ];
 
 // Each file is saved by itself, so a dropped connection doesn't lose the ones that made it.

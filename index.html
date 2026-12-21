@@ -107,6 +107,17 @@
         </div>
       </a>
     </li>
+    <li>
+      <!-- data-files: what the game needs besides its page and cover, so "Saved" waits for it. -->
+      <a class="game" href="kocia-szkola/" data-files="style.css cats.js content/common.js content/01-rodzaj.js content/02-biernik.js content/03-dopelniacz.js content/04-miejscownik.js content/05-narzednik.js content/06-posiadanie.js content/slang.js game.js">
+        <img src="kocia-szkola/cover.jpg" alt="" width="540" height="960">
+        <div class="info">
+          <h2 lang="pl">Kocia Szkoła</h2>
+          <p>Cat School: practise Polish cases, spelling and slang with seven teacher cats who love fish.</p>
+          <span class="play">Play</span>
+        </div>
+      </a>
+    </li>
   </ul>
 </main>
 <script>
@@ -121,7 +132,8 @@
     if (navigator.standalone === true || matchMedia('(display-mode: standalone)').matches) navigator.storage?.persist?.().catch(() => {});
 
     // Say when it is safe to go underground: every game on this page is saved, and so is the menu.
-    const needed = [new URL('./', location).href, ...[...document.querySelectorAll('.game, .game img')].map(el => el.href || el.src)];
+    const needed = [new URL('./', location).href, ...[...document.querySelectorAll('.game, .game img')].map(el => el.href || el.src),
+      ...[...document.querySelectorAll('.game[data-files]')].flatMap(el => el.dataset.files.split(' ').map(file => new URL(file, el.href).href))];
     (async function check() {
       const found = await Promise.all(needed.map(url => caches.match(url)));
       const ready = found.every(Boolean) && !!(await navigator.serviceWorker.getRegistration())?.active;
