@@ -29,6 +29,42 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
 - **Gdy przedstawiasz kogoś** (Introducing someone): „To jest mój kolega Tomek.” „Kolega” ma -a, ale to mężczyzna, więc „mój”. / “Kolega” ends in -a but he’s a man, so “mój”.
 - **O dzieciach i zwierzakach** (Talking about kids and pets): „To dziecko lubi koty.” Jedno dziecko to „to”, nigdy „te”. / One child is “to”, never “te”.
 
+### English guide
+
+**The big idea.** Every Polish noun is masculine, feminine or neuter. It’s a property of the word, not of the thing, so a table is masculine and a lamp is feminine. You need the gender because “this”, “my”, adjectives and past-tense verbs all change to match it.
+
+- ten stół = this table (masculine)
+- ta lampa = this lamp (feminine)
+- to okno = this window (neuter)
+
+**How to tell.** Look at the last letter of the dictionary form. A consonant is usually masculine, -a is usually feminine, and -o, -e, -ę or -um is neuter. That alone gets most words right.
+
+- dom, kot, chleb = house, cat, bread: masculine
+- kawa, szkoła, ryba = coffee, school, fish: feminine
+- mleko, zdjęcie, imię, muzeum = milk, photo, first name, museum: neuter
+
+**Matching the words around it.** In the basic form, adjectives end in -y or -i for masculine, -a for feminine and -e for neuter. The same letters show up in mój, moja, moje. “Was” changes too: był, była, było.
+
+- Mój stary dom był mały. = My old house was small.
+- Moja stara szkoła była mała. = My old school was small.
+- Moje stare zdjęcie było małe. = My old photo was small.
+
+**Trap 1: men ending in -a.** Words for men are masculine even when they end in -a. The real person wins.
+
+- Mój tata jest wysoki. = My dad is tall.
+- ten kolega, ten artysta = this colleague, this (male) artist
+
+**Trap 2: feminine words with no -a.** Some feminine words end in a consonant. Words in -ość are almost always feminine. Learn the others together with ta.
+
+- Ta noc jest ciemna. = This night is dark.
+- ta sól, ta mysz, ta twarz, ta krew = this salt, mouse, face, blood
+
+**Trap 3: to or te?.** To is “this” for one neuter thing. Te is “these”. When you point something out, to also means “this is”, and then it works for any gender.
+
+- to dziecko, te koty = this child, these cats
+- To jest moja siostra. = This is my sister.
+
+
 ### Wybierz formę
 
 - `rod-01` [O zwierzakach] **Ten** kot śpi na kanapie. ✗ Ta, To
@@ -156,6 +192,43 @@ Imię: Łatka, Łatki, Łatce, Łatkę, Łatką, Łatce, Łatko!
 - **Gdy mówisz, co masz** (Saying what you have): „Mam brata, siostrę i psa.” Tak opowiadasz o rodzinie i zwierzakach. / Handy for talking about family and pets.
 - **Gdy mówisz, co lubisz** (Saying what you like): „Lubię zieloną herbatę.” Po „lubię”, „kocham” i „wolę” jest biernik. / Lubić, kochać and woleć all take the accusative.
 - **Gdy na kogoś czekasz** (Waiting for someone): „Czekam na siostrę.” „Czekać na” i „prosić o” też łączą się z biernikiem. / Czekać na and prosić o take it too.
+
+### English guide
+
+**What it’s for.** The accusative marks what the action lands on: the thing you see, have, want, eat, buy or like. English shows this with word order (“the cat sees the dog”). Polish shows it with the ending, so you can move the words around without changing who does what.
+
+- Kot widzi psa. = The cat sees the dog.
+- Psa widzi kot. = It’s the cat that sees the dog.
+
+**Three endings to know.** Words in -a change to -ę. Living masculine words (people and animals) add -a. Everything else stays as it is: masculine objects and neuter words.
+
+- kawa → Piję kawę. = I’m drinking coffee.
+- kot → Mam kota. = I have a cat.
+- chleb, mleko → Kupuję chleb i mleko. = I’m buying bread and milk.
+
+**Adjectives and “my”.** They change with the noun. Feminine: -ą on the adjective, -ę on the noun. Living masculine: -ego on the adjective, -a on the noun.
+
+- Lubię twoją siostrę. = I like your sister.
+- Widzę czarnego kota. = I see a black cat.
+- Kupuję świeży chleb. = I’m buying fresh bread.
+
+**Him, her, it.** Pronouns have their own forms: go for “him”, ją for “her”. After a preposition they start with n: niego, nią.
+
+- Widzę go. Widzę ją. = I see him. I see her.
+- Czekam na niego. = I’m waiting for him.
+
+**Small words that ask for it.** Some verbs come with a preposition plus the accusative. It’s easiest to learn each as a whole phrase.
+
+- Czekam na siostrę. = I’m waiting for my sister.
+- Proszę o rachunek. = I’d like the bill, please.
+- Dziękuję za kolację. = Thank you for dinner.
+
+**Two things that switch it off.** With “nie”, the accusative becomes the genitive. And from 5 up, the number takes over and asks for the genitive as well. 2, 3 and 4 keep the ordinary plural.
+
+- Mam kota. Nie mam kota. = I have a cat. I don’t have a cat.
+- Piję kawę. Nie piję kawy. = I drink coffee. I don’t drink coffee.
+- Mam dwa koty. Mam pięć kotów. = I have two cats. I have five cats.
+
 
 ### Wybierz formę
 
@@ -307,6 +380,46 @@ Imię: Filemon, Filemona, Filemonowi, Filemona, Filemonem, Filemonie, Filemonie!
 - **Gdy dokądś idziesz** (Going somewhere): „Idę do lekarza, a potem do babci.” „Do” działa z miejscami i z ludźmi. / “Do” works with places and with people.
 - **Życzenia** (Good wishes): „Miłego dnia! Smacznego!” To skrót od „życzę ci miłego dnia”. / Short for “I wish you…”, which takes the genitive.
 - **Gdy mówisz, czyje to jest** (Saying whose it is): „To jest samochód mojego brata.” Po polsku nie ma „’s”. Wystarczy dopełniacz. / Where English uses ’s, Polish uses the genitive.
+
+### English guide
+
+**What it’s for.** The genitive is the “of” and “none” case, and the one you’ll use most after the dictionary form. Think of three ideas: something is missing, something belongs to someone, or you’re giving an amount.
+
+- Nie ma mleka. = There’s no milk.
+- dom Mruczka = Mruczek’s house
+- szklanka wody = a glass of water
+
+**After “nie”.** If a verb normally takes the accusative, adding “nie” switches it to the genitive. Verbs that take another case stay the same.
+
+- Lubię wodę. Nie lubię wody. = I like water. I don’t like water.
+- Mam czas. Nie mam czasu. = I have time. I don’t have time.
+- Nie pomagam bratu. = I’m not helping my brother. (still dative)
+
+**After these prepositions.** Do (to), z (from), bez (without), dla (for), od (from, since) and u (at someone’s place) take the genitive. Z meaning “with” is different: it takes the instrumental.
+
+- Idę do lekarza. = I’m going to the doctor.
+- herbata bez cukru = tea without sugar
+- prezent dla mamy = a present for Mum
+- Mieszkam u babci. = I’m staying at Grandma’s.
+
+**Amounts and numbers.** Use it after measures, after words like dużo (a lot), mało (little) and kilka (a few), and after numbers from 5 up. Watch the last word of a big number: 22, 23 and 24 go back to the ordinary plural, but 12, 13 and 14 don’t.
+
+- kilogram jabłek = a kilo of apples
+- pięć kotów, dwanaście kotów = five cats, twelve cats
+- dwadzieścia dwa koty = twenty-two cats
+
+**The endings.** Words in -a take -y or -i. Neuter words take -a. Living masculine words take -a, and masculine objects take -a or -u. There’s no perfect rule for that last group, so trust your ear. In the plural, many masculine words take -ów and words in -a often just lose the -a.
+
+- woda → wody, babcia → babci = water, grandma
+- kot → kota, chleb → chleba, cukier → cukru = cat, bread, sugar
+- psy → psów, ryby → ryb = dogs, fish
+
+**Verbs and wishes that use it.** A few verbs always take the genitive: szukać (look for), bać się (be afraid of), słuchać (listen to), potrzebować (need). So do good wishes, because życzę (I wish) is understood.
+
+- Szukam kluczy. = I’m looking for my keys.
+- Boję się psa. = I’m afraid of the dog.
+- Miłego dnia! = Have a nice day!
+
 
 ### Wybierz formę
 
@@ -466,6 +579,46 @@ Imię: Śnieżka, Śnieżki, Śnieżce, Śnieżkę, Śnieżką, Śnieżce, Śnie
 - **W rozmowie** (In conversation): „Myślę o wakacjach.” Mówić, myśleć, marzyć i czytać „o” czymś. / Talking, thinking, dreaming or reading about something.
 - **Gdy się umawiasz** (Making plans): „Spotkajmy się po obiedzie.” „Po” w znaczeniu „później niż”. / “Po” meaning “after”.
 
+### English guide
+
+**What it’s for.** The locative says where something is or what you’re talking about. It’s the only case that never appears without a preposition, so the small word in front is your signal.
+
+- Mieszkam w Krakowie. = I live in Kraków.
+- Rozmawiamy o pracy. = We’re talking about work.
+
+**The prepositions.** W (in), na (on, at), o (about), po (after) and przy (by, next to). Learn them as the locative set.
+
+- Klucze są na stole. = The keys are on the table.
+- Spotkajmy się po obiedzie. = Let’s meet after lunch.
+- Stoję przy drzwiach. = I’m standing by the door.
+
+**Being there or going there.** W and na also work with the accusative when something moves to a place. Ask yourself whether you’re saying where it is (gdzie?) or where it’s going (dokąd?).
+
+- Kot śpi na stole. = The cat is sleeping on the table. (locative)
+- Kot wskoczył na stół. = The cat jumped onto the table. (accusative)
+
+**Three endings.** Most words take -e. Masculine and neuter words after k, g, ch or a soft sound take -u. Feminine words after c or a soft sound take -y or -i. In the plural, almost everything takes -ach.
+
+- w szkole, w oknie = at school, in the window
+- na dachu, w pudełku, w pokoju = on the roof, in the box, in the room
+- w pracy, w kuchni = at work, in the kitchen
+- w górach = in the mountains
+
+**Why the middle of the word changes.** The ending -e softens the consonant before it, in fixed pairs. This looks like a lot on paper, but you probably say most of these already.
+
+- t → ci: kot → o kocie = about the cat
+- d → dzi: woda → w wodzie = in the water
+- k → c: ręka → w ręce = in the hand
+- g → dz: noga → na nodze = on the leg
+- ł → l: szkoła → w szkole = at school
+
+**Words around the noun.** With masculine and neuter nouns, adjectives and “my” end in -ym or -im. With feminine nouns they end in -ej. In the plural it’s -ych or -ich.
+
+- w moim pokoju = in my room
+- w naszej lodówce = in our fridge
+- w moich butach = in my shoes
+
+
 ### Wybierz formę
 
 - `mie-01` [O zwierzakach] Kot śpi w **pudełku**. (pudełko) ✗ pudełko, pudełkiem, pudełce
@@ -599,6 +752,46 @@ Imię: Puszek, Puszka, Puszkowi, Puszka, Puszkiem, Puszku, Puszku!
 - **Ze znajomymi** (With friends): „Idę do kina z siostrą i kolegą.” Mówisz, z kim coś robisz. / Saying who you’re doing something with.
 - **Gdy czegoś szukasz** (Looking for something): „Kapcie są pod łóżkiem.” Pod, nad, za, przed i między mówią, gdzie coś jest. / Under, above, behind, in front of, between.
 
+### English guide
+
+**What it’s for.** The instrumental has four main jobs: who or what you’re with, what you use, what someone is, and certain positions such as “under” and “behind”.
+
+- Bawię się z kotem. = I’m playing with the cat.
+- Piszę długopisem. = I’m writing with a pen.
+- Jestem lekarką. = I’m a doctor. (a woman speaking)
+- Kot śpi pod łóżkiem. = The cat is sleeping under the bed.
+
+**The endings.** This is one of the easiest cases. Masculine and neuter words take -em, spelled -iem after k and g. Every word in -a takes -ą, including men such as kolega. In the plural it’s nearly always -ami.
+
+- brat → bratem, pociąg → pociągiem = brother, train
+- mama → mamą, kolega → kolegą = mum, colleague
+- koty → kotami, dzieci → dziećmi = cats, children (an exception)
+
+**With: use z.** When you mean “together with” or “containing”, use z plus the instrumental. Careful: z can also mean “from”, and then it takes the genitive.
+
+- kawa z mlekiem = coffee with milk
+- Wracam z kolegą. = I’m coming back with a friend.
+- Wracam z pracy. = I’m coming back from work. (genitive)
+
+**By and with a tool: no z.** For transport, tools and payment, the ending does the whole job. Don’t add a preposition.
+
+- Jadę autobusem. = I’m going by bus.
+- Jem łyżką. = I’m eating with a spoon.
+- Płacę kartą. = I’m paying by card.
+
+**Saying what someone is.** After “to be” and “to become”, a job or role goes in the instrumental. If you start with to jest, use the dictionary form. Adjectives on their own don’t change.
+
+- Mój brat jest kucharzem. = My brother is a cook.
+- To jest kucharz. = This is a cook.
+- Jestem zmęczony. = I’m tired. (a man speaking)
+
+**Under, above, in front, behind, between.** Pod, nad, przed, za and między take the instrumental for position. When something moves there, pod, nad, przed and za take the accusative.
+
+- Samochód stoi przed domem. = The car is in front of the house.
+- Puszek śpi za lodówką. = Puszek is sleeping behind the fridge.
+- Kot wchodzi pod łóżko. = The cat is going under the bed. (accusative)
+
+
 ### Wybierz formę
 
 - `nar-01` [O zwierzakach] Bawię się z **kotem**. (kot) ✗ kota, kotu, kot
@@ -728,6 +921,43 @@ Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
 - **Gdy mówisz o rodzinie** (Talking about family): „Moi rodzice i moja siostra mieszkają w Gdańsku.” Dla grupy z mężczyzną: moi, twoi, nasi. / Groups with a man in them take moi, twoi, nasi.
 - **Gdy opowiadasz o kimś** (Telling a story about someone): „Tomek spotkał swoją żonę w pracy.” „Jego żonę” znaczyłoby żonę innego mężczyzny! / “Jego żonę” would mean another man’s wife!
 - **Gdy czegoś szukasz** (Looking for something): „Nie mogę znaleźć swoich kluczy.” Klucze są twoje, więc „swoich”. / They’re your own keys, so swoich.
+
+### English guide
+
+**Mój, twój, nasz, wasz.** My, your, our and your (plural) match the thing that’s owned, not the owner. A man says moja kotka and a woman says mój kot.
+
+- mój kot, moja kotka, moje łóżko = my cat, my female cat, my bed
+- nasz dom, nasza kuchnia, nasze mieszkanie = our house, our kitchen, our flat
+
+**Jego, jej, ich.** His, her and their never change. That makes them the easiest ones to use.
+
+- jego kot, jego siostra = his cat, his sister
+- Rozmawiam z jej bratem. = I’m talking with her brother.
+- To jest ich samochód. = This is their car.
+
+**Swój: one’s own.** Use swój when the thing belongs to whoever is doing the action. It works for I, you, he, she, we and they. English often can’t show this difference, but in Polish it changes the meaning.
+
+- Kluska je ze swojej miski. = Kluska is eating from her own bowl.
+- Kluska je z jej miski. = Kluska is eating from her bowl. (another cat’s)
+- Lubię swoją pracę. = I like my job.
+
+**Where swój can’t go.** Swój points back to the subject, so it can’t describe the subject itself. If the owned thing is the one doing the action, use mój, jego and so on.
+
+- Moja siostra mieszka w Poznaniu. = My sister lives in Poznań.
+- Odwiedzam swoją siostrę. = I’m visiting my sister.
+
+**They change case too.** Mój, twój, nasz, wasz and swój take adjective endings to match the noun. Work out the noun’s case first.
+
+- Nie widzę mojej torby. = I can’t see my bag. (genitive)
+- Idę z moim bratem. = I’m going with my brother. (instrumental)
+- w naszym domu = in our house (locative)
+
+**Whose, and groups of people.** Whose is czyj, czyja or czyje, again matching the thing. In the plural, groups of people that include a man get a special form: moi, nasi, wasi. Everything else is moje, nasze, wasze.
+
+- Czyja jest ta miska? = Whose bowl is this?
+- Nasi rodzice lubią koty. = Our parents like cats.
+- Nasze koty lubią ryby. = Our cats like fish.
+
 
 ### Wybierz formę
 
@@ -860,6 +1090,46 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
 - **Gdy coś jest, a potem tego nie ma** (Having something, then not having it): „Mam czas. Nie mam czasu.” Jedno „nie” zmienia biernik na dopełniacz. / Adding “nie” switches accusative to genitive.
 - **Gdy mówisz, gdzie coś jest** (Going somewhere or being there): „Kot wskoczył na stół. Teraz śpi na stole.” Dokąd? Biernik. Gdzie? Miejscownik. / Movement onto it: accusative. Already there: locative.
 - **Gdy komuś pomagasz** (Helping someone): „Pomagam babci i dziękuję tacie.” Komu? To pytanie celownika. / To whom? That’s the dative question.
+
+### English guide
+
+**What a case is.** A case is a form of a word that shows its job in the sentence. English has a trace of this in “he”, “him” and “his”. Polish does it with every noun and adjective, and there are seven forms. You already use them when you speak; this lesson just gives them names.
+
+- Kot śpi. = The cat is sleeping. (the one doing it)
+- Widzę kota. = I see the cat. (the one it’s done to)
+- Daję kotu rybę. = I’m giving the cat a fish. (the one who gets it)
+
+**How to find the case.** Take the word just before the gap, then ask the question that sounds natural after it. The question belongs to one case. Do that instead of trying to recall a table.
+
+- Szukam… czego? Kluczy. = I’m looking for… what? Keys. (genitive)
+- Pomagam… komu? Babci. = I’m helping… whom? Grandma. (dative)
+- Interesuję się… czym? Muzyką. = I’m interested in… what? Music. (instrumental)
+
+**Nominative and accusative.** Nominative (mianownik) is the dictionary form, for whoever does the action. Accusative (biernik) is for what the action lands on. These two make up most simple sentences.
+
+- Mama pije kawę. = Mum (nominative) is drinking coffee (accusative).
+
+**Genitive and dative.** Genitive (dopełniacz) is for “of”, “none” and amounts, and follows do, bez, dla, od and u. Dative (celownik) is for the person who receives something: a gift, help, thanks or a feeling.
+
+- Nie ma kawy. = There’s no coffee. (genitive)
+- Dziękuję tacie. = I’m thanking Dad. (dative)
+- Dziecku jest zimno. = The child is cold. (dative)
+
+**Instrumental and locative.** Instrumental (narzędnik) is for “with”, tools, and what someone is. Locative (miejscownik) is for where something is and what you’re talking about, always after a preposition.
+
+- Jadę pociągiem z bratem. = I’m going by train with my brother. (instrumental)
+- Rozmawiamy o wakacjach. = We’re talking about the holidays. (locative)
+
+**Vocative.** Vocative (wołacz) is for speaking directly to someone. It has no question. With first names many people use the dictionary form in casual speech, but not with titles or terms of affection.
+
+- Mamo, gdzie jesteś? = Mum, where are you?
+- Dzień dobry, panie doktorze. = Good morning, doctor. (to a man)
+
+**When two forms look the same.** Kota can be accusative or genitive. Put kawa in its place, because words in -a always show the difference.
+
+- Widzę kota. Widzę kawę. = I see the cat / the coffee. (accusative)
+- Nie ma kota. Nie ma kawy. = There’s no cat / no coffee. (genitive)
+
 
 ### Który to przypadek?
 
@@ -1012,6 +1282,45 @@ Imię: Ziomek, Ziomka, Ziomkowi, Ziomka, Ziomkiem, Ziomku, Ziomku!
 - **Kiedy lepiej nie** (When not to use it): „Dzień dobry, mam pytanie.” W urzędzie, u lekarza, w pracy z szefem i do starszych, których nie znasz. / Offices, doctors, your boss, and older people you don’t know.
 - **Z nastolatkami** (With teenagers): „Essa!” Najnowsze słowa brzmią dziwnie u dorosłych i szybko znikają. / The newest words sound odd from adults and fade fast.
 
+### English guide
+
+**Who you can use it with.** Slang works with friends, siblings and people your age. With strangers, older people, teachers, doctors and offices, use dzień dobry and pan or pani. If you’re unsure, start politely and follow the other person.
+
+- Siema, co tam? = Hey, what’s up? (to a friend)
+- Dzień dobry, mam pytanie. = Good morning, I have a question. (to anyone)
+
+**Hello, bye, okay.** These are the safest slang words. They’ve been around for years, and people of many ages use them.
+
+- siema, siemka, elo = hi
+- nara, na razie = bye, see you
+- spoko, luz, git = okay, no worries, fine
+
+**Good and bad.** Many of these are said on their own after ale, which means “what a…” or “how…”.
+
+- Ale sztos! = That’s brilliant!
+- Ale lipa. = What a let-down.
+- Masakra! = What a nightmare!
+- Ale przypał. = How embarrassing. / We’re in trouble.
+
+**Everyday verbs.** These behave like normal verbs. After “nie”, the thing you don’t understand goes in the genitive.
+
+- Nie ogarniam tego. = I don’t get this.
+- Kumasz? = Do you get it?
+- Wbijaj do mnie! = Come over to mine!
+- Nie wkręcaj mnie. = Don’t mess with me.
+
+**Slang still follows the grammar.** Slang nouns change case like any other word. Getting the ending right is what makes you sound natural.
+
+- Nie mam kasy. = I have no money. (genitive)
+- bez spiny = no stress (genitive)
+- Idę z ziomkiem. = I’m going with a mate. (instrumental)
+
+**The newest words.** Words like szponcić (to be up to something), essa (a cry of triumph) and brokuł (a haircut) belong mostly to teenagers and may fade fast. It’s good to recognise them, but you don’t need to use them.
+
+- Co ty szponcisz? = What are you up to?
+- Essa! = Yes! Nailed it!
+
+
 ### Wybierz formę
 
 - `sla-01` [Ze znajomymi] „Siema!” znaczy: **Cześć!** ✗ Dziękuję!, Przepraszam!, Smacznego!
@@ -1137,6 +1446,45 @@ Imię: Pączek, Pączka, Pączkowi, Pączka, Pączkiem, Pączku, Pączku!
 - **Gdy sprzedawca pyta** (When they ask you something): „To wszystko, dziękuję.” „Co podać?” to pytanie o zamówienie, a „coś jeszcze?” o resztę zakupów. / Co podać? = What can I get you? Coś jeszcze? = Anything else?
 - **Gdy chcesz coś sprawdzić** (Checking before you buy): „Czy ta kiełbasa jest świeża? Mogę spróbować?” Można też poprosić „cienko” albo „grubo” pokrojone. / You can also ask for it sliced thin (cienko) or thick (grubo).
 - **Przy kasie** (Paying): „Ile płacę? Zapłacę kartą.” Płacisz czym? Kartą albo gotówką, bez „z”. / By card or cash: just the ending, no “z”.
+
+### English guide
+
+**How to order.** Start with poproszę (“I’d like”). Then you either name the thing, or give an amount and then the thing. That choice decides the ending.
+
+- Poproszę kiełbasę. = A sausage, please. (accusative)
+- Poproszę pół kilo kiełbasy. = Half a kilo of sausage, please. (genitive)
+
+**By weight.** Cold cuts and cheese are ordered in deka. One deka is 10 grams, so 10 deka is 100 g, a bit under a quarter of a pound. The word deka never changes, and the food goes in the genitive.
+
+- 20 deka szynki = 200 g of ham
+- 15 deka boczku = 150 g of bacon
+- kilogram kapusty kiszonej = a kilo of sauerkraut
+
+**By the piece.** One takes the accusative. 2, 3 and 4 take the ordinary plural. From 5 up you need the genitive plural. For “two”, use dwie with feminine words and dwa with the rest.
+
+- jedną kiełbasę, dwie kiełbasy, pięć kiełbas = one, two, five sausages
+- dwa kabanosy, dziesięć kabanosów = two, ten kabanosy (thin dried sausages)
+- dwa jajka, dziesięć jajek = two, ten eggs
+
+**By the container.** What’s inside goes in the genitive, just like “a jar of”.
+
+- słoik ogórków = a jar of pickles
+- kostka masła = a block of butter
+- bochenek chleba = a loaf of bread
+
+**What they’ll ask you.** The same few questions come up every time, often quickly. If you recognise them, you know what to answer.
+
+- Co podać? = What can I get you?
+- W kawałku czy w plasterkach? = In one piece or sliced?
+- Coś jeszcze? = Anything else?
+
+**Useful replies.** Paying uses the instrumental with no preposition: kartą, gotówką.
+
+- Cienko pokrojoną, proszę. = Thinly sliced, please. (for szynka or kiełbasa)
+- To wszystko, dziękuję. = That’s everything, thanks.
+- Czy ta kiełbasa jest świeża? = Is this sausage fresh?
+- Zapłacę kartą. = I’ll pay by card.
+
 
 ### Wybierz formę
 
@@ -1308,6 +1656,46 @@ Imię: Tygrys, Tygrysa, Tygrysowi, Tygrysa, Tygrysem, Tygrysie, Tygrysie!
 - **Uczulenia** (Allergies): „Czy jest pani uczulona na jakieś leki?” Do kobiety „uczulona”, do mężczyzny „uczulony”. / Uczulona for a woman, uczulony for a man.
 - **Tematy delikatne** (Sensitive questions): „Muszę zadać kilka osobistych pytań. Czy pije pan alkohol?” Takie zdanie na początku pomaga pacjentowi. / “I have to ask a few personal questions” softens what comes next.
 
+### English guide
+
+**Talking to an adult patient.** Use pan for a man and pani for a woman, with the he/she form of the verb. Never combine pan or pani with a “ty” verb. For a couple or a family, use państwo with the plural.
+
+- Czy bierze pan leki? = Do you take any medicines? (to a man)
+- Czy pali pani papierosy? = Do you smoke? (to a woman)
+- Czy mają państwo pytania? = Do you have any questions? (to a couple)
+
+**Pan and pani change case.** This is the main thing to practise. Dolega takes the dative and boli takes the accusative.
+
+- Co panu dolega? Co pani dolega? = What’s troubling you? (man / woman)
+- Co pana boli? Co panią boli? = What hurts? (man / woman)
+
+**Asking about pain.** The body part does the hurting. Go through where, since when, how strong, and whether it spreads.
+
+- Gdzie pana boli? = Where does it hurt?
+- Od kiedy panią boli? = How long has it been hurting?
+- Jak silny jest ból w skali od zera do dziesięciu? = How bad is the pain from 0 to 10?
+- Czy ból promieniuje do ręki? = Does the pain spread to your arm?
+
+**Conditions, medicines, allergies.** Three phrases use na plus the accusative: chorować na, leczyć się na and uczulony na.
+
+- Na co się pan leczy? = What conditions are you being treated for?
+- Czy choruje pani na cukrzycę? = Do you have diabetes?
+- Czy jest pani uczulona na penicylinę? = Are you allergic to penicillin?
+- Jakie leki bierze pan na stałe? = What medicines do you take regularly?
+
+**Asking about the past.** Past-tense verbs show gender: -ł for a man, -ła for a woman. The forms in -łeś and -łaś are only for people you call ty.
+
+- Czy miał pan kiedyś operację? = Have you ever had surgery? (to a man)
+- Czy brała pani dziś leki? = Have you taken your medicines today? (to a woman)
+- Kiedy zaczęły się objawy? = When did the symptoms start?
+
+**Sensitive questions.** Say why you’re asking, then ask plainly. Patients usually find a direct, calm question easier than a hint.
+
+- Muszę zadać kilka osobistych pytań. = I need to ask a few personal questions.
+- Czy pije pan alkohol? = Do you drink alcohol?
+- Kiedy miała pani ostatnią miesiączkę? = When was your last period?
+
+
 ### Wybierz formę
 
 - `wyw-01` [W gabinecie] Co **panu** dolega? {Pytasz mężczyznę.} ✗ pan, pana, panem
@@ -1445,6 +1833,47 @@ Imię: Figa, Figi, Fidze, Figę, Figą, Fidze, Figo!
 - **Badanie brzucha** (Examining the abdomen): „Proszę zgiąć kolana. Czy tu boli?” Pytaj po każdym naciśnięciu. / Ask each time you press.
 - **Po badaniu** (After the exam): „Dziękuję, może się pan ubrać.” Do kobiety: „może się pani ubrać”. / You can get dressed now.
 
+### English guide
+
+**Giving instructions.** Use proszę plus the basic form of the verb, the one in the dictionary. It’s polite and works for everyone. Don’t mix it with a command: proszę oddychaj is wrong.
+
+- Proszę usiąść. = Please sit down.
+- Proszę się położyć na plecach. = Please lie on your back.
+- Proszę nie oddychać. = Please don’t breathe.
+
+**Saying what you’re about to do.** If you act on the patient directly, use the accusative: pana, panią. If you do something for them, use the dative: panu, pani.
+
+- Zbadam pana. Zbadam panią. = I’m going to examine you. (man / woman)
+- Zmierzę panu ciśnienie. Zmierzę pani ciśnienie. = I’ll take your blood pressure. (man / woman)
+- Pobiorę panu krew. = I’ll draw some blood. (man)
+
+**Chest and breathing.** Wdech is a breath in and wydech is a breath out. Posłucham takes the genitive.
+
+- Posłucham płuc. = I’ll listen to your lungs.
+- Proszę wziąć głęboki wdech. = Take a deep breath in.
+- Proszę wstrzymać oddech. = Hold your breath.
+- Proszę zakaszleć. = Please cough.
+
+**Abdomen, eyes and movement.** Ask as you go, and show the movement if the patient hesitates.
+
+- Proszę rozluźnić brzuch. = Relax your stomach.
+- Czy boli, kiedy naciskam? = Does it hurt when I press?
+- Proszę patrzeć na mój palec. = Look at my finger.
+- Proszę zgiąć nogę. = Bend your leg.
+
+**Drawing blood.** Na czczo means fasting. Warn the patient before the needle.
+
+- Czy jest pan na czczo? = Have you had nothing to eat?
+- Proszę podwinąć rękaw i zacisnąć pięść. = Roll up your sleeve and make a fist.
+- Poczuje pan lekkie ukłucie. = You’ll feel a small prick.
+
+**With children.** With a child you can use ty and simple commands, and gentler words such as buzia and brzuszek.
+
+- Otwórz buzię. = Open your mouth.
+- Oddychaj głęboko. = Breathe deeply.
+- Pokaż, gdzie boli brzuszek. = Show me where your tummy hurts.
+
+
 ### Wybierz formę
 
 - `bad-01` [W gabinecie] Teraz zbadam **panią**. {Badasz kobietę.} ✗ pani, paniom, pana
@@ -1580,6 +2009,43 @@ Imię: Mięta, Mięty, Mięcie, Miętę, Miętą, Mięcie, Mięto!
 - **Gdy kierujesz dalej** (Referring): „Skieruję panią do okulisty.” Do lekarza, ale na badanie. / Do a doctor, but na a test.
 - **Gdy ostrzegasz** (Safety-netting): „Jeśli pojawi się duszność, proszę od razu wezwać pogotowie.” Po „jeśli” mówimy tu o przyszłości: pojawi się. / After jeśli, use the future: pojawi się.
 - **Gdy sprawdzasz zrozumienie** (Teach-back): „Czy może mi pan powtórzyć, jak brać ten lek?” To grzeczny sposób, żeby się upewnić. / A polite way to check understanding.
+
+### English guide
+
+**Explaining what’s wrong.** Use plain words. “Inflammation of…” is zapalenie plus the genitive. For good news, w normie is clearer than negatywny, which patients may take as bad.
+
+- Ma pan zapalenie płuc. = You have pneumonia.
+- Pani wyniki są w normie. = Your results are normal.
+- Poziom cukru jest za wysoki. = Your blood sugar is too high.
+
+**Prescribing.** You prescribe something for someone, so the patient is dative. The medicine is accusative, and what it’s for comes after na. A prescription is recepta; przepis is a cooking recipe.
+
+- Przepiszę panu antybiotyk. = I’ll prescribe you an antibiotic. (man)
+- Przepiszę pani lek na ból. = I’ll prescribe you something for the pain. (woman)
+- Wypiszę receptę. = I’ll write a prescription.
+
+**How much and how often.** Say the amount, how often, when and for how long. Tablets are counted like anything else: jedną tabletkę, dwie tabletki, pięć tabletek. The doses here are only language examples.
+
+- jedną tabletkę dwa razy dziennie = one tablet twice a day
+- co osiem godzin = every eight hours
+- przed jedzeniem, po jedzeniu = before food, after food
+
+**Przez or za.** These two are easy to mix up. Przez is how long something lasts. Za is how far in the future something happens.
+
+- Proszę brać lek przez tydzień. = Take the medicine for a week.
+- Proszę wrócić za tydzień. = Come back in a week.
+
+**Referring.** You refer the patient directly, so use the accusative, pana or panią. Then do plus the genitive for a doctor, or na plus the accusative for a test.
+
+- Skieruję pana do kardiologa. = I’ll refer you to a cardiologist.
+- Skieruję panią na prześwietlenie. = I’ll send you for an X-ray.
+
+**Warnings and checking.** For “if”, use jeśli with the future tense. Then ask the patient to repeat the plan, which works better than asking whether they understand.
+
+- Jeśli pojawi się duszność, proszę wezwać pogotowie. = If you become short of breath, call an ambulance.
+- Proszę nie odstawiać leku. = Please don’t stop taking the medicine.
+- Czy może mi pan powtórzyć, jak brać ten lek? = Can you tell me how you’ll take this medicine?
+
 
 ### Wybierz formę
 
@@ -1730,6 +2196,46 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
 - **Gdy dzwonisz do lekarza** (Calling a colleague): „Pacjenta boli w klatce piersiowej od godziny.” Boli kogo? Pacjenta albo pacjentkę. / Boli pacjenta, boli pacjentkę: accusative.
 - **Pytania wstydliwe** (Embarrassing topics): „Kiedy ostatnio był pan w toalecie?” Pacjent powie „załatwić się”, a w dokumentach pisze się „oddać stolec” albo „mocz”. / Patients say załatwić się; charts say stolec (stool) and mocz (urine).
 
+### English guide
+
+**Why this matters.** Patients rarely use textbook words. Many phrases sound alarming or puzzling if you take them literally. Repeat the phrase back in plain words to check, because meanings can vary by region and family.
+
+- Co to znaczy, że pana zatyka? = What do you mean when you say it “blocks” you?
+- Czy brakuje panu powietrza? = Are you short of breath?
+
+**Pain and aching.** Krzyż here is the lower back. Łamie sounds like “breaking”, but it means aching.
+
+- Strzyka mnie w krzyżu. = I get sharp twinges in my lower back.
+- Mam korzonki. = I have nerve-type back pain. (a folk label)
+- Łamie mnie w kościach. = I ache all over, as with flu.
+
+**Heart, breath and feeling faint.** These are the ones to follow up straight away.
+
+- Zatyka mnie na schodach. = I get short of breath on the stairs.
+- Serce mi kołacze. = My heart is pounding or fluttering.
+- Zrobiło mi się ciemno przed oczami. = Everything went dark. I nearly fainted.
+- Drętwieją mi palce. = My fingers go numb.
+
+**Stomach and toilet.** Patients may be shy and hint. In notes the words are stolec (stool) and mocz (urine). With children it’s kupka and siusiu.
+
+- Mam zgagę. = I have heartburn.
+- Nie mogę się załatwić. = I can’t go to the toilet. (ask which kind)
+- Mam zaparcie. Mam biegunkę. = I’m constipated. I have diarrhoea.
+
+**Past illness and medicines.** Everyday names for conditions, operations and medicines often differ from the ones in the chart.
+
+- Choruję na cukier. = I have diabetes. (chart: cukrzyca)
+- Wycięli mi woreczek. = I had my gallbladder out. (chart: pęcherzyk żółciowy)
+- Biorę coś na rozrzedzenie krwi. = I take a blood thinner. (chart: lek przeciwzakrzepowy)
+
+**Passing it on.** In a report, the word for the patient changes with the verb. Boli takes the accusative, jest niedobrze takes the dative, and skarży się na is followed by the accusative.
+
+- Pacjenta boli głowa. Pacjentkę boli głowa. = The patient has a headache. (man / woman)
+- Pacjentce jest niedobrze. = The patient feels sick. (woman)
+- Pacjent skarży się na ból brzucha. = The patient complains of abdominal pain.
+- Pacjent nie ma gorączki. = The patient has no fever.
+
+
 ### Wybierz formę
 
 - `pac-01` [W gabinecie] „Strzyka mnie w krzyżu.” Co boli? **dół pleców** ✗ środek brzucha, tył głowy, lewa stopa
@@ -1831,3 +2337,241 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
   - dni ✗ dnia, dzień: Od trzech dni. / For three days.
   - krzyżu ✗ krzyż, krzyżem: Gdzie? W krzyżu, czyli w dole pleców. / In the lower back.
   - mowa pacjentów: Pacjent opisuje grypę i ból pleców, każde własnymi słowami. / Flu symptoms and back pain, in everyday words.
+
+## Dokładniej: the longer English explanations
+
+- **spółgłoska → ten**: Every Polish noun is masculine, feminine or neuter, and the last letter usually tells you which. A noun ending in a consonant is normally masculine, so “this” is ten: ten kot, ten dom, ten stół. It’s about the word, not the thing, which is why a table is a “he”.
+- **-a → ta**: A noun ending in -a is normally feminine, so “this” is ta: ta kotka, ta kawa, ta szkoła. Any adjective with it ends in -a as well: ta mała kotka. The main exceptions are words for men, such as tata and kolega.
+- **-ę → to**: Nouns ending in -ę are neuter, so “this” is to and adjectives end in -e: to małe kocię, to ładne imię. It’s a small group. Many are baby animals (kocię, cielę), and imię (first name) is the one you’ll use most.
+- **wyjątek: ten + -a**: Some words for men end in -a: tata, kolega, mężczyzna, poeta. The real person decides the gender, so ten, mój and adjectives are all masculine: ten wysoki mężczyzna, mój tata. The surprise is that the noun itself still changes its endings like a feminine word: widzę tatę.
+- **wyjątek: ta + spółgłoska**: Some feminine nouns end in a consonant, so the last letter misleads you: ta noc, ta sól, ta mysz, ta twarz. A useful clue is the ending -ość or -ść, which is nearly always feminine (ta miłość, ta powieść). The rest are worth learning together with ta. Adjectives follow the real gender: ciemna noc.
+- **-um → to**: Words ending in -um came from Latin and are neuter: to muzeum, to akwarium, to centrum. In the singular they never change, whatever the case: w muzeum, do muzeum, przed muzeum. The ending on an adjective is the only thing that moves.
+- **-o → to**: Nouns ending in -o are neuter, so “this” is to: to ciasto, to krzesło, to okno. Adjectives with them end in -e: nowe krzesło. This is one of the most dependable patterns in Polish.
+- **-e → to**: Nouns ending in -e are normally neuter: to śniadanie, to mieszkanie, to zdjęcie. Adjectives and past-tense verbs match, so you say śniadanie było pyszne: było for “was”, and -e on the adjective.
+- **przymiotnik + rodzaj**: An adjective copies the gender of its noun. In the basic form that means -y or -i for masculine (dobry kot), -a for feminine (dobra kawa) and -e for neuter (dobre mleko). It works the same when the adjective comes after “is”: kawa jest gorąca. Find the noun first, then match it.
+- **„te” to liczba mnoga**: Te means “these”, never “this”. For one neuter thing the word is to: to dziecko, to zdjęcie. For several, it’s te: te zdjęcia, te koty. They get mixed up because neuter adjectives end in -e (to małe dziecko), so te feels as if it should match.
+- **rodzaj**: Look at the last letter. A consonant usually means ten (masculine), -a means ta (feminine), and -o, -e, -ę or -um means to (neuter). Then watch for two traps: men’s words in -a (ten kolega), and feminine words ending in a consonant (ta noc, ta mysz).
+- **wyjątki**: These are the words where the last letter misleads you. Men stay masculine even with -a (ten artysta). Sól, krew and twarz are feminine despite ending in a consonant. Neuter words are the easy group, because -o, -ę and -um almost never lie.
+- **ten, ta, to**: Every word that describes a noun has to match its gender: ten nowy obraz, ta nowa lampa, to nowe muzeum. So once you know the gender, you know the endings of “this”, “my” and every adjective. That’s why it helps to learn a noun with its ten, ta or to.
+- **biernik: -a → -ę**: The accusative marks the thing the action lands on: what you see, eat, have, buy or ask for. Words ending in -a change to -ę: kawa → piję kawę, tabletka → biorę tabletkę. Men’s words in -a do the same: tata → widzę tatę. In everyday speech the final -ę often sounds like plain -e, but you still write ę.
+- **biernik: męskie żywotne**: With masculine nouns, Polish checks whether the thing is alive. People and animals take -a when the action lands on them: kot → mam kota, sąsiad → znam sąsiada. Objects don’t change at all: mam dom, mam telefon. So it’s mam kota but mam dom, even though both words are masculine.
+- **żywotne i nieżywotne**: With masculine nouns, Polish checks whether the thing is alive. People and animals take -a when the action lands on them: kot → mam kota, sąsiad → znam sąsiada. Objects don’t change at all: mam dom, mam telefon. So it’s mam kota but mam dom, even though both words are masculine.
+- **biernik: nijakie bez zmian**: Neuter words (ending in -o, -e, -ę or -um) are easy here: the accusative is identical to the dictionary form. Piję mleko, biorę lekarstwo, mam skierowanie. If you feel like changing the ending to -ę, check whether the word really ends in -a. Only those do that.
+- **biernik: przymiotnik**: The adjective changes along with its noun. Feminine words take -ą on the adjective and -ę on the noun: nową obrożę, białą miskę, prawą rękę. Living masculine nouns take -ego and -a: czarnego kota. Notice that feminine pair, -ą then -ę. Mixing them up is one of the commonest slips.
+- **biernik: rzecz bez zmian**: When the action lands on a masculine object, or on a plural thing such as usta (mouth), nothing changes: kupuję chleb, świeży chleb, proszę otworzyć usta. Only people and animals get a special masculine ending (mam kota). So here the right answer really is the dictionary form.
+- **biernik: tę**: Ta becomes tę in the accusative: ta książka → czytam tę książkę. You’ll hear many people say tą książkę, and it’s accepted in casual speech, but in writing tę is the correct form. Tą belongs to the instrumental: z tą książką.
+- **prosić o + biernik**: English says “ask for”. Polish says prosić o, and what you’re asking for goes in the accusative: prosić o rachunek, prosić o kawę, prosić o pomoc. Rachunek is an object, so it doesn’t change, but kawa becomes kawę.
+- **czekać na + biernik**: Waiting “for” someone or something is czekać na plus the accusative: czekam na siostrę, czekam na kolację. The trap is that na can also mean “on”, and then it takes the locative: na stole. Ask what na means here. If it isn’t telling you where something is, it’s probably accusative.
+- **czekać na kogo? → biernik**: Waiting “for” someone or something is czekać na plus the accusative: czekam na siostrę, czekam na kolację. The trap is that na can also mean “on”, and then it takes the locative: na stole. Ask what na means here. If it isn’t telling you where something is, it’s probably accusative.
+- **biernik: on → go**: Pronouns change case too. “Him” or “it” for a masculine word is go: widzę go, słyszę go, lubię go. After a preposition it becomes niego: czekam na niego. For a feminine word the matching form is ją, or nią after a preposition.
+- **biernik: ona → ją**: “Her”, when the action lands on her, is ją: widzę ją, lubię ją. Jej means something else: either “her” as in ownership (jej kot), “to her” (daję jej rybę), or the form used after “not” (nie widzę jej). So a plain “I see her” is always widzę ją.
+- **biernik: ten → tego**: When the noun is a living masculine one, every word attached to it shows that too: ten sąsiad → znam tego sąsiada, znam tego miłego sąsiada. With an object nothing moves: znam ten film. So the noun’s -a and the -ego on “this” always come as a pair.
+- **22, 23, 24 → jak 2**: Look at the last word of the number. If it ends in dwa/dwie, trzy or cztery, the noun behaves as it does after 2, 3 and 4 and takes the ordinary plural: 22 koty, 24 kabanosy, 32 tabletki. The teens (12, 13, 14) are the exception and work like 5: 12 kotów.
+- **22, 32, 42 → jak 2**: Look at the last word of the number. If it ends in dwa/dwie, trzy or cztery, the noun behaves as it does after 2, 3 and 4 and takes the ordinary plural: 22 koty, 24 kabanosy, 32 tabletki. The teens (12, 13, 14) are the exception and work like 5: 12 kotów.
+- **12, 13, 14 → jak 5**: These numbers look as if they end in 2, 3 and 4, but they’re single words: dwanaście, trzynaście, czternaście. All the teens work like 5, so the noun goes in the genitive plural: 12 kotów, 14 kiełbas. Compare 22 koty, where the last word really is dwa.
+- **biernik: końcówki**: There are three patterns for one thing. Words in -a take -ę (kawa → kawę). Living masculine words take -a (pies → psa). Everything else, meaning masculine objects and neuter words, stays the same (dom, mleko). So you mostly need to ask: does it end in -a, and is it alive?
+- **biernik**: The accusative answers “what?” or “whom?” after verbs like see, have, want, eat, buy and like. Words in -a take -ę, living masculine words take -a, and objects and neuter words stay as they are. If the verb has “nie” in front of it, all of this switches to the genitive.
+- **przeczenie → dopełniacz**: When you say you don’t have, see, like or drink something, that thing moves from the accusative to the genitive: mam czas → nie mam czasu, lubię kawę → nie lubię kawy. The same goes for nie ma, “there isn’t any”: nie ma mleka. A handy way to feel it is to think “I have none of it”. Verbs that already want another case, like pomagam bratu, don’t change.
+- **nie: biernik → dopełniacz**: When you say you don’t have, see, like or drink something, that thing moves from the accusative to the genitive: mam czas → nie mam czasu, lubię kawę → nie lubię kawy. The same goes for nie ma, “there isn’t any”: nie ma mleka. A handy way to feel it is to think “I have none of it”. Verbs that already want another case, like pomagam bratu, don’t change.
+- **czyje? → dopełniacz**: Where English adds ’s or uses “of”, Polish puts the owner in the genitive and places them second: dom Mruczka is Mruczek’s house, samochód mamy is Mum’s car. The thing that’s owned can be in any case, but the owner stays genitive: w domu Mruczka.
+- **czyj? → dopełniacz**: Where English adds ’s or uses “of”, Polish puts the owner in the genitive and places them second: dom Mruczka is Mruczek’s house, samochód mamy is Mum’s car. The thing that’s owned can be in any case, but the owner stays genitive: w domu Mruczka.
+- **ilość → dopełniacz**: After a word that measures or counts, Polish uses the genitive, much like English “a glass of water”: szklanka wody, kawałek sera, dużo kotów, kilka pytań. If you can count the thing, it’s plural (dużo kotów). If you can’t, it stays singular (dużo wody).
+- **do + dopełniacz**: Do always takes the genitive, whatever it means in the sentence. It can be going to a person or place (do lekarza, do sklepu), or a limit (do pasa, down to the waist). Because the preposition fixes the case, you never have to think about the verb. The same is true of bez, dla, od and u.
+- **z (skąd?) + dopełniacz**: Z has two meanings, and each has its own case. When it means “from” or “out of”, it takes the genitive: wracam z pracy, wyszedł z kuchni. When it means “with”, it takes the instrumental: z kolegą. If you can ask skąd? (where from?), you need the genitive.
+- **bez + dopełniacz**: Bez means “without”, and it always takes the genitive: bez cukru, bez soli, bez recepty. It fits the wider pattern that things that are missing are genitive, just as in nie ma cukru. Its opposite, z meaning “with”, takes the instrumental: z cukrem.
+- **dla + dopełniacz**: Dla means “for” in the sense of “intended for someone”, and always takes the genitive: dla mamy, dla kota. Don’t confuse it with giving something to someone, which uses the dative and no preposition: kupiłam mamie kwiaty. Both are correct, but each has its own ending.
+- **szukać + dopełniacz**: Some verbs simply ask for the genitive, and szukać (to look for) is one of the commonest. English needs “for”, but Polish needs only the ending: szukam kluczy, szukam pracy. It makes some sense if you think that you don’t have the thing yet. Potrzebować (to need), słuchać and bać się work the same way.
+- **5 i więcej → dopełniacz**: Polish has two kinds of plural after numbers. 2, 3 and 4 take the ordinary plural: dwa koty, trzy tabletki. From 5 up, the number acts like a quantity, “five of cats”, so you need the genitive plural: pięć kotów, dziesięć tabletek. Masculine words often take -ów, and words in -a usually lose the -a (ryba → ryb). With bigger numbers, 22-24, 32-34 and so on go back to the ordinary plural.
+- **u + dopełniacz**: U means “at someone’s place” and always takes the genitive: u babci, u lekarza, u mnie. Use u when you’re already there and do when you’re on your way: jestem u babci, but idę do babci. Both take the genitive, so the noun looks the same.
+- **życzyć + dopełniacz**: Wishes in Polish are genitive because the verb życzyć (to wish) asks for it, even when you leave the verb out. Miłego dnia! is short for życzę miłego dnia. That explains smacznego!, miłej zabawy!, wszystkiego najlepszego! and dobrej nocy!
+- **bać się + dopełniacz**: Bać się (to be afraid) takes the genitive, with no word for “of”: boję się psa, boję się igieł. The się is part of the verb and doesn’t affect the ending. Several other verbs work this way, including szukać, słuchać and potrzebować.
+- **dopełniacz: końcówki**: Words in -a take -y or -i, with -i after k, g and soft sounds: woda → wody, sól → soli. Neuter words take -a. Masculine words are the tricky ones: living things take -a (kota), while objects take either -a (chleba, sera) or -u (cukru, czasu, domu). There’s no perfect rule for objects, so trust what sounds familiar.
+- **przyimki**: Each preposition brings its own case with it, so learning the pair saves a lot of guessing. Do, bez, dla, od and u always take the genitive. Przy and o usually take the locative. Nad and pod take the instrumental when they say where something is, and the accusative for movement.
+- **dopełniacz**: The genitive is the “of” and “none” case. It covers what’s missing (nie ma mleka), who owns something, amounts, and anything after do, bez, dla, od and u. It also joins two nouns the way “of” does: zawał serca is literally an attack of the heart, badanie krwi a test of the blood. The basic questions are kogo? and czego?
+- **miejscownik: -u po k**: Masculine and neuter nouns whose stem ends in k, g or ch take a simple -u in the locative, and nothing else changes: pudełko → w pudełku, bok → na boku, dach → na dachu. This is the easy group. Feminine words in -ka and -ga are different and change their consonant: ręka → w ręce.
+- **miejscownik: -u po ch**: Masculine and neuter nouns whose stem ends in k, g or ch take a simple -u in the locative, and nothing else changes: pudełko → w pudełku, bok → na boku, dach → na dachu. This is the easy group. Feminine words in -ka and -ga are different and change their consonant: ręka → w ręce.
+- **gdzie? na + miejscownik**: Na with the locative tells you where something already is: leży na kanapie, na stole, na plecach. If something is moving onto that place, na takes the accusative instead: kładę na stół. So ask gdzie? (where?) or dokąd? (where to?) before you choose.
+- **na + miejscownik**: Na with the locative tells you where something already is: leży na kanapie, na stole, na plecach. If something is moving onto that place, na takes the accusative instead: kładę na stół. So ask gdzie? (where?) or dokąd? (where to?) before you choose.
+- **t → ci**: The usual locative ending is -e, and it softens the consonant before it. T turns into ci: kot → o kocie, brat → o bracie, sufit → na suficie. Say it aloud and you’ll hear why: “kote” is awkward in Polish, while kocie flows. The same softening gives d → dzi and ł → l.
+- **g → dz**: Feminine words ending in -ga change g to dz before the locative -e: noga → na nodze, podłoga → na podłodze, waga → na wadze. G can’t be softened simply by adding -e, so the whole sound changes. The matching change for k is k → c: ręka → w ręce.
+- **k → c**: Feminine words ending in -ka change k to c before the locative -e: apteka → w aptece, lodówka → w lodówce, Śnieżka → o Śnieżce. A huge number of Polish words end in -ka, so this one change covers a lot. The dative has the same form: daję Śnieżce rybę.
+- **miejscownik: -ie**: After most consonants the locative ending is written -ie. The i isn’t a separate syllable; it just shows that the consonant is soft: Kraków → w Krakowie, okno → w oknie, Warszawa → w Warszawie, kino → w kinie. Kraków also swaps ó for o, which happens whenever an ending is added.
+- **żeńskie na -ca → -y**: Words ending in -ca take -y in the locative, not -e: praca → w pracy, ulica → na ulicy. C is a sound that counts as already “soft”, so there’s nothing left to soften. The genitive looks identical: wracam z pracy. The preposition tells you which one it is.
+- **liczba mnoga: -ach**: In the plural, almost every noun takes -ach in the locative, whatever its gender: góry → w górach, koty → o kotach, plecy → na plecach. This makes the plural easier than the singular. Some words, like drzwi, only exist in the plural, so they always use it: przy drzwiach.
+- **ł → l**: Ł becomes l before the locative -e: stół → na stole, szkoła → w szkole. In stół the ó also becomes o, because ó tends to turn into o once an ending follows (stół, but stoły and stole). Both changes happen for you if you remember the phrase na stole as a whole.
+- **d → dzi, a → e**: Obiad has two changes at once. The d softens to dzi before -e, and the a in the middle turns into e: obiad → po obiedzie. A few other old words do the same, such as las → w lesie and miasto → w mieście. There aren’t many, so learn them as fixed phrases.
+- **o + miejscownik**: O meaning “about” takes the locative: myślę o tobie, rozmawiamy o pracy, marzę o urlopie. Adding “nie” doesn’t change that, because the preposition is in charge, not the verb. Watch for prosić o, “to ask for”, which takes the accusative instead: proszę o kawę.
+- **o czym? → miejscownik**: O meaning “about” takes the locative: myślę o tobie, rozmawiamy o pracy, marzę o urlopie. Adding “nie” doesn’t change that, because the preposition is in charge, not the verb. Watch for prosić o, “to ask for”, which takes the accusative instead: proszę o kawę.
+- **miejscownik: moim**: For masculine and neuter nouns, words like “my” and adjectives end in -ym or -im in the locative: w moim pokoju, w dużym domu. For feminine nouns they end in -ej: w mojej kuchni. In the plural both become -ych or -ich: w moich butach.
+- **d → dzi**: D softens to dzi before the locative -e: pogoda → o pogodzie, woda → w wodzie, samochód → w samochodzie. It’s the partner of t → ci (kot → kocie). In both cases the ending -e pulls the consonant before it into a softer sound.
+- **gdzie? czy dokąd?**: Na and w can each take two cases, and the choice depends on movement. Going onto or into a place is accusative: kot wskoczył na stół. Already being there is locative: kot śpi na stole. English does something similar with “onto” and “on”. Ask dokąd? (where to?) for movement and gdzie? (where?) for position.
+- **dokąd? czy gdzie?**: Na and w can each take two cases, and the choice depends on movement. Going onto or into a place is accusative: kot wskoczył na stół. Already being there is locative: kot śpi na stole. English does something similar with “onto” and “on”. Ask dokąd? (where to?) for movement and gdzie? (where?) for position.
+- **dokąd? na + biernik**: Na and w can each take two cases, and the choice depends on movement. Going onto or into a place is accusative: kot wskoczył na stół. Already being there is locative: kot śpi na stole. English does something similar with “onto” and “on”. Ask dokąd? (where to?) for movement and gdzie? (where?) for position.
+- **gdzie? w + miejscownik**: W with the locative says where something is, or what state or form it’s in: w Krakowie, w szkole, w pracy, but also w ciąży (pregnant), w normie (normal) and w plasterkach (sliced). The locative never appears without a preposition, so w, na, o, po and przy are your signal for it.
+- **w + miejscownik**: W with the locative says where something is, or what state or form it’s in: w Krakowie, w szkole, w pracy, but also w ciąży (pregnant), w normie (normal) and w plasterkach (sliced). The locative never appears without a preposition, so w, na, o, po and przy are your signal for it.
+- **miejscownik: końcówki**: There are three endings for one thing. Most words take -e, usually with a softened consonant (kot → kocie, kanapa → kanapie). Masculine and neuter words after k, g, ch or a soft sound take -u (dachu, pokoju). Feminine words after c or a soft sound take -y or -i (pracy, kuchni).
+- **zmiany spółgłosek**: The locative ending -e softens whatever comes before it, and hard consonants change in fixed pairs: k → c, g → dz, t → ci, d → dzi, ł → l, r → rz. You already do this by ear when you say w ręce or na nodze. The same pairs turn up in the dative for feminine words.
+- **miejscownik**: The locative always comes after a preposition: w (in), na (on), o (about), po (after), przy (by). It mostly answers gdzie? or o czym? The usual ending is -e with a softened consonant, with -u or -y for some words. If there’s movement towards a place, w and na switch to the accusative.
+- **z (z kim?) + narzędnik**: Z meaning “together with” takes the instrumental: z kotem, z mamą, z kolegą. Masculine words take -em and all words in -a take -ą. Z can also mean “from”, and then it takes the genitive: z domu. If you can swap in “together with”, you want the instrumental.
+- **z kim? → narzędnik**: Z meaning “together with” takes the instrumental: z kotem, z mamą, z kolegą. Masculine words take -em and all words in -a take -ą. Z can also mean “from”, and then it takes the genitive: z domu. If you can swap in “together with”, you want the instrumental.
+- **być + narzędnik**: When you say what someone is, the noun goes in the instrumental: jestem nauczycielem, ona jest lekarką. English leaves it alone, which is why this is easy to forget. Adjectives on their own don’t change: jestem zmęczony. After to jest you also keep the dictionary form: to jest lekarz.
+- **być kim? → narzędnik**: When you say what someone is, the noun goes in the instrumental: jestem nauczycielem, ona jest lekarką. English leaves it alone, which is why this is easy to forget. Adjectives on their own don’t change: jestem zmęczony. After to jest you also keep the dictionary form: to jest lekarz.
+- **gdzie? pod + narzędnik**: Most words for place take the locative, but a small group takes the instrumental: pod (under), nad (above), przed (in front of), za (behind) and między (between). So it’s w domu but pod domem. If something moves under there, pod takes the accusative instead: kot wchodzi pod łóżko.
+- **czym? narzędnik bez „z”**: The tool or means you use goes in the instrumental with no preposition: piszę długopisem, jadę autobusem, płacę kartą, oddycham ustami. English needs “with” or “by”, so it’s tempting to add z. But z means “together with”, so jadę z autobusem would sound as if the bus were your travel companion.
+- **czym? → narzędnik**: The tool or means you use goes in the instrumental with no preposition: piszę długopisem, jadę autobusem, płacę kartą, oddycham ustami. English needs “with” or “by”, so it’s tempting to add z. But z means “together with”, so jadę z autobusem would sound as if the bus were your travel companion.
+- **po k: -iem**: The instrumental ending for masculine and neuter words is -em, but after k and g it’s spelled -iem: mleko → mlekiem, Puszek → Puszkiem, pociąg → pociągiem. Polish doesn’t normally write “ke” or “ge” in endings, so the i slips in. Notice too that Puszek loses its e.
+- **po g: -iem**: The instrumental ending for masculine and neuter words is -em, but after k and g it’s spelled -iem: mleko → mlekiem, Puszek → Puszkiem, pociąg → pociągiem. Polish doesn’t normally write “ke” or “ge” in endings, so the i slips in. Notice too that Puszek loses its e.
+- **interesować się + narzędnik**: Interesować się (to be interested in) takes the instrumental with no preposition: interesuję się historią, muzyką, sportem. English says “in”, but don’t add w. A few other verbs work the same way, such as opiekować się (to look after): opiekuję się kotem.
+- **interesować się czym? → narzędnik**: Interesować się (to be interested in) takes the instrumental with no preposition: interesuję się historią, muzyką, sportem. English says “in”, but don’t add w. A few other verbs work the same way, such as opiekować się (to look after): opiekuję się kotem.
+- **narzędnik: przymiotnik**: Adjectives and words like “my” match the noun. Masculine and neuter ones end in -ym or -im: małym kotkiem, moim bratem. Feminine ones end in -ą, just like the noun: moją siostrą. That double -ą is a good sign of the instrumental, since the accusative has -ą then -ę: moją siostrę.
+- **gdzie? przed + narzędnik**: Przed (in front of), za (behind), nad (above), pod (under) and między (between) all take the instrumental when they say where something is: przed domem, za lodówką, nad stołem, między szafą a ścianą. Think of them as one family. They take the accusative only when something moves there: idę za dom.
+- **gdzie? za + narzędnik**: Przed (in front of), za (behind), nad (above), pod (under) and między (between) all take the instrumental when they say where something is: przed domem, za lodówką, nad stołem, między szafą a ścianą. Think of them as one family. They take the accusative only when something moves there: idę za dom.
+- **gdzie? nad + narzędnik**: Przed (in front of), za (behind), nad (above), pod (under) and między (between) all take the instrumental when they say where something is: przed domem, za lodówką, nad stołem, między szafą a ścianą. Think of them as one family. They take the accusative only when something moves there: idę za dom.
+- **gdzie? między + narzędnik**: Przed (in front of), za (behind), nad (above), pod (under) and między (between) all take the instrumental when they say where something is: przed domem, za lodówką, nad stołem, między szafą a ścianą. Think of them as one family. They take the accusative only when something moves there: idę za dom.
+- **z (z czym?) + narzędnik**: Z meaning “with” takes the instrumental for things too: kanapka z serem, chleb z masłem, problemy ze snem. Use it for what something contains or comes with. Before some groups of consonants z becomes ze, simply to make it easier to say. Its opposite, bez, takes the genitive: bez sera.
+- **zostać + narzędnik**: Zostać here means “to become”, and what you become goes in the instrumental, exactly as after być: zostać weterynarzem, zostać mamą. The same verb can also mean “to stay”: zostać w domu. In that sense the instrumental isn’t needed.
+- **wyjątek: -mi**: The plural instrumental is normally -ami (kotami, siostrami), but a handful of common words take a shorter -mi: dziećmi, ludźmi, gośćmi, przyjaciółmi. There are few enough to learn as they are. You’ll hear them all the time after z: z dziećmi, z ludźmi.
+- **słowa na -a → -ą**: In the instrumental the last letter decides the ending, not the person’s gender. Kolega and tata are men, but they end in -a, so they take -ą: z kolegą, z tatą. The words around them stay masculine, which gives the slightly odd-looking z moim kolegą.
+- **być czy to jest?**: There are two ways to say what something is. With a subject before “is”, the noun goes in the instrumental: Puszek jest kotem. If you start with to, pointing something out, it stays in the dictionary form: to jest kot. Both mean nearly the same; only the pattern differs.
+- **dwa znaczenia „z”**: Z covers two English words. Meaning “with”, it takes the instrumental: z kolegą, z mlekiem. Meaning “from” or “out of”, it takes the genitive: z pracy, z Krakowa. One sentence can hold both: wracam z pracy z kolegą. Ask skąd? (where from?) or z kim? (with whom?) to choose.
+- **narzędnik: końcówki**: The instrumental is one of the most regular cases. Masculine and neuter words take -em, written -iem after k and g. Every word ending in -a takes -ą, including men such as kolega. In the plural nearly everything takes -ami. The only regular extra is a vanishing e: Puszek → Puszkiem.
+- **narzędnik**: The instrumental covers four things: who or what you’re with (z kotem), what you use (nożem), what someone is (jest kucharzem), and position with pod, nad, przed, za and między. The endings are -em or -iem for masculine and neuter words, -ą for words in -a, and -ami in the plural.
+- **czyj + rodzaj**: Polish has three words for “whose”, and you choose by the thing, not the owner. Czyj goes with masculine things (czyj kot), czyja with feminine (czyja miska) and czyje with neuter ones (czyje krzesło). They follow the same pattern as mój, moja, moje, so if you know one you know the other.
+- **mój + rodzaj**: “My”, “your” and “our” match the thing that’s owned, not the person who owns it. A man still says moja kotka, because kotka is feminine. The endings are the usual ones: none for masculine (mój, nasz), -a for feminine (moja, nasza) and -e for neuter (moje, nasze).
+- **swój + przypadek**: Swój means “one’s own” and points back to whoever is doing the action. It works for every person: I, you, she, they. It also changes case along with its noun: lubię swoją pracę (accusative), je ze swojej miski (genitive). The endings are the same as for mój, so moją → swoją.
+- **swój czy jego?**: English “his” can be unclear: “he eats from his bowl”. Whose? Polish settles it. Swój means it belongs to the one doing the action: je ze swojej miski, his own. Jego or jej means it belongs to somebody else: je z jego miski, another cat’s. So choosing the wrong one changes the meaning, not just the grammar.
+- **jego, jej, ich**: Jego (his), jej (her) and ich (their) never change, whatever the gender or case of the thing: jego kot, jego siostra, z jego siostrą. Mój, twój, nasz, wasz and swój do change. You may hear ichni or jejny at home, but they’re regional or colloquial. In standard Polish, stick with ich and jej.
+- **nasi czy nasze?**: In the plural Polish splits everything into two groups. Nasi, moi and wasi are for groups of people that include at least one man: nasi rodzice, moi bracia. Nasze, moje and wasze are for everything else: women, children, animals and things (nasze siostry, nasze koty). The verbs split the same way: byli and były.
+- **mój + przypadek**: Mój, twój, nasz and wasz change case together with the noun they describe. The endings are those of adjectives: -ego for masculine genitive (mojego brata), -im or -ym for masculine instrumental and locative (z moim bratem), -ej for feminine genitive (mojej torby). Work out the noun’s case first, then match it.
+- **swój nie opisuje podmiotu**: Swój points back to the subject, so it can’t be part of the subject itself. In “my sister lives in Poznań”, the sister is the one doing the living, so you need moja: moja siostra mieszka w Poznaniu. Once she’s no longer the subject, swój is fine: odwiedzam swoją siostrę.
+- **czyj?**: Choose the word for “whose” or “my” by the thing that’s owned: mój szalik, moja miska, moje łóżko. Jego, jej and ich never change. Swój is for something that belongs to whoever is doing the action. With a name, put the owner in the genitive: szalik Mruczka.
+- **kto? co? → mianownik**: The nominative is the dictionary form, used for the subject: whoever or whatever does the action or simply is somewhere. Word order won’t tell you, because Polish can put the subject last: na stole stoi herbata. Ask who or what is doing the verb. What’s standing there? Herbata.
+- **to jest + mianownik**: After to jest (“this is”), or when jest just means “there is”, the noun stays in the dictionary form: to jest moja siostra, jest świeża kaszanka. Two things change that. “Not” brings in the genitive: nie ma kaszanki. And saying what a named person is brings in the instrumental: Ania jest lekarką.
+- **jest + mianownik**: After to jest (“this is”), or when jest just means “there is”, the noun stays in the dictionary form: to jest moja siostra, jest świeża kaszanka. Two things change that. “Not” brings in the genitive: nie ma kaszanki. And saying what a named person is brings in the instrumental: Ania jest lekarką.
+- **nie mam + dopełniacz**: Whatever is missing goes in the genitive: nie mam czasu, nie ma chleba. Without “nie” it would be mam czas (accusative) or jest chleb (nominative). It helps to think “there’s none of it”, since the genitive is the “of” case. Nie ma means both “there isn’t” and “he or she doesn’t have”.
+- **nie ma + dopełniacz**: Whatever is missing goes in the genitive: nie mam czasu, nie ma chleba. Without “nie” it would be mam czas (accusative) or jest chleb (nominative). It helps to think “there’s none of it”, since the genitive is the “of” case. Nie ma means both “there isn’t” and “he or she doesn’t have”.
+- **pomagać komu? → celownik**: The dative marks the person on the receiving end. English treats “help grandma” like “see grandma”, but in Polish you help to someone: pomagam babci, bratu, sąsiadowi. Verbs of giving, thanking, trusting and advising follow the same pattern. If you can ask komu? (to whom?), it’s dative.
+- **dawać komu? → celownik**: Giving involves two nouns, and each has its own case. The thing you give is accusative (rybę), and the one who gets it is dative (kotu). Because the endings show who’s who, the order is free: daję kotu rybę and daję rybę kotu mean the same. English needs “to” or word order to do that job.
+- **dziękować komu? → celownik**: Thanking uses two cases. The person you thank is dative, as if you were giving them your thanks: dziękuję tacie. The reason comes after za and is accusative: za pomoc, za kolację. Put together: dziękuję mamie za kolację.
+- **dziękować za co? → biernik**: Thanking uses two cases. The person you thank is dative, as if you were giving them your thanks: dziękuję tacie. The reason comes after za and is accusative: za pomoc, za kolację. Put together: dziękuję mamie za kolację.
+- **komu jest zimno? → celownik**: Polish doesn’t say “I am cold”. It says “it is cold to me”: jest mi zimno. The person who feels it goes in the dative: dziecku jest zimno, pacjentce jest niedobrze, jest jej słabo. There’s no subject at all, so jest never changes. This pattern covers cold, hot, sad, sick, faint and bored.
+- **jest komu + jak?**: Polish doesn’t say “I am cold”. It says “it is cold to me”: jest mi zimno. The person who feels it goes in the dative: dziecku jest zimno, pacjentce jest niedobrze, jest jej słabo. There’s no subject at all, so jest never changes. This pattern covers cold, hot, sad, sick, faint and bored.
+- **opowiadać komu? → celownik**: When you tell someone something, the listener is dative and the topic comes after o in the locative: opowiem bratu o filmie. So “him” and “about him” look different: opowiem mu, but opowiem o nim. Ask komu? for the listener and o czym? for the topic.
+- **widzieć kogo? co? → biernik**: The accusative is for whatever the action lands on directly: what you see, drink, buy, have or want. Test it by asking “what?” right after the verb: piję… co? Kawę. Words in -a take -ę, living masculine words take -a, and objects stay the same. With “nie” in front of the verb, it switches to the genitive.
+- **pić co? → biernik**: The accusative is for whatever the action lands on directly: what you see, drink, buy, have or want. Test it by asking “what?” right after the verb: piję… co? Kawę. Words in -a take -ę, living masculine words take -a, and objects stay the same. With “nie” in front of the verb, it switches to the genitive.
+- **kupować co? → biernik**: The accusative is for whatever the action lands on directly: what you see, drink, buy, have or want. Test it by asking “what?” right after the verb: piję… co? Kawę. Words in -a take -ę, living masculine words take -a, and objects stay the same. With “nie” in front of the verb, it switches to the genitive.
+- **wołasz kogoś → wołacz**: The vocative is only for speaking directly to someone: calling them, greeting them or opening a letter. Common endings are -o (mamo), -u (babciu, kotku) and -e, often with a softened consonant (panie doktorze). With first names, many people just use the dictionary form in casual speech, but titles and terms of affection need the vocative.
+- **zwracasz się do kogoś → wołacz**: The vocative is only for speaking directly to someone: calling them, greeting them or opening a letter. Common endings are -o (mamo), -u (babciu, kotku) and -e, often with a softened consonant (panie doktorze). With first names, many people just use the dictionary form in casual speech, but titles and terms of affection need the vocative.
+- **wołacz: hej!**: The vocative is only for speaking directly to someone: calling them, greeting them or opening a letter. Common endings are -o (mamo), -u (babciu, kotku) and -e, often with a softened consonant (panie doktorze). With first names, many people just use the dictionary form in casual speech, but titles and terms of affection need the vocative.
+- **dopełniacz: kogo? czego?**: The genitive answers kogo? (of whom?) and czego? (of what?). Use it for what’s missing, for owners, for amounts, and after do, bez, dla, od and u. Words in -a take -y or -i: kawa → kawy. Say nie ma… in front of a word and you’ll usually hear the genitive come out by itself.
+- **celownik: komu? czemu?**: The dative answers komu? (to whom?) and czemu? (to what?). It’s for the one who receives something: help, a gift, thanks, trust. Feminine words look the same as in the locative (siostrze, mamie), and masculine ones mostly take -owi (sąsiadowi), with a few short ones in -u (kotu, bratu).
+- **biernik: kogo? co?**: The accusative answers kogo? (whom?) and co? (what?). It’s for whatever the action lands on: niosę torbę, widzę kota. The sentence test is widzę…, “I see…”. Say that in front of a word and the accusative should follow. For words in -a the ending is -ę.
+- **narzędnik: kim? czym?**: The instrumental answers kim? (with or by whom?) and czym? (with or by what?). Its Polish name comes from narzędzie, “tool”, because it marks what you use: jadę pociągiem, piszę długopisem. It’s also used after z meaning “with”, and to say what someone is.
+- **miejscownik: o kim? o czym?**: The locative answers o kim? and o czym? (about whom? about what?), as well as gdzie? (where?). Its name comes from miejsce, “place”. It’s the only case that never appears without a preposition, so look for o, w, na, po or przy just before the noun.
+- **słowa, które rządzą**: In Polish a verb or preposition “governs” a case, which means it decides the ending of the noun that follows. That’s why it pays to learn them as a pair: szukać czegoś, pomagać komuś, widzieć coś. Once you know what the word in front wants, you no longer have to work out the grammar.
+- **pytania przypadków**: Each case has its own question words, and they’re the quickest test you have. Take the word before the gap and ask the question that sounds natural: pomagam… komu? So it’s dative. Bez… czego? So it’s genitive. Your ear already knows which question fits, even if you’ve never learned the case names.
+- **końcówki słów na -a**: Words in -a have clear endings, so they’re perfect for testing a case. Accusative is -ę (kawę), instrumental is -ą (kawą), and genitive is -y or -i (kawy). If you’re unsure about a masculine word such as kota, swap in kawa in the same sentence and see which form appears.
+- **biernik czy dopełniacz?**: For men and male animals the accusative borrows the genitive form, so kota can be either one. The ending can’t tell you which, so look at the job it does. Seeing, having and liking take the accusative; missing, lacking and “of” take the genitive. Or swap in kawa: widzę kawę (accusative), nie ma kawy (genitive).
+- **wszystkie przypadki**: One short story, seven different jobs for a noun. For each gap, ask what the word in front wants: pije co?, do czego?, z czym?, na czym?, daje komu? The question gives you the case, and the case gives you the ending. When someone is being called by name, it’s the vocative.
+- **powitania**: Siema is short for jak się masz? (“how are you?”), but it’s now simply “hi”. Use it with friends and people your age. You may also hear siemka or elo. With strangers, older people or anyone official, say dzień dobry.
+- **zgoda**: Spoko comes from spokojnie, “calmly”. It can mean “okay”, “no problem” or “don’t worry about it”, and it can also describe something as decent: spoko film. It’s relaxed and friendly, so it suits friends and family but not a formal email.
+- **pożegnania**: Nara is a clipped na razie, “for now”, meaning “see you”. It’s casual and quick, and said sharply it can sound like “get lost”, so tone matters. Na razie itself is softer. With people you don’t know well, use do widzenia.
+- **nabieranie**: Ściema is a lie, trick or made-up excuse, and the verb is ściemniać. Wkręcać kogoś means to have someone on, usually as a joke: nie wkręcaj mnie! is “don’t mess with me!” Neither is vulgar, but both are strictly informal.
+- **pieniądze**: Hajs and kasa both mean money. Kasa is milder, and almost everyone uses it in conversation. Hajs sounds younger and more streetwise. Both change case like normal nouns: nie mam kasy, dużo hajsu. In a bank or a work email, use pieniądze.
+- **wpadki**: Przypał is an embarrassing or risky situation, especially one where you’ve been caught or might be: ale przypał! It overlaps with wpadka, the neutral word for a slip-up. Robić przypał means to cause that kind of embarrassment. It’s mostly used by younger people.
+- **zainteresowania**: Zajawka is a strong, enthusiastic interest: mam zajawkę na szachy, “I’m really into chess”. It takes na plus the accusative. The standard phrase is interesuję się, which takes the instrumental: interesuję się szachami. Zajawka sounds warmer and more excited.
+- **śmiech**: Beka means a good laugh or something hilarious: ale beka! Careful with mieć z kogoś bekę, which means to laugh at someone and can be unkind. The literal meaning of the related verb bekać is “to burp”, so it stays well away from formal situations.
+- **myślenie**: Kminić means to think hard or figure something out: kminię, jak to zrobić. It’s a younger, informal version of zastanawiać się or kombinować. You’ll also hear nie kminię, “I don’t get it”. At work or school, zastanawiam się is the safe choice.
+- **narzekanie**: Lipa is literally a linden tree, but in slang it means something weak, disappointing or fake: ale lipa! It’s mild and used by all ages. For something worse, people say masakra, and for something embarrassing, żenada.
+- **nowe słowa**: These are recent words, used mainly by teenagers and often half as a joke. It’s useful to understand them, but slang this new dates quickly and can sound forced from an adult. Spoko, siema and kasa have been around for decades and are much safer to use yourself.
+- **chwalenie**: Sztos means something brilliant: ten koncert to sztos! It’s used as a noun, so it doesn’t change to match what you’re praising. Milder options are super, ekstra and git. All are fine among friends; in a formal setting say świetny or znakomity.
+- **rozumienie**: Ogarniać has two everyday meanings: to understand (nie ogarniam tego) and to get something sorted or under control (ogarnę to jutro). With “nie”, what you don’t understand goes in the genitive, as with any negated verb. The neutral word is rozumieć.
+- **zapraszanie**: Wbijać here means to drop by: wbijaj do mnie! is “come over!” It takes do plus the genitive, just like the standard przychodzić: do mnie, do Kasi. Literally it means to hammer something in, so the picture is of someone bursting through the door.
+- **slang + dopełniacz**: Slang nouns follow exactly the same grammar as ordinary ones. After bez, after “not having”, and after amounts, you need the genitive: bez spiny, nie mam kasy, mało hajsu. Getting the ending right matters, because it’s what makes slang sound natural rather than borrowed.
+- **slang + narzędnik**: Even in slang or a quick text, z meaning “with” takes the instrumental: z ziomkiem, z Łatką. Ziomek is a mate or buddy. It ends in k, so the ending is spelled -iem, and the e before the k drops out: ziomek → ziomkiem, like Puszek → Puszkiem.
+- **kiedy nie używać**: Polish has a clear line between casual and formal speech, and crossing it can sound rude. In offices, with doctors, teachers and older people you don’t know, use dzień dobry and pan or pani with the he/she verb form. Slang belongs with friends, family and people your age who use it first.
+- **slang: czasowniki**: Ogarniać and kumać both mean “to get it”. They’re regular verbs in the -am group: ogarniam, ogarniasz, ogarnia, just like czytam. With “nie”, whatever you don’t get goes in the genitive: nie kumam tego żartu, nie ogarniam tej gry.
+- **stałe zwroty**: Na maksa means “to the max” or “completely”: bawiliśmy się na maksa. It’s a fixed phrase, so the ending never changes. You can use it with verbs or adjectives: zmęczony na maksa. It’s informal but harmless.
+- **slang czy oficjalnie?**: Most slang words have a neutral twin: siema and dzień dobry, hajs and pieniądze, kumać and rozumieć, nara and do widzenia. The meaning is the same, but the relationship is different. If you’d call the person pan or pani, choose the neutral word.
+- **chwalenie i narzekanie**: Sztos, ekstra and git are praise, from “brilliant” to “fine, good”. Lipa, żenada and obciach are complaints: lipa is a let-down, while żenada and obciach are about embarrassment. They’re often said on their own after ale: ale sztos!, ale obciach!
+- **slang na czacie**: In chats people drop greetings, shorten words and mix in slang, but the grammar stays. After do you still need the genitive, after z the instrumental, and “nie” still changes the ending. The relaxed part is the vocabulary, not the cases.
+- **slang i grzeczność**: The same person will say spoko to a friend and nie ma problemu to a teacher. Polish speakers switch all the time, depending on who’s listening. If you’re not sure, start politely. It’s easy to relax later, but hard to undo sounding rude.
+- **waga → dopełniacz**: As soon as you give a weight, the food goes in the genitive, because you’re asking for an amount “of” it: 20 deka szynki, pół kilo kiełbasy, kilogram kapusty. Without a weight you simply ask for the thing, in the accusative: poproszę szynkę. So poproszę doesn’t change the ending; the weight does.
+- **dwa czy dwie?**: “Two” depends on gender. Use dwie for feminine words (dwie bułki, dwie kiełbasy, dwie tabletki) and dwa for masculine and neuter ones (dwa kabanosy, dwa jajka). To check, think of one: jedna bułka means dwie, jeden or jedno means dwa. Three and four are easier: trzy and cztery fit both.
+- **pytania w sklepie**: Deli conversations follow a script. Co podać? asks what you’d like, W kawałku czy w plasterkach? asks how you want it, and Coś jeszcze? asks whether you want more. You finish with to wszystko, “that’s everything”. Knowing the script means you can follow even when the assistant talks fast.
+- **waga**: A deka is 10 grams, short for dekagram. Polish shops use it for cold cuts and cheese, so 10 deka is 100 g and 25 deka is 250 g, a little over half a pound. The word deka never changes. In the US, 20 deka is just under half a pound.
+- **móc + bezokolicznik**: After móc (can, may, might), the next verb stays in its basic form, the one ending in -ć: czy może pani pokroić?, to może zaboleć. It’s just like English “can slice”, not “can slices”. The same goes for chcieć, musieć and powinien: muszę iść, chcę kupić.
+- **opakowanie → dopełniacz**: A container works like a measure, so what’s inside goes in the genitive: słoik ogórków, kostka masła, butelka wody. Countable things are plural (ogórków), and things you can’t count are singular (masła). Only the container changes with the sentence: poproszę butelkę wody.
+- **2, 3, 4 → liczba mnoga**: After 2, 3 and 4, use the ordinary plural, the same form as in “these are…”: trzy bułki, dwa tygodnie, trzy szwy. From 5 up, it changes to the genitive plural: pięć bułek, pięć tygodni, pięć szwów. So the real dividing line in Polish is between 4 and 5, not between 1 and 2.
+- **poproszę + biernik**: Poproszę is the polite way to order, like “I’d like” or “could I have”. The thing you want is accusative: kaszanka → poproszę kaszankę, kawa → poproszę kawę. Objects that end in a consonant don’t change: poproszę chleb. Any words with the noun change too: jedną kaszankę.
+- **zamawianie**: An order usually mixes two patterns. By weight or in bigger numbers, use the genitive: 20 deka szynki, dziesięć kabanosów. For 1 to 4 pieces, use the accusative or ordinary plural: jedną bułkę, trzy kiełbasy. Listen for the amount first, and the ending follows from it.
+- **ilości**: Weights, containers and numbers from 5 up all pull the genitive: pół kilo sera, słoik ogórków, osiem parówek. Only 2, 3 and 4 take the ordinary plural: cztery parówki. The verb gives a clue too: zostały cztery, but zostało pięć.
+- **dolega komu?**: Co panu dolega? is the classic polite opening, roughly “what’s troubling you?” Dolegać takes the dative, so it’s panu for a man and pani for a woman. Think of it as trouble happening to someone. Compare boli, which takes the accusative: co pana boli?, co panią boli?
+- **boli kogo?**: In Polish the body part does the hurting, and the person it hurts is accusative: boli pana głowa, literally “the head hurts you”. So it’s pana or panią, pacjenta or pacjentkę, and mnie for yourself. The body part stays in the dictionary form, because it’s the subject.
+- **pan, pani + 3. osoba**: Pan and pani mean “you”, but grammatically they’re “the gentleman” and “the lady”. So the verb takes the he/she form: pan bierze, pani pali. Mixing pan with a “ty” verb (pan bierzesz) sounds rude or uneducated. Use this with every adult patient, unless you’ve agreed to be on first-name terms.
+- **rodzaj: pan czy pani?**: Words describing the patient match their gender: uczulony for a man, uczulona for a woman. It works like any adjective: chory and chora, zmęczony and zmęczona. When you speak to a couple or a family, use państwo with the plural: czy są państwo uczuleni?
+- **czas przeszły: miał pan**: Polish past-tense verbs show gender. To a man: miał pan, brał pan. To a woman: miała pani, brała pani. The endings -łeś and -łaś (miałeś, brałaś) belong to ty, so don’t combine them with pan or pani. For yourself, it’s zbadałem if you’re a man and zbadałam if you’re a woman.
+- **czas przeszły: miała pani**: Polish past-tense verbs show gender. To a man: miał pan, brał pan. To a woman: miała pani, brała pani. The endings -łeś and -łaś (miałeś, brałaś) belong to ty, so don’t combine them with pan or pani. For yourself, it’s zbadałem if you’re a man and zbadałam if you’re a woman.
+- **czas przeszły: brała pani**: Polish past-tense verbs show gender. To a man: miał pan, brał pan. To a woman: miała pani, brała pani. The endings -łeś and -łaś (miałeś, brałaś) belong to ty, so don’t combine them with pan or pani. For yourself, it’s zbadałem if you’re a man and zbadałam if you’re a woman.
+- **chorować na + biernik**: Having an illness is chorować na plus the accusative: na cukrzycę, na nadciśnienie, na astmę. The same na appears in leczyć się na (to be treated for) and lek na (medicine for). One oddity: rak also means “crayfish”, and the disease keeps the animal’s ending, so it’s na raka.
+- **pytania o ból**: Promieniować is the everyday clinical word for pain that spreads, and patients generally understand it. It goes with do plus the genitive: do ręki, do żuchwy, do pleców. If a patient looks unsure, try czy ból gdzieś się przenosi?, “does the pain move anywhere?”
+- **liczba mnoga: -ły czy -li?**: Past-tense plurals come in two forms. The -li ending is only for groups that include a man: pacjenci przyszli. Everything else takes -ły: women, children, animals and all things, such as objawy zaczęły się and bóle ustąpiły. Symptoms are things, so it’s always -ły.
+- **mieć + biernik**: What a patient has goes in the accusative: gorączkę, wysypkę, miesiączkę. Words in -a take -ę, while plural things such as pytania don’t change. If the answer is no, it flips to the genitive: nie mam gorączki, nie mam pytań. You’ll hear both patterns constantly in a history.
+- **biernik: -ść bez zmian**: Feminine words that end in a consonant, including all those in -ść, look the same in the accusative as in the dictionary: stracić przytomność, zacisnąć pięść, mieć duszność. Only feminine words ending in -a take -ę. In the genitive they do change: utrata przytomności.
+- **zwroty: wywiad**: History-taking has set phrases that patients recognise straight away: od kiedy? (since when?), na co się pan leczy? (what conditions do you have?), jakie leki bierze pan na stałe? (regular medicines). Short, familiar questions work better than textbook terms, especially with older patients.
+- **uczulony na + biernik**: Being allergic is uczulony or uczulona na plus the accusative: na penicylinę, na orzechy, na lateks. English says “to”, so take care not to use do. You may also hear the noun: mam uczulenie na penicylinę. Na and the accusative stay the same.
+- **dolega komu? boli kogo?**: The verb decides which form of “you” you need. Things that affect the person directly take the accusative, pana or panią: boli, zbadam, osłucham, skieruję. Things done for the person take the dative, panu or pani: dolega, zmierzę ciśnienie, pobiorę krew, przepiszę lek. In reports, he is go or mu, and she is ją or jej.
+- **kogo? czy komu?**: The verb decides which form of “you” you need. Things that affect the person directly take the accusative, pana or panią: boli, zbadam, osłucham, skieruję. Things done for the person take the dative, panu or pani: dolega, zmierzę ciśnienie, pobiorę krew, przepiszę lek. In reports, he is go or mu, and she is ją or jej.
+- **ty czy pani?**: With children use ty: co cię boli?, otwórz buzię, pokaż gardło. With adults use pan or pani, and turn commands into proszę plus the infinitive: proszę otworzyć usta. Using ty with an adult stranger can come across as disrespectful, even when you mean to be friendly.
+- **wywiad: ból**: A pain history in Polish follows the order you’d expect: what’s wrong (co panu dolega?), since when (od kiedy?), whether it spreads (czy promieniuje?), and past problems (czy miał pan kiedyś…?). Watch how “you” changes along the way: panu dolega, pana boli, pan miał.
+- **wywiad: choroby i leki**: Background questions mostly ask with na: uczulony na, leczyć się na, chorować na, each with the accusative. The verbs stay in the he/she form with pani: pani leczy się, pani brała. And kilka (“a few”) takes the genitive plural: kilka pytań.
+- **zbadać kogo?**: Examining or referring a patient acts on the person directly, so “you” is accusative: zbadam pana, zbadam panią, skieruję panią do specjalisty. The common slip is saying pani, which is the dative. That form is for things you do for her: zmierzę pani ciśnienie.
+- **skierować kogo?**: Examining or referring a patient acts on the person directly, so “you” is accusative: zbadam pana, zbadam panią, skieruję panią do specjalisty. The common slip is saying pani, which is the dative. That form is for things you do for her: zmierzę pani ciśnienie.
+- **zmierzyć komu?**: Here the thing you act on is the blood pressure, the blood or the medicine, and that’s accusative. The patient is the one it’s done for, so they’re dative: zmierzę panu ciśnienie, pobiorę pani krew, przepiszę panu lek. Polish often uses this dative where English says “your”.
+- **pobrać komu?**: Here the thing you act on is the blood pressure, the blood or the medicine, and that’s accusative. The patient is the one it’s done for, so they’re dative: zmierzę panu ciśnienie, pobiorę pani krew, przepiszę panu lek. Polish often uses this dative where English says “your”.
+- **przepisać komu?**: Here the thing you act on is the blood pressure, the blood or the medicine, and that’s accusative. The patient is the one it’s done for, so they’re dative: zmierzę panu ciśnienie, pobiorę pani krew, przepiszę panu lek. Polish often uses this dative where English says “your”.
+- **słownictwo: oddech**: Wdech is breathing in and wydech is breathing out. The prefixes help: w- means “in” and wy- means “out”, as in wejść (go in) and wyjść (go out). Oddech is breath in general. The usual sequence is: wdech, proszę wstrzymać oddech, i wydech.
+- **proszę + bezokolicznik**: The polite way to give an instruction is proszę plus the basic form of the verb: proszę oddychać, proszę usiąść, proszę nie odstawiać leku. The ending is always the dictionary one, so you never have to think about gender. Don’t mix it with a command form: proszę oddychaj is wrong. Commands on their own are for children and people you call ty.
+- **słownictwo: polecenia**: Exam instructions reuse a small set of verbs: zgiąć (bend), wyprostować (straighten), podnieść (raise), podwinąć (roll up), zakaszleć (cough), mrugać (blink). All of them follow proszę in the basic form. If a patient hesitates, show the movement as you say it.
+- **czasownik: ja**: Polish verbs show who’s acting, so you usually leave out ja. The -m or -ę ending means “I”: naciskam (I press), badam (I examine), widzę (I see). In czy boli, kiedy naciskam? the patient understands that you’re the one pressing without you saying so.
+- **słuchać + dopełniacz**: Słuchać and posłuchać (to listen to) take the genitive, with no word for “to”: posłucham płuc, słucham muzyki. The clinical verb osłuchać is different and takes the accusative: osłucham płuca, osłucham serce. Both are correct, as long as you keep each with its own case.
+- **słownictwo: badanie**: Osłuchać is to listen with a stethoscope, opukać to tap (percuss) and zbadać palpacyjnie to feel by hand. Patients don’t need those terms, so say posłucham płuc or dotknę brzucha. A tool goes in the instrumental with no preposition: stetoskopem.
+- **patrzeć na + biernik**: Looking at something is patrzeć na plus the accusative: patrzeć na palec, na lampę, na mnie. Even though na can mean “on”, nothing is located here, so it isn’t locative. Palec is an object, so it stays the same, while lampa would become lampę.
+- **jak czytać wyniki**: Blood pressure is read with na, where English says “over”: sto trzydzieści na osiemdziesiąt. Patients call the first number górne (upper) and the second dolne (lower). They may simply say ciśnienie mam sto trzydzieści, giving you only the upper one, so ask for both.
+- **dotknąć + dopełniacz**: Dotknąć (to touch) takes the genitive, which surprises English speakers because touching feels like a direct action: dotknąć nosa, dotknąć brzucha. What you touch it with is instrumental, with no preposition: palcem. So: proszę dotknąć palcem nosa.
+- **badanie**: During an exam you switch between two forms of “you”. What you do to the patient is accusative (zbadam panią), and what you do for them is dative (zmierzę pani ciśnienie). Instructions stay simple: proszę plus the infinitive. Telling patients each step before you do it also helps them relax.
+- **badanie krwi**: Drawing blood has its own short script: pobiorę panu krew, czy jest pan na czczo?, proszę podwinąć rękaw, proszę zacisnąć pięść, lekkie ukłucie. Na czczo means fasting and never changes. The patient is dative, because you’re taking the blood “from him, for him”.
+- **skierować na + biernik**: You refer a patient na a test or procedure, with the accusative: na tomografię, na prześwietlenie, na badanie krwi. For a person or place it’s do with the genitive: do kardiologa, do szpitala. Words in -a take -ę, and neuter ones like prześwietlenie don’t change.
+- **ile razy?**: Raz is “once” and becomes razy for every other number: dwa razy, trzy razy, pięć razy. Unusually, it doesn’t switch forms at 5. Add dziennie for “a day”: trzy razy dziennie. If the exact timing matters, use co: co osiem godzin, “every eight hours”.
+- **po + miejscownik**: Po meaning “after” takes the locative: po jedzeniu, po operacji, po południu. Its opposite, przed (before), takes the instrumental: przed jedzeniem. It’s worth learning these two as a pair, because a patient has to hear the difference to take the medicine correctly.
+- **jeśli + przyszłość**: After jeśli (if), Polish uses the future when you mean something that may happen later: jeśli pojawi się gorączka. English uses the present there (“if a fever appears”), so it’s easy to copy the wrong tense. Finish with a clear instruction: proszę zadzwonić.
+- **prosty język**: Many Polish medical words come from Latin or Greek and mean little to patients. There’s nearly always an everyday partner: hipertensja is wysokie ciśnienie, krwiak is siniak, hipoglikemia is niski cukier. Using the plain one, or saying both, makes it far more likely that the plan is understood.
+- **słownictwo: dokumenty**: Zwolnienie lekarskie is a sick note that excuses someone from work. In Poland people often call it L4, after an old form number. Other papers patients ask about are recepta (prescription), skierowanie (referral) and zaświadczenie (a certificate). Patients in the US may use these Polish names for the local versions.
+- **przed + narzędnik**: Przed takes the instrumental whether it means “before” in time (przed jedzeniem, przed snem) or “in front of” in space (przed domem). Its partner po, “after”, takes the locative: po jedzeniu. The endings sound different, so say them clearly when you explain a dose.
+- **na + biernik**: When na gives the purpose, what you’re coming or going for, it takes the accusative: na kontrolę, na wizytę, na badanie. Nothing is located there, so it’s not the locative. Compare na wizycie, “during the visit”, which does say where or when something is.
+- **recepta czy przepis?**: This is a classic false friend. Recepta looks like “recipe” but means a prescription. A cooking recipe is przepis, which can also mean a regulation. The verb does link to medicine, though: przepisać lek means “to prescribe a medicine”.
+- **lek na + biernik**: Medicine “for” a problem is lek na plus the accusative, naming what it fights: na ból, na kaszel, na nadciśnienie. If you name the person who’ll take it, use dla and the genitive: lek dla dziecka. So na is for the illness, and dla is for the patient.
+- **przez czy za?**: These two time words are easy to confuse, and mixing them up can matter. Przez tydzień is how long something lasts: take it for a week. Za tydzień is when something happens: come back a week from now. Both take the accusative, so only the small word carries the difference.
+- **do kogo? na co?**: Do goes with a person or place and takes the genitive: do okulisty, do szpitala. Na goes with the purpose or event and takes the accusative: na badanie, na operację. One sentence often uses both: skieruję panią do okulisty na badanie wzroku. Who first, then what for.
+- **ostrzeżenia**: Safety advice needs to be short and unmistakable. The usual pattern is jeśli plus the future, then proszę with the infinitive: jeśli pojawi się duszność, proszę wezwać pogotowie. Od razu means “right away”. Give the emergency number for where the patient lives: 112 in Poland, 911 in the US.
+- **diagnoza i dawki**: This conversation combines the main treatment patterns: zapalenie plus the genitive (płuc), przepiszę plus the dative (panu), one tablet in the accusative (tabletkę), przez for how long, and za for when to come back. Each small word tells you which ending comes next.
+- **sprawdzanie zrozumienia**: Asking a patient to repeat the plan is much more reliable than asking czy pan rozumie?, because most people simply say yes. A polite way is czy może mi pani powtórzyć, jak brać ten lek? After może, the verb stays in its basic form: powtórzyć.
+- **mowa pacjentów: ból**: Patients describe back pain in folk terms. Krzyż here is the lower back, not a cross, and strzyka suggests sudden sharp twinges. Korzonki, “little roots”, refers to the nerve roots and is used loosely for any bad lower back pain. It’s the patient’s own label, not a diagnosis, so ask where it hurts and whether it runs down the leg.
+- **mowa pacjentów: choroby**: Older patients often say cukier (“sugar”) for diabetes, as some English speakers do. You may hear mam cukier or choruję na cukier. They may also call hypertension just ciśnienie: mam ciśnienie. In your notes, use cukrzyca and nadciśnienie.
+- **mowa pacjentów: brzuch**: Digestive problems have plain names that most patients will use: zgaga (heartburn), wzdęcia (bloating), zaparcie (constipation), biegunka (diarrhoea). Many feel shy and hint instead, for example nie byłam w toalecie. A calm, direct follow-up helps: kiedy ostatnio był stolec?
+- **mowa pacjentów: oddech**: Zatyka mnie literally means “it’s blocking me up”, and patients say it when they can’t catch their breath, often on stairs or in the cold. In other situations it can mean a blocked nose or ears. Check with a plain question: czy brakuje panu powietrza? The clinical term is duszność.
+- **mowa pacjentów: nerwy**: Drętwieć means to go numb. The body part is the subject and the person is dative: drętwieją mi palce, literally “the fingers go numb to me”. Patients may add mrowienie (tingling) or say mrówki mi chodzą po ręce, “ants are walking on my arm”. Ask which fingers, and when it happens.
+- **mowa pacjentów: infekcje**: Łamie mnie w kościach sounds alarming, because łamać means “to break”. But it’s a common way to describe the all-over aching that comes with flu or a cold. For a real fracture people say złamałem rękę, or mam złamaną rękę.
+- **mowa pacjentów: operacje**: Patients name organs informally. Woreczek, “little sac”, is the gallbladder, and wyrostek is the appendix. Wycięli mi… means “they cut out my…”, with no mention of who. Formally the organs are pęcherzyk żółciowy and wyrostek robaczkowy. Don’t confuse pęcherzyk with pęcherz, the bladder.
+- **mowa pacjentów: leki**: Many patients know what a medicine does but not what it’s called: coś na rozrzedzenie krwi, something to thin the blood. The formal term is lek przeciwzakrzepowy, literally “anti-clotting”. Asking to see the box or a list usually works best: czy ma pan opakowanie albo listę leków?
+- **mowa pacjentów: serce**: Kołatać means to knock or rattle, so serce mi kołacze is a pounding, racing or uneven heartbeat. The formal noun is kołatanie serca, palpitations. Patients may also say serce mi wali (it’s pounding) or serce mi skacze (it’s jumping). Ask how long it lasts and whether it starts suddenly.
+- **mowa pacjentów: omdlenia**: Zrobiło mi się ciemno przed oczami, “it went dark before my eyes”, describes nearly fainting. The person is dative (mi), as in jest mi słabo. If they really did pass out, they’ll say zemdlałem or straciłem przytomność. It’s worth asking which of the two happened.
+- **mowa pacjentów: dzieci**: Children and their parents use gentle words: siusiu (wee), kupka (poo), brzuszek (tummy), buzia (mouth or face). In notes the words are mocz (urine) and stolec (stool). With adults, a neutral everyday question is czy ma pan problemy z oddawaniem moczu?
+- **skarżyć się na + biernik**: Skarżyć się na (to complain of) is the standard phrase in Polish notes and handovers. What follows na is accusative: na ból brzucha, na duszność, na gorączkę. It carries no criticism, just like “the patient complains of” in English. An equally common option is zgłasza ból.
+- **boli czy bolą?**: The body part is the subject, so the verb must match it: boli for one thing (boli głowa), bolą for several (bolą nogi, bolą oczy). Plecy (back) catches people out, because Polish treats it as plural: bolą plecy. The number of patients makes no difference.
+- **od + dopełniacz**: Od means “since” or “for” when something is still going on, and it takes the genitive: od tygodnia, od poniedziałku, od dwóch dni. Polish uses the present tense with it: kaszle od tygodnia, where English says “has been coughing for a week”. Tydzień changes a lot: tygodnia.
+- **czasownik: on, ona**: For “he” and “she”, verbs like czuć się end in -e: pacjentka czuje się źle. The “I” form ends in -ę: czuję się. In fast speech the two sound almost alike, so the difference shows up mainly in writing. In a report about a patient you need the -e.
+- **potocznie czy medycznie?**: You need both sets of words: the everyday ones to understand the patient, and the medical ones for the chart. Korzonki roughly matches rwa kulszowa, woreczek is pęcherzyk żółciowy, and cukier is cukrzyca. A folk term is only a starting point, so confirm it before writing it down as a diagnosis.
+- **słownictwo: ciało**: These words come up constantly but are rarely used at home. Watch for kostka, which is the ankle but also a cube (as in kostka masła), and for noga, which means the whole leg, often including the foot. The foot alone is stopa, and pięta is the heel.
+- **przekazywanie dyżuru**: A handover in Polish is brief and in the present tense: skarży się na ból, ma gorączkę, nie ma apetytu, jest uczulona na penicylinę. Notice the switch after “nie”: gorączkę is accusative, but apetytu is genitive. How she feels is dative: jest jej niedobrze.
+- **mowa pacjentów**: Patients rarely separate symptoms neatly. This one mixes flu (łamie mnie w kościach, leci mi z nosa) with back pain (strzyka mnie w krzyżu). Repeat the phrase back in plain words to check it, then ask od kiedy? for each complaint. Your own “you” form still follows the verb: boli pana.

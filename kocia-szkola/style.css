@@ -161,6 +161,8 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .feedback h2 { margin: 0 0 4px; font-size: 19px; font-weight: 900; } .feedback p { margin: 4px 0 0; font-size: 15.5px; font-weight: 700; line-height: 1.38; color: var(--ink); }
 .feedback p.en { font-size: 14px; color: var(--soft); } .feedback i, .cheat i { font-style: normal; font-weight: 600; color: var(--teal-dark); }
 .rule-tag { display: inline-block; padding: 2px 10px; border-radius: 11px; background: rgba(255,255,255,.8); color: var(--ink); font-size: 13px; font-weight: 800; }
+.feedback .more { margin: 9px 0 4px; padding: 9px 12px; border-radius: 13px; background: var(--paper); } .feedback .more b { font-size: 13px; font-weight: 900; color: var(--teal-dark); }
+.feedback .more p { margin: 1px 0 0; font-size: 15px; font-weight: 600; line-height: 1.45; }
 .feedback .row { position: sticky; bottom: -14px; width: auto; margin: 6px -16px -14px; padding: 6px 16px 14px; background: linear-gradient(transparent, var(--good-bg) 10px); }
 .feedback.bad .row { background: linear-gradient(transparent, var(--bad-bg) 10px); } .feedback .report { flex: 0 0 auto; background: var(--paper); box-shadow: none; font-size: 14px; padding: 8px 12px; }
 
@@ -178,6 +180,8 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 14px; font-weight: 700; line-height: 1.3; border-radius: 14px; overflow: hidden; background: var(--cream); }
 th, td { padding: 7px 8px; text-align: left; vertical-align: top; overflow-wrap: break-word; border-top: 2px solid var(--paper); } th { border: 0; background: var(--thin); font-weight: 900; }
 .examples { margin: 0; padding: 0; list-style: none; } .examples li { margin: 0 0 6px; padding: 8px 12px; border-radius: 12px; background: var(--cream); font-size: 16px; font-weight: 750; }
+.tabs { margin: 0 0 12px; } .tabs .btn { min-height: 44px; padding: 6px 8px; font-size: 15.5px; } .tabs [aria-pressed="true"] { background: var(--teal-dark); color: #fff; }
+.guide { text-align: left; } .guide .examples b { display: block; } .guide .examples small { display: block; font-size: 14px; font-weight: 600; color: var(--soft); }
 .when { margin: 0 0 8px; padding: 10px 12px; border-radius: 14px; background: #e6f4f2; text-align: left; } .when p { margin: 4px 0 0; font-size: 14.5px; } .when p.en { margin-top: 1px; font-size: 13.5px; }
 .when .scene { margin: 0; background: #fff; } .when .say { font-size: 17px; font-weight: 800; }
 .switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 52px; margin-top: 10px; padding: 10px 14px; border: 0; border-radius: 14px; background: var(--cream); font-size: 15px; font-weight: 800; text-align: left; }

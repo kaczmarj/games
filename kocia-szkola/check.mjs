@@ -13,7 +13,7 @@ const bad = (where, text) => problems.push(`${where}: ${text}`);
 const page = read('index.html');
 const files = [...page.matchAll(/<(?:script src|link rel="stylesheet" href)="([^"]+)"/g)].map(m => m[1]);
 const code = files.filter(f => f.startsWith('content/')).map(read).join('\n');
-const { UNITS, SCENES, CASES } = vm.runInNewContext(`${code}\n;({ UNITS, SCENES, CASES })`);
+const { UNITS, SCENES, CASES, RULES, GUIDES } = vm.runInNewContext(`${code}\n;({ UNITS, SCENES, CASES, RULES, GUIDES })`);
 
 /* ---------- Offline lists ---------- */
 const sw = read('../sw.js'), menu = read('../index.html');
@@ -54,6 +54,9 @@ for (const u of UNITS) {
   if (!s.table?.every(r => r.length === s.table[0].length)) bad(u.id, 'cheat sheet table rows differ in length');
   if (!(s.when?.length >= 4)) bad(u.id, 'needs at least 4 situations');
   for (const w of s.when) for (const key of ['place', 'placeEn', 'say', 'note', 'noteEn']) if (!has(w[key])) bad(u.id, `a situation is missing ${key}`);
+  const guide = GUIDES[u.id] || [];
+  if (guide.length < 5) bad(u.id, 'the English guide needs at least 5 sections');
+  for (const [h, text, list] of guide) if (!has(h) || !has(text) || !list?.length || !list.every(x => x.length === 2 && x.every(has))) bad(u.id, `English guide section "${h}" is incomplete`);
   if (u.items.length < 30) bad(u.id, `only ${u.items.length} items`);
   if (u.items.filter(i => i.when).length * 2 < u.items.length) bad(u.id, 'under half the items say when you would use them');
 
@@ -62,6 +65,7 @@ for (const u of UNITS) {
     if (!has(i.id)) bad(u.id, 'item without an id'); else if (ids.has(i.id)) bad(at, 'repeated id'); else ids.add(i.id);
     if (!NEEDS[i.type]) { bad(at, `unknown type ${i.type}`); continue; }
     for (const key of [...NEEDS[i.type], 'rule', 'why', 'whyEn']) if (!has(i[key])) bad(at, `missing ${key}`);
+    if (!has(RULES.get(i.rule))) bad(at, `no longer English explanation in rules.js for "${i.rule}"`);
     if (i.when && !SCENES[i.when]) bad(at, `unknown scene ${i.when}`);
     if (i.hint && !has(i.hintEn)) bad(at, 'hint has no English');
     const key = i.prompt && i.type !== 'why' ? i.prompt : i.id; if (prompts.has(key)) bad(at, 'repeated prompt'); else prompts.add(key);
@@ -87,6 +91,11 @@ for (const u of UNITS) {
   }
 }
 
+const used = new Set(UNITS.flatMap(u => u.items.map(i => i.rule)));
+for (const r of RULES.keys()) if (!used.has(r)) bad('rules.js', `no item uses "${r}"`);
+const ruleNames = [...read('content/rules.js').matchAll(/^  \[\[(.*?)\], '/gm)].flatMap(m => [...m[1].matchAll(/'([^']*)'/g)].map(x => x[1]));
+for (const [n, r] of ruleNames.entries()) if (ruleNames.indexOf(r) !== n) bad('rules.js', `"${r}" is explained twice`);
+
 /* ---------- CONTENT.md ---------- */
 const TITLES = { case: 'Który to przypadek?', pick: 'Wybierz formę', type: 'Dopisz końcówkę', mistake: 'Znajdź błąd', why: 'Dlaczego tak?', sort: 'Posortuj', count: 'Ile kotów?', story: 'Historia' };
 const out = ['# Kocia Szkoła: wszystkie zdania', '', 'Made from the files in `content/` by `node kocia-szkola/check.mjs --write`. Fix mistakes there, not here.', ''];
@@ -96,6 +105,8 @@ for (const u of UNITS) {
   const [head, ...rows] = u.sheet.table;
   out.push(`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map(r => `| ${r.join(' | ')} |`), '', ...u.sheet.examples.map(x => `- ${x}`), '', '### Kiedy tego używamy?', '');
   for (const w of u.sheet.when) out.push(`- **${w.place}** (${w.placeEn}): „${w.say}” ${w.note} / ${w.noteEn}`);
+  out.push('', '### English guide', '');
+  for (const [h, text, list] of GUIDES[u.id] || []) out.push(`**${h}.** ${text}`, '', ...list.map(([pl, eng]) => `- ${pl} = ${eng}`), '');
   for (const type of Object.keys(TITLES)) {
     const list = u.items.filter(i => i.type === type); if (!list.length) continue;
     out.push('', `### ${TITLES[type]}`, '');
@@ -117,6 +128,7 @@ for (const u of UNITS) {
   }
   out.push('');
 }
+out.push('## Dokładniej: the longer English explanations', '', ...[...RULES].map(([r, text]) => `- **${r}**: ${text}`), '');
 const content = out.join('\n');
 if (process.argv.includes('--write')) writeFileSync(new URL('CONTENT.md', here), content);
 else if (!existsSync(new URL('CONTENT.md', here)) || read('CONTENT.md') !== content) bad('CONTENT.md', 'out of date, run with --write');
