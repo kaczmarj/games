@@ -57,8 +57,17 @@ Main targets: **iPhone 15 (393×852) and iPhone 17 (402×874)**, in portrait, bo
 - The Polish must be correct. If unsure about an item, leave it out.
 - Questions are answered by tapping, never by typing. Wrong choices should be tempting but clearly wrong, such as the right word in the wrong case.
 - All lessons stay unlocked.
-- Never change or reuse an item `id`, because progress is saved under it.
 - `CONTENT.md` is generated. Edit `content/`, then run `node kocia-szkola/check.mjs --write`.
+
+### Never lose players' progress
+
+Kocia Szkoła has real users. Their progress exists only in their own browser's `localStorage`, with no backup, so a loss can't be undone.
+
+- Never change, remove or reuse an item `id` or unit `id`. Progress is saved under them. Compare the ids with `main` before calling a change finished.
+- Keep the `kocia-szkola:` prefix, the saved keys and their formats. If a format must change, convert old saves on load, and remember that old and new files can meet during an update.
+- Test updates with a save made by the live version, as well as from a fresh start.
+- Changing the site's domain would reset everyone, because `localStorage` belongs to the address. Raise this before any such move.
+- If a change can't avoid losing progress, stop and ask Jakub first.
 
 ## Checking a change
 
