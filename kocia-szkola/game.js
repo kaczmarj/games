@@ -117,11 +117,15 @@ const sceneTag = (pl, eng) => `<span class="scene">${esc(pl)}<span class="en" la
 const whenCard = w => `<div class="when">${sceneTag(w.place, w.placeEn)}<p class="say">„${esc(w.say)}”</p><p>${explain(w.note)}</p>${en(w.noteEn)}</div>`;
 const unitName = u => `${esc(u.title)} <span lang="en">· ${esc(u.en)}</span>`;
 
+let inEnglish = false;               // which side of the cheat sheet was open last
 function openCheat(unit) {
-  const s = unit.sheet, [head, ...rows] = s.table;
+  const s = unit.sheet, [head, ...rows] = s.table, guide = typeof GUIDES === 'undefined' ? null : GUIDES[unit.id];
+  const english = !!guide && inEnglish && settings.english;
+  const tab = (on, text) => `<button class="btn" type="button" data-side="${on ? 'en' : 'pl'}" aria-pressed="${on === english}">${text}</button>`;
+  const tabs = guide ? `<div class="row tabs en">${tab(false, 'Ściąga')}${tab(true, '<span lang="en">English guide</span>')}</div>` : '';
   show('cheat', `${catTag(unit.cat.coat, 'lounge', 'smile')}
-    <h2>${unitName(unit)}</h2>
-    <p>${explain(s.rule)}</p>${en(s.ruleEn)}
+    <h2>${unitName(unit)}</h2>${tabs}
+    ${english ? `<div class="guide" lang="en">${guide.map(([h, text, list]) => `<h3>${esc(h)}</h3><p>${esc(text)}</p><ul class="examples">${list.map(([pl, eng]) => `<li><b lang="pl">${esc(pl)}</b><small>${esc(eng)}</small></li>`).join('')}</ul>`).join('')}</div>` : `<p>${explain(s.rule)}</p>${en(s.ruleEn)}
     <table><tr>${head.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>
     <h3>Przykłady<span class="en" lang="en"> · Examples</span></h3>
     <ul class="examples">${s.examples.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
@@ -129,8 +133,9 @@ function openCheat(unit) {
     ${s.when.map(whenCard).join('')}
     <h3>Imię ${esc(unit.cat.forms.D)}<span class="en" lang="en"> · The name in every case</span></h3>
     <table>${Object.entries({ M: ['Kto?', 'Who?'], D: ['Nie ma kogo?', 'Who’s missing?'], C: ['Daję komu?', 'Give to whom?'], B: ['Widzę kogo?', 'See whom?'], N: ['Idę z kim?', 'Go with whom?'], Ms: ['Mówię o kim?', 'Talk about whom?'], W: ['Hej!', 'Hey!'] })
-      .map(([k, [q, qe]]) => `<tr><td>${q}<span class="en" lang="en"> · ${qe}</span></td><td>${esc(unit.cat.forms[k])}</td></tr>`).join('')}</table>
+      .map(([k, [q, qe]]) => `<tr><td>${q}<span class="en" lang="en"> · ${qe}</span></td><td>${esc(unit.cat.forms[k])}</td></tr>`).join('')}</table>`}
     <div class="card-foot"><button class="btn main wide" type="button" data-hide="cheat">Zamknij</button></div>`);
+  document.querySelectorAll('#cheat [data-side]').forEach(b => { b.onclick = () => { inEnglish = b.dataset.side === 'en'; openCheat(unit); $(`#cheat [data-side="${b.dataset.side}"]`).focus({ preventScroll: true }); }; });
 }
 
 /* ================= Home ================= */
@@ -458,6 +463,7 @@ function settle(right, typed = '') {
   const slips = item.type === 'story' ? task.errors.map(b => `<p><b>${esc(b.answer)}</b>: ${explain(b.why)}</p>${en(b.whyEn)}`).join('') : '';
   f.innerHTML = `<h2>${word}${right ? ' +1 🐟' : ''}</h2><span class="rule-tag">${esc(item.rule)}</span>
     ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
+    ${typeof RULES !== 'undefined' && RULES.has(item.rule) ? `<div class="more en" lang="en"><b>In more detail</b><p>${esc(RULES.get(item.rule))}</p></div>` : ''}
     <div class="row"><button class="btn report" type="button" id="reportBtn"></button><button class="btn main" type="button" id="nextBtn">Dalej</button></div>`;
   f.hidden = false; f.scrollTop = 0;
   const drawReport = () => { $('#reportBtn').textContent = reports[item.id] ? 'Zgłoszone ✓' : 'Zgłoś błąd'; $('#reportBtn').setAttribute('aria-pressed', !!reports[item.id]); };

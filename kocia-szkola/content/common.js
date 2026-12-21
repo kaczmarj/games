@@ -5,6 +5,8 @@
    Item ids must never change or be reused: saved progress is stored under them.
 
    Every item has: id, type, rule (what it practises), why + whyEn (one-line explanation).
+   The longer English explanation of each rule is in rules.js,
+   and the English side of each cheat sheet is in guides.js.
    Optional: when (a key of SCENES), trigger (the word in the prompt that forces the form),
    base (dictionary form, shown in brackets), hint + hintEn (extra context).
 
