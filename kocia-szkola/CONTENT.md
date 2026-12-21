@@ -162,6 +162,193 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
   - twój ✗ twoja, twoje: „Tata” jest męski: twój tata. / Tata is masculine.
   - ten, ta, to: „Ten”, „ta” i „to” mówią, jaki rodzaj ma słowo. / Ten, ta and to tell you the gender.
 
+## Który przypadek? · Which case? (Szarlotka, 48)
+
+Polskie słowa mają siedem form, czyli przypadków. Żeby znaleźć właściwy, zadaj pytanie: „Nie mam… czego? Czasu”. Pytanie „czego?” należy do dopełniacza.
+
+*Polish words have seven forms, called cases. To find the right one, ask a question using the words around the gap: “Nie mam… czego?” Each question belongs to one case. You don’t need to memorise the names first. They’ll stick as you play.*
+
+Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarlotko!
+
+| Przypadek | Pytanie | Kiedy? |
+|---|---|---|
+| mianownik nominative | kto? co? | who or what does it: Kot śpi. |
+| dopełniacz genitive | kogo? czego? | none, of, amounts, bez, do, od, dla: Nie ma kota. |
+| celownik dative | komu? czemu? | giving, helping, thanking: Daję kotu rybę. |
+| biernik accusative | kogo? co? | what you see, have, want: Widzę kota. |
+| narzędnik instrumental | z kim? czym? | with, by means of, being: Bawię się z kotem. |
+| miejscownik locative | o kim? o czym? gdzie? | about, and where, after w, na, o, po: Mówię o kocie. |
+| wołacz vocative | hej! | calling someone: Kocie, chodź! |
+
+- Szarlotka śpi. (mianownik)
+- Nie ma Szarlotki. (dopełniacz)
+- Daję Szarlotce rybę. (celownik)
+
+### Kiedy tego używamy?
+
+- **Gdy nie wiesz, jaka końcówka** (When you’re not sure of an ending): „Szukam… czego? Kluczy.” Zadaj sobie pytanie, a ucho często samo podpowie formę. / Ask yourself the question, and your ear will often supply the form.
+- **Gdy sprawdzasz słownik** (Looking a word up): „Dopełniacz: kota. Celownik: kotu.” W słowniku i w internecie formy są podpisane nazwami przypadków. / Dictionaries label the forms with these names.
+- **Gdy coś jest, a potem tego nie ma** (Having something, then not having it): „Mam czas. Nie mam czasu.” Jedno „nie” zmienia biernik na dopełniacz. / Adding “nie” switches accusative to genitive.
+- **Gdy mówisz, gdzie coś jest** (Going somewhere or being there): „Kot wskoczył na stół. Teraz śpi na stole.” Dokąd? Biernik. Gdzie? Miejscownik. / Movement onto it: accusative. Already there: locative.
+- **Gdy komuś pomagasz** (Helping someone): „Pomagam babci i dziękuję tacie.” Komu? To pytanie celownika. / To whom? That’s the dative question.
+
+### English guide
+
+**What a case is.** A case is a form of a word that shows its job in the sentence. English has a trace of this in “he”, “him” and “his”. Polish does it with every noun and adjective, and there are seven forms. You already use them when you speak; this lesson just gives them names.
+
+- Kot śpi. = The cat is sleeping. (the one doing it)
+- Widzę kota. = I see the cat. (the one it’s done to)
+- Daję kotu rybę. = I’m giving the cat a fish. (the one who gets it)
+
+**How to find the case.** Take the word just before the gap, then ask the question that sounds natural after it. The question belongs to one case. Do that instead of trying to recall a table.
+
+- Szukam… czego? Kluczy. = I’m looking for… what? Keys. (genitive)
+- Pomagam… komu? Babci. = I’m helping… whom? Grandma. (dative)
+- Interesuję się… czym? Muzyką. = I’m interested in… what? Music. (instrumental)
+
+**Nominative and accusative.** Nominative (mianownik) is the dictionary form, for whoever does the action. Accusative (biernik) is for what the action lands on. These two make up most simple sentences.
+
+- Mama pije kawę. = Mum (nominative) is drinking coffee (accusative).
+
+**Genitive and dative.** Genitive (dopełniacz) is for “of”, “none” and amounts, and follows do, bez, dla, od and u. Dative (celownik) is for the person who receives something: a gift, help, thanks or a feeling.
+
+- Nie ma kawy. = There’s no coffee. (genitive)
+- Dziękuję tacie. = I’m thanking Dad. (dative)
+- Dziecku jest zimno. = The child is cold. (dative)
+
+**Instrumental and locative.** Instrumental (narzędnik) is for “with”, tools, and what someone is. Locative (miejscownik) is for where something is and what you’re talking about, always after a preposition.
+
+- Jadę pociągiem z bratem. = I’m going by train with my brother. (instrumental)
+- Rozmawiamy o wakacjach. = We’re talking about the holidays. (locative)
+
+**Vocative.** Vocative (wołacz) is for speaking directly to someone. It has no question. With first names many people use the dictionary form in casual speech, but not with titles or terms of affection.
+
+- Mamo, gdzie jesteś? = Mum, where are you?
+- Dzień dobry, panie doktorze. = Good morning, doctor. (to a man)
+
+**When two forms look the same.** Kota can be accusative or genitive. Put kawa in its place, because words in -a always show the difference.
+
+- Widzę kota. Widzę kawę. = I see the cat / the coffee. (accusative)
+- Nie ma kota. Nie ma kawy. = There’s no cat / no coffee. (genitive)
+
+
+### Który to przypadek?
+
+- `prz-01` [O zwierzakach] **Kot** śpi na kanapie. (kot) → **mianownik** ✗ dopełniacz, biernik, narzędnik
+  - kto? co? → mianownik: Kto śpi? Kot. Ten, kto coś robi, jest w mianowniku. / The one doing the action is nominative, the dictionary form.
+- `prz-02` [Gdy kogoś poznajesz] To jest moja **siostra**. (siostra) → **mianownik** ✗ biernik, narzędnik, celownik
+  - to jest + mianownik: To jest kto? Moja siostra. Po „to jest” słowo się nie zmienia. / After “to jest” use the dictionary form.
+- `prz-03` [Gdy czegoś szukasz] Gdzie jest mój **telefon**? (telefon) → **mianownik** ✗ dopełniacz, biernik, miejscownik
+  - kto? co? → mianownik: Co jest? Telefon. „Gdzie” to pytanie o miejsce, ale telefon jest tu podmiotem. / The phone is the subject, even though you’re asking where.
+- `prz-04` [W kuchni] Na stole stoi **herbata**. (herbata) → **mianownik** ✗ biernik, dopełniacz, miejscownik
+  - kto? co? → mianownik: Co stoi? Herbata. Podmiot może być na końcu zdania. / The subject can come last. The tea is the one standing there.
+- `prz-05` [O pracy] Przepraszam, nie mam teraz **czasu**. (czas) → **dopełniacz** ✗ biernik, mianownik, celownik
+  - nie mam + dopełniacz: Nie mam czego? Czasu. Po „nie mam” jest dopełniacz. / What you don’t have is genitive.
+- `prz-06` [W domu] W domu nie ma **chleba**. (chleb) → **dopełniacz** ✗ mianownik, biernik, narzędnik
+  - nie ma + dopełniacz: Nie ma czego? Chleba. / Anything that isn’t there is genitive.
+- `prz-07` [Gdy masz gości] Poproszę szklankę zimnej **wody**. (woda) → **dopełniacz** ✗ biernik, mianownik, narzędnik
+  - ilość → dopełniacz: Szklankę czego? Wody. „Szklankę” jest w bierniku, ale to, co w niej jest, w dopełniaczu. / A glass of what? “Of” usually means genitive.
+- `prz-08` [Przez telefon] Jutro rano idę do **dentysty**. (dentysta) → **dopełniacz** ✗ celownik, biernik, miejscownik
+  - do + dopełniacz: Do kogo? Do dentysty. „Do” zawsze łączy się z dopełniaczem. / Do always takes the genitive, even though English says “to”.
+- `prz-09` [W kawiarni] Poproszę kawę bez **cukru**. (cukier) → **dopełniacz** ✗ narzędnik, biernik, mianownik
+  - bez + dopełniacz: Bez czego? Bez cukru. / Bez (without) always takes the genitive.
+- `prz-10` [O rodzinie] To jest samochód **mamy**. (mama) {Samochód należy do niej.} → **dopełniacz** ✗ mianownik, celownik, biernik
+  - czyj? → dopełniacz: Samochód kogo? Mamy. Dopełniacz mówi, do kogo coś należy. / Mum’s car: the owner is genitive.
+- `prz-11` [O zwierzakach] Moja ciocia ma pięć **kotów**. (kot) → **dopełniacz** ✗ biernik, mianownik, narzędnik
+  - 5 i więcej → dopełniacz: Pięć czego? Kotów. O formie decyduje tu liczba. / From 5 up the number takes over and asks for the genitive.
+- `prz-12` [Gdy czegoś szukasz] Od rana szukam **kluczy**. (klucze) → **dopełniacz** ✗ biernik, narzędnik, miejscownik
+  - szukać + dopełniacz: Szukam czego? Kluczy. „Szukać” zawsze łączy się z dopełniaczem. / Szukać takes the genitive, even without “nie”.
+- `prz-13` [O rodzinie] W sobotę pomagam **babci**. (babcia) → **celownik** ✗ biernik, dopełniacz, narzędnik
+  - pomagać komu? → celownik: Pomagam komu? Babci. / Think “I give help to grandma”. The receiver is dative.
+- `prz-14` [O zwierzakach] Daję **kotu** rybę. (kot) → **celownik** ✗ biernik, dopełniacz, miejscownik
+  - dawać komu? → celownik: Daję komu? Kotu. Ryba jest w bierniku, a ten, kto ją dostaje, w celowniku. / The fish is accusative. The one who gets it is dative.
+- `prz-15` [O rodzinie] Dziękuję **tacie** za pomoc. (tata) → **celownik** ✗ biernik, dopełniacz, mianownik
+  - dziękować komu? → celownik: Dziękuję komu? Tacie. Za co? Za pomoc. / The person you thank is dative.
+- `prz-16` [W domu] Zamknij okno, **dziecku** jest zimno. (dziecko) → **celownik** ✗ mianownik, biernik, dopełniacz
+  - komu jest zimno? → celownik: Komu jest zimno? Dziecku. Tak samo mówisz: jest mi zimno. / In Polish it is cold “to” someone: jest mi zimno.
+- `prz-17` [O rodzinie] Opowiem o tym **bratu**. (brat) {On będzie słuchał.} → **celownik** ✗ miejscownik, biernik, dopełniacz
+  - opowiadać komu? → celownik: Opowiem komu? Bratu. A „o tym” to miejscownik. / The listener is dative; the topic, after “o”, is locative.
+- `prz-18` [Na spacerze] Patrz, widzę małego **kota**! (kot) → **biernik** ✗ mianownik, celownik, miejscownik
+  - widzieć kogo? co? → biernik: Widzę kogo? co? Kota. / What you see is accusative.
+- `prz-19` [W kawiarni] Rano zawsze piję **kawę**. (kawa) → **biernik** ✗ dopełniacz, mianownik, narzędnik
+  - pić co? → biernik: Piję co? Kawę. / The thing the action lands on is accusative.
+- `prz-20` [W sklepie] Kupuję **książkę** dla córki. (książka) → **biernik** ✗ dopełniacz, celownik, mianownik
+  - kupować co? → biernik: Kupuję co? Książkę. Dla kogo? Dla córki, to już dopełniacz. / What you buy is accusative; after dla comes the genitive.
+- `prz-21` [Gdy masz gości] Dziękuję za pyszną **kolację**. (kolacja) → **biernik** ✗ celownik, narzędnik, miejscownik
+  - dziękować za co? → biernik: Za co? Za kolację. Osoba jest w celowniku, a powód w bierniku. / What you’re thankful for: za + accusative.
+- `prz-22` [Na mieście] Czekam tu na **siostrę**. (siostra) → **biernik** ✗ miejscownik, celownik, narzędnik
+  - czekać na kogo? → biernik: Na kogo? Na siostrę. „Na” nie mówi tu, gdzie coś jest. / Waiting for someone: na + accusative. It isn’t a location here.
+- `prz-23` [O zwierzakach] Kot skacze z podłogi na **stół**. (stół) → **biernik** ✗ miejscownik, dopełniacz, narzędnik
+  - dokąd? na + biernik: Dokąd skacze? Na stół. To ruch, więc biernik. / Moving onto it: accusative.
+- `prz-24` [Ze znajomymi] Idę do kina z **kolegą**. (kolega) → **narzędnik** ✗ dopełniacz, biernik, celownik
+  - z kim? → narzędnik: Z kim idę? Z kolegą. / Together with someone: instrumental.
+- `prz-25` [O pracy] Mój brat jest dobrym **lekarzem**. (lekarz) → **narzędnik** ✗ mianownik, biernik, dopełniacz
+  - być kim? → narzędnik: Kim jest? Lekarzem. Ale po „to jest” byłby mianownik: to jest lekarz. / What someone is: instrumental. After “to jest” it’s nominative.
+- `prz-26` [O pracy] Zawsze podpisuję się **długopisem**. (długopis) → **narzędnik** ✗ biernik, dopełniacz, miejscownik
+  - czym? → narzędnik: Czym się podpisuję? Długopisem. Narzędnik to przypadek narzędzi. / The tool you use. The name narzędnik comes from narzędzie, a tool.
+- `prz-27` [O zwierzakach] Kot schował się i siedzi pod **łóżkiem**. (łóżko) → **narzędnik** ✗ miejscownik, biernik, dopełniacz
+  - gdzie? pod + narzędnik: Siedzi pod czym? Pod łóżkiem. Pod, nad, przed i za mówią, gdzie coś jest. / It’s a place, but under, above, behind and in front take the instrumental.
+- `prz-28` [Gdy kogoś poznajesz] Od dawna interesuję się **muzyką**. (muzyka) → **narzędnik** ✗ biernik, celownik, miejscownik
+  - interesować się czym? → narzędnik: Czym się interesuję? Muzyką. / Interested in something: instrumental, with no preposition.
+- `prz-29` [Gdy kogoś poznajesz] Moi dziadkowie mieszkają w **Krakowie**. (Kraków) → **miejscownik** ✗ biernik, narzędnik, mianownik
+  - gdzie? w + miejscownik: Gdzie? W Krakowie. Miejscownik to przypadek miejsca. / Where they live: locative, the “location” case.
+- `prz-30` [Gdy czegoś szukasz] Twoja książka leży na **stole**. (stół) → **miejscownik** ✗ biernik, narzędnik, dopełniacz
+  - gdzie? na + miejscownik: Gdzie leży? Na stole. Nic się nie rusza, więc miejscownik. / Nothing is moving, so it’s locative, not accusative.
+- `prz-31` [Ze znajomymi] Nie rozmawiajmy dziś o **pracy**. (praca) → **miejscownik** ✗ dopełniacz, biernik, narzędnik
+  - o czym? → miejscownik: O czym? O pracy. „Nie” niczego tu nie zmienia, bo decyduje „o”. / Talking about something: o + locative. The “nie” makes no difference here.
+- `prz-32` [O rodzinie] Nasze dzieci są jeszcze w **szkole**. (szkoła) → **miejscownik** ✗ biernik, dopełniacz, celownik
+  - gdzie? w + miejscownik: Gdzie są? W szkole. / Where they are: locative.
+- `prz-33` [O rodzinie] **Mamo**, gdzie jesteś? (mama) {Wołasz ją.} → **wołacz** ✗ dopełniacz, biernik, celownik
+  - wołasz kogoś → wołacz: Mówisz prosto do mamy, więc używasz wołacza: mamo. / Calling or addressing someone: vocative.
+- `prz-34` [U lekarza] Dzień dobry, panie **doktorze**! (doktor) → **wołacz** ✗ narzędnik, dopełniacz, celownik
+  - zwracasz się do kogoś → wołacz: Zwracasz się do lekarza: panie doktorze. / Speaking directly to him: vocative.
+- `prz-35` [Na czacie] Kochana **babciu**, wszystkiego najlepszego! (babcia) → **wołacz** ✗ dopełniacz, celownik, narzędnik
+  - zwracasz się do kogoś → wołacz: Piszesz do babci, więc: kochana babciu. / Cards and messages open with the vocative.
+
+### Wybierz formę
+
+- `prz-36` [W kuchni] Użyj dopełniacza: nie ma już **kawy**. (kawa) {Kogo? Czego?} ✗ kawę, kawa, kawą
+  - dopełniacz: kogo? czego?: Nie ma czego? Kawy. / Genitive of kawa: kawy.
+- `prz-37` [Ze znajomymi] Użyj celownika: ufam **siostrze**. (siostra) {Komu? Czemu?} ✗ siostrę, siostry, siostrą
+  - celownik: komu? czemu?: Ufam komu? Siostrze. / Ufać (to trust) takes the dative.
+- `prz-38` [W podróży] Użyj biernika: niosę ciężką **torbę**. (torba) {Kogo? Co?} ✗ torba, torby, torbą
+  - biernik: kogo? co?: Niosę co? Torbę. / Accusative of torba: torbę.
+- `prz-39` [W podróży] Użyj narzędnika: jadę **pociągiem**. (pociąg) {Kim? Czym?} ✗ pociągu, pociąg, pociągowi
+  - narzędnik: kim? czym?: Jadę czym? Pociągiem. / By train: instrumental.
+- `prz-40` [O pracy] Użyj miejscownika: marzę o **urlopie**. (urlop) {O kim? O czym?} ✗ urlopu, urlop, urlopem
+  - miejscownik: o kim? o czym?: Marzę o czym? O urlopie. / Dreaming of time off: o + locative.
+- `prz-41` [W domu] Użyj wołacza: dobranoc, **kotku**! (kotek) {Mówisz prosto do niego.} ✗ kotka, kotkiem, kotkowi
+  - wołacz: hej!: Mówisz do kotka: kotku. / Kotku is also a common pet name for someone you love.
+
+### Dlaczego tak?
+
+- `prz-45` [Na spacerze] Widzę kota. „Kota” wygląda jak dopełniacz. Skąd wiesz, że to biernik? **Pytasz: widzę kogo? co? To pytania biernika.** ✗ Po każdym czasowniku jest biernik. ✗ „Kot” ma tylko jedną formę.
+  - biernik czy dopełniacz?: Dla zwierząt i mężczyzn te formy są takie same. Sprawdź na innym słowie: widzę kawę, nie ma kawy. / For animals and men the two look the same. Swap in kawa to tell: widzę kawę, but nie ma kawy.
+- `prz-46` [Gdy masz gości] Lubię kawę, ale nie lubię herbaty. Dlaczego „kawę” jest w bierniku, a „herbaty” w dopełniaczu? **„Nie” zmienia biernik na dopełniacz.** ✗ Herbata jest rodzaju męskiego. ✗ Po „ale” zawsze jest dopełniacz.
+  - nie: biernik → dopełniacz: Lubię herbatę. Nie lubię herbaty. / Negation turns the accusative into the genitive.
+- `prz-47` [O zwierzakach] Kot wskoczył na stół i śpi na stole. Dlaczego raz „na stół”, a raz „na stole”? **Najpierw jest ruch, a potem miejsce.** ✗ To dwa różne stoły. ✗ Po „i” zmienia się przypadek.
+  - dokąd? czy gdzie?: Dokąd? Na stół, biernik. Gdzie? Na stole, miejscownik. / Onto the table: accusative. On the table: locative.
+
+### Posortuj
+
+- `prz-42` Które słowa zapowiadają który przypadek? **dopełniacz**: bez, nie ma, szukam; **celownik**: pomagam, dziękuję, ufam; **biernik**: widzę, lubię, kupuję
+  - słowa, które rządzą: Bez kota, pomagam kotu, widzę kota. / Genitive: without, there’s no, looking for. Dative: help, thank, trust. Accusative: see, like, buy.
+- `prz-43` Które pytanie należy do którego przypadka? **dopełniacz**: bez czego?, do kogo?; **celownik**: komu?, czemu?; **narzędnik**: z kim?, czym?
+  - pytania przypadków: Bez cukru, do mamy; pomagam bratu; z kolegą, autobusem. / If you can ask the question, you’ve found the case.
+- `prz-44` Jedna kawa, jedna szkoła, jedna książka. Jaki to przypadek? **biernik**: kawę, szkołę, książkę; **narzędnik**: kawą, szkołą, książką; **dopełniacz**: kawy, szkoły, książki
+  - końcówki słów na -a: Piję kawę, pachnie kawą, nie ma kawy. / For words in -a: -ę is accusative, -ą instrumental, -y or -i genitive.
+
+### Historia
+
+- `prz-48` [W domu] **Dzień Szarlotki**: Rano Szarlotka pije **wodę**. Potem idzie do **sklepu**, bo w domu nie ma chleba. Wraca z ciężką **torbą** i odpoczywa na **kanapie**. Daje **bratu** kawałek sera. „**Mamo**, a gdzie jest ryba?”, pyta.
+  - wodę ✗ woda, wody: Pije co? Wodę. To biernik. / Drinks what? Accusative.
+  - sklepu ✗ sklepie, sklep: Do czego? Do sklepu. To dopełniacz. / Do takes the genitive.
+  - torbą ✗ torbę, torby: Z czym? Z torbą. To narzędnik. / With what? Instrumental.
+  - kanapie ✗ kanapę, kanapą: Odpoczywa na czym? Na kanapie. To miejscownik. / Resting on something: na + locative.
+  - bratu ✗ brata, bratem: Daje komu? Bratu. To celownik. / Gives to whom? Dative.
+  - Mamo ✗ Mamę, Mamy: Mówi prosto do mamy. To wołacz. / Speaking to mum: vocative.
+  - wszystkie przypadki: A Szarlotka, która to wszystko robi, jest w mianowniku. / And Szarlotka, who does it all, is nominative. That’s all seven cases.
+
 ## Biernik · Accusative (Łatka, 37)
 
 Mówisz „mam kota”, ale „mam dom”. W bierniku słowa na -a dostają -ę. Męskie żywe istoty dostają -a, a męskie rzeczy i słowa nijakie zostają bez zmian.
@@ -1042,193 +1229,6 @@ Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
   - swój ✗ swoim, swojego: Lubią co? Swój szalik. To rzecz, więc bez zmian. / Accusative, and a thing doesn’t change.
   - jej ✗ swoją, ją: Pomaga Kluska, a podmiotem są sąsiedzi, więc „jej”. / The neighbours are the subject, but the help is Kluska’s.
   - czyj?: Zawsze pytaj: kto jest podmiotem i do kogo należy ta rzecz? / Ask who the subject is, and who owns the thing.
-
-## Który przypadek? · Which case? (Szarlotka, 48)
-
-Polskie słowa mają siedem form, czyli przypadków. Żeby znaleźć właściwy, zadaj pytanie: „Nie mam… czego? Czasu”. Pytanie „czego?” należy do dopełniacza.
-
-*Polish words have seven forms, called cases. To find the right one, ask a question using the words around the gap: “Nie mam… czego?” Each question belongs to one case. You don’t need to memorise the names first. They’ll stick as you play.*
-
-Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarlotko!
-
-| Przypadek | Pytanie | Kiedy? |
-|---|---|---|
-| mianownik nominative | kto? co? | who or what does it: Kot śpi. |
-| dopełniacz genitive | kogo? czego? | none, of, amounts, bez, do, od, dla: Nie ma kota. |
-| celownik dative | komu? czemu? | giving, helping, thanking: Daję kotu rybę. |
-| biernik accusative | kogo? co? | what you see, have, want: Widzę kota. |
-| narzędnik instrumental | z kim? czym? | with, by means of, being: Bawię się z kotem. |
-| miejscownik locative | o kim? o czym? gdzie? | about, and where, after w, na, o, po: Mówię o kocie. |
-| wołacz vocative | hej! | calling someone: Kocie, chodź! |
-
-- Szarlotka śpi. (mianownik)
-- Nie ma Szarlotki. (dopełniacz)
-- Daję Szarlotce rybę. (celownik)
-
-### Kiedy tego używamy?
-
-- **Gdy nie wiesz, jaka końcówka** (When you’re not sure of an ending): „Szukam… czego? Kluczy.” Zadaj sobie pytanie, a ucho często samo podpowie formę. / Ask yourself the question, and your ear will often supply the form.
-- **Gdy sprawdzasz słownik** (Looking a word up): „Dopełniacz: kota. Celownik: kotu.” W słowniku i w internecie formy są podpisane nazwami przypadków. / Dictionaries label the forms with these names.
-- **Gdy coś jest, a potem tego nie ma** (Having something, then not having it): „Mam czas. Nie mam czasu.” Jedno „nie” zmienia biernik na dopełniacz. / Adding “nie” switches accusative to genitive.
-- **Gdy mówisz, gdzie coś jest** (Going somewhere or being there): „Kot wskoczył na stół. Teraz śpi na stole.” Dokąd? Biernik. Gdzie? Miejscownik. / Movement onto it: accusative. Already there: locative.
-- **Gdy komuś pomagasz** (Helping someone): „Pomagam babci i dziękuję tacie.” Komu? To pytanie celownika. / To whom? That’s the dative question.
-
-### English guide
-
-**What a case is.** A case is a form of a word that shows its job in the sentence. English has a trace of this in “he”, “him” and “his”. Polish does it with every noun and adjective, and there are seven forms. You already use them when you speak; this lesson just gives them names.
-
-- Kot śpi. = The cat is sleeping. (the one doing it)
-- Widzę kota. = I see the cat. (the one it’s done to)
-- Daję kotu rybę. = I’m giving the cat a fish. (the one who gets it)
-
-**How to find the case.** Take the word just before the gap, then ask the question that sounds natural after it. The question belongs to one case. Do that instead of trying to recall a table.
-
-- Szukam… czego? Kluczy. = I’m looking for… what? Keys. (genitive)
-- Pomagam… komu? Babci. = I’m helping… whom? Grandma. (dative)
-- Interesuję się… czym? Muzyką. = I’m interested in… what? Music. (instrumental)
-
-**Nominative and accusative.** Nominative (mianownik) is the dictionary form, for whoever does the action. Accusative (biernik) is for what the action lands on. These two make up most simple sentences.
-
-- Mama pije kawę. = Mum (nominative) is drinking coffee (accusative).
-
-**Genitive and dative.** Genitive (dopełniacz) is for “of”, “none” and amounts, and follows do, bez, dla, od and u. Dative (celownik) is for the person who receives something: a gift, help, thanks or a feeling.
-
-- Nie ma kawy. = There’s no coffee. (genitive)
-- Dziękuję tacie. = I’m thanking Dad. (dative)
-- Dziecku jest zimno. = The child is cold. (dative)
-
-**Instrumental and locative.** Instrumental (narzędnik) is for “with”, tools, and what someone is. Locative (miejscownik) is for where something is and what you’re talking about, always after a preposition.
-
-- Jadę pociągiem z bratem. = I’m going by train with my brother. (instrumental)
-- Rozmawiamy o wakacjach. = We’re talking about the holidays. (locative)
-
-**Vocative.** Vocative (wołacz) is for speaking directly to someone. It has no question. With first names many people use the dictionary form in casual speech, but not with titles or terms of affection.
-
-- Mamo, gdzie jesteś? = Mum, where are you?
-- Dzień dobry, panie doktorze. = Good morning, doctor. (to a man)
-
-**When two forms look the same.** Kota can be accusative or genitive. Put kawa in its place, because words in -a always show the difference.
-
-- Widzę kota. Widzę kawę. = I see the cat / the coffee. (accusative)
-- Nie ma kota. Nie ma kawy. = There’s no cat / no coffee. (genitive)
-
-
-### Który to przypadek?
-
-- `prz-01` [O zwierzakach] **Kot** śpi na kanapie. (kot) → **mianownik** ✗ dopełniacz, biernik, narzędnik
-  - kto? co? → mianownik: Kto śpi? Kot. Ten, kto coś robi, jest w mianowniku. / The one doing the action is nominative, the dictionary form.
-- `prz-02` [Gdy kogoś poznajesz] To jest moja **siostra**. (siostra) → **mianownik** ✗ biernik, narzędnik, celownik
-  - to jest + mianownik: To jest kto? Moja siostra. Po „to jest” słowo się nie zmienia. / After “to jest” use the dictionary form.
-- `prz-03` [Gdy czegoś szukasz] Gdzie jest mój **telefon**? (telefon) → **mianownik** ✗ dopełniacz, biernik, miejscownik
-  - kto? co? → mianownik: Co jest? Telefon. „Gdzie” to pytanie o miejsce, ale telefon jest tu podmiotem. / The phone is the subject, even though you’re asking where.
-- `prz-04` [W kuchni] Na stole stoi **herbata**. (herbata) → **mianownik** ✗ biernik, dopełniacz, miejscownik
-  - kto? co? → mianownik: Co stoi? Herbata. Podmiot może być na końcu zdania. / The subject can come last. The tea is the one standing there.
-- `prz-05` [O pracy] Przepraszam, nie mam teraz **czasu**. (czas) → **dopełniacz** ✗ biernik, mianownik, celownik
-  - nie mam + dopełniacz: Nie mam czego? Czasu. Po „nie mam” jest dopełniacz. / What you don’t have is genitive.
-- `prz-06` [W domu] W domu nie ma **chleba**. (chleb) → **dopełniacz** ✗ mianownik, biernik, narzędnik
-  - nie ma + dopełniacz: Nie ma czego? Chleba. / Anything that isn’t there is genitive.
-- `prz-07` [Gdy masz gości] Poproszę szklankę zimnej **wody**. (woda) → **dopełniacz** ✗ biernik, mianownik, narzędnik
-  - ilość → dopełniacz: Szklankę czego? Wody. „Szklankę” jest w bierniku, ale to, co w niej jest, w dopełniaczu. / A glass of what? “Of” usually means genitive.
-- `prz-08` [Przez telefon] Jutro rano idę do **dentysty**. (dentysta) → **dopełniacz** ✗ celownik, biernik, miejscownik
-  - do + dopełniacz: Do kogo? Do dentysty. „Do” zawsze łączy się z dopełniaczem. / Do always takes the genitive, even though English says “to”.
-- `prz-09` [W kawiarni] Poproszę kawę bez **cukru**. (cukier) → **dopełniacz** ✗ narzędnik, biernik, mianownik
-  - bez + dopełniacz: Bez czego? Bez cukru. / Bez (without) always takes the genitive.
-- `prz-10` [O rodzinie] To jest samochód **mamy**. (mama) {Samochód należy do niej.} → **dopełniacz** ✗ mianownik, celownik, biernik
-  - czyj? → dopełniacz: Samochód kogo? Mamy. Dopełniacz mówi, do kogo coś należy. / Mum’s car: the owner is genitive.
-- `prz-11` [O zwierzakach] Moja ciocia ma pięć **kotów**. (kot) → **dopełniacz** ✗ biernik, mianownik, narzędnik
-  - 5 i więcej → dopełniacz: Pięć czego? Kotów. O formie decyduje tu liczba. / From 5 up the number takes over and asks for the genitive.
-- `prz-12` [Gdy czegoś szukasz] Od rana szukam **kluczy**. (klucze) → **dopełniacz** ✗ biernik, narzędnik, miejscownik
-  - szukać + dopełniacz: Szukam czego? Kluczy. „Szukać” zawsze łączy się z dopełniaczem. / Szukać takes the genitive, even without “nie”.
-- `prz-13` [O rodzinie] W sobotę pomagam **babci**. (babcia) → **celownik** ✗ biernik, dopełniacz, narzędnik
-  - pomagać komu? → celownik: Pomagam komu? Babci. / Think “I give help to grandma”. The receiver is dative.
-- `prz-14` [O zwierzakach] Daję **kotu** rybę. (kot) → **celownik** ✗ biernik, dopełniacz, miejscownik
-  - dawać komu? → celownik: Daję komu? Kotu. Ryba jest w bierniku, a ten, kto ją dostaje, w celowniku. / The fish is accusative. The one who gets it is dative.
-- `prz-15` [O rodzinie] Dziękuję **tacie** za pomoc. (tata) → **celownik** ✗ biernik, dopełniacz, mianownik
-  - dziękować komu? → celownik: Dziękuję komu? Tacie. Za co? Za pomoc. / The person you thank is dative.
-- `prz-16` [W domu] Zamknij okno, **dziecku** jest zimno. (dziecko) → **celownik** ✗ mianownik, biernik, dopełniacz
-  - komu jest zimno? → celownik: Komu jest zimno? Dziecku. Tak samo mówisz: jest mi zimno. / In Polish it is cold “to” someone: jest mi zimno.
-- `prz-17` [O rodzinie] Opowiem o tym **bratu**. (brat) {On będzie słuchał.} → **celownik** ✗ miejscownik, biernik, dopełniacz
-  - opowiadać komu? → celownik: Opowiem komu? Bratu. A „o tym” to miejscownik. / The listener is dative; the topic, after “o”, is locative.
-- `prz-18` [Na spacerze] Patrz, widzę małego **kota**! (kot) → **biernik** ✗ mianownik, celownik, miejscownik
-  - widzieć kogo? co? → biernik: Widzę kogo? co? Kota. / What you see is accusative.
-- `prz-19` [W kawiarni] Rano zawsze piję **kawę**. (kawa) → **biernik** ✗ dopełniacz, mianownik, narzędnik
-  - pić co? → biernik: Piję co? Kawę. / The thing the action lands on is accusative.
-- `prz-20` [W sklepie] Kupuję **książkę** dla córki. (książka) → **biernik** ✗ dopełniacz, celownik, mianownik
-  - kupować co? → biernik: Kupuję co? Książkę. Dla kogo? Dla córki, to już dopełniacz. / What you buy is accusative; after dla comes the genitive.
-- `prz-21` [Gdy masz gości] Dziękuję za pyszną **kolację**. (kolacja) → **biernik** ✗ celownik, narzędnik, miejscownik
-  - dziękować za co? → biernik: Za co? Za kolację. Osoba jest w celowniku, a powód w bierniku. / What you’re thankful for: za + accusative.
-- `prz-22` [Na mieście] Czekam tu na **siostrę**. (siostra) → **biernik** ✗ miejscownik, celownik, narzędnik
-  - czekać na kogo? → biernik: Na kogo? Na siostrę. „Na” nie mówi tu, gdzie coś jest. / Waiting for someone: na + accusative. It isn’t a location here.
-- `prz-23` [O zwierzakach] Kot skacze z podłogi na **stół**. (stół) → **biernik** ✗ miejscownik, dopełniacz, narzędnik
-  - dokąd? na + biernik: Dokąd skacze? Na stół. To ruch, więc biernik. / Moving onto it: accusative.
-- `prz-24` [Ze znajomymi] Idę do kina z **kolegą**. (kolega) → **narzędnik** ✗ dopełniacz, biernik, celownik
-  - z kim? → narzędnik: Z kim idę? Z kolegą. / Together with someone: instrumental.
-- `prz-25` [O pracy] Mój brat jest dobrym **lekarzem**. (lekarz) → **narzędnik** ✗ mianownik, biernik, dopełniacz
-  - być kim? → narzędnik: Kim jest? Lekarzem. Ale po „to jest” byłby mianownik: to jest lekarz. / What someone is: instrumental. After “to jest” it’s nominative.
-- `prz-26` [O pracy] Zawsze podpisuję się **długopisem**. (długopis) → **narzędnik** ✗ biernik, dopełniacz, miejscownik
-  - czym? → narzędnik: Czym się podpisuję? Długopisem. Narzędnik to przypadek narzędzi. / The tool you use. The name narzędnik comes from narzędzie, a tool.
-- `prz-27` [O zwierzakach] Kot schował się i siedzi pod **łóżkiem**. (łóżko) → **narzędnik** ✗ miejscownik, biernik, dopełniacz
-  - gdzie? pod + narzędnik: Siedzi pod czym? Pod łóżkiem. Pod, nad, przed i za mówią, gdzie coś jest. / It’s a place, but under, above, behind and in front take the instrumental.
-- `prz-28` [Gdy kogoś poznajesz] Od dawna interesuję się **muzyką**. (muzyka) → **narzędnik** ✗ biernik, celownik, miejscownik
-  - interesować się czym? → narzędnik: Czym się interesuję? Muzyką. / Interested in something: instrumental, with no preposition.
-- `prz-29` [Gdy kogoś poznajesz] Moi dziadkowie mieszkają w **Krakowie**. (Kraków) → **miejscownik** ✗ biernik, narzędnik, mianownik
-  - gdzie? w + miejscownik: Gdzie? W Krakowie. Miejscownik to przypadek miejsca. / Where they live: locative, the “location” case.
-- `prz-30` [Gdy czegoś szukasz] Twoja książka leży na **stole**. (stół) → **miejscownik** ✗ biernik, narzędnik, dopełniacz
-  - gdzie? na + miejscownik: Gdzie leży? Na stole. Nic się nie rusza, więc miejscownik. / Nothing is moving, so it’s locative, not accusative.
-- `prz-31` [Ze znajomymi] Nie rozmawiajmy dziś o **pracy**. (praca) → **miejscownik** ✗ dopełniacz, biernik, narzędnik
-  - o czym? → miejscownik: O czym? O pracy. „Nie” niczego tu nie zmienia, bo decyduje „o”. / Talking about something: o + locative. The “nie” makes no difference here.
-- `prz-32` [O rodzinie] Nasze dzieci są jeszcze w **szkole**. (szkoła) → **miejscownik** ✗ biernik, dopełniacz, celownik
-  - gdzie? w + miejscownik: Gdzie są? W szkole. / Where they are: locative.
-- `prz-33` [O rodzinie] **Mamo**, gdzie jesteś? (mama) {Wołasz ją.} → **wołacz** ✗ dopełniacz, biernik, celownik
-  - wołasz kogoś → wołacz: Mówisz prosto do mamy, więc używasz wołacza: mamo. / Calling or addressing someone: vocative.
-- `prz-34` [U lekarza] Dzień dobry, panie **doktorze**! (doktor) → **wołacz** ✗ narzędnik, dopełniacz, celownik
-  - zwracasz się do kogoś → wołacz: Zwracasz się do lekarza: panie doktorze. / Speaking directly to him: vocative.
-- `prz-35` [Na czacie] Kochana **babciu**, wszystkiego najlepszego! (babcia) → **wołacz** ✗ dopełniacz, celownik, narzędnik
-  - zwracasz się do kogoś → wołacz: Piszesz do babci, więc: kochana babciu. / Cards and messages open with the vocative.
-
-### Wybierz formę
-
-- `prz-36` [W kuchni] Użyj dopełniacza: nie ma już **kawy**. (kawa) {Kogo? Czego?} ✗ kawę, kawa, kawą
-  - dopełniacz: kogo? czego?: Nie ma czego? Kawy. / Genitive of kawa: kawy.
-- `prz-37` [Ze znajomymi] Użyj celownika: ufam **siostrze**. (siostra) {Komu? Czemu?} ✗ siostrę, siostry, siostrą
-  - celownik: komu? czemu?: Ufam komu? Siostrze. / Ufać (to trust) takes the dative.
-- `prz-38` [W podróży] Użyj biernika: niosę ciężką **torbę**. (torba) {Kogo? Co?} ✗ torba, torby, torbą
-  - biernik: kogo? co?: Niosę co? Torbę. / Accusative of torba: torbę.
-- `prz-39` [W podróży] Użyj narzędnika: jadę **pociągiem**. (pociąg) {Kim? Czym?} ✗ pociągu, pociąg, pociągowi
-  - narzędnik: kim? czym?: Jadę czym? Pociągiem. / By train: instrumental.
-- `prz-40` [O pracy] Użyj miejscownika: marzę o **urlopie**. (urlop) {O kim? O czym?} ✗ urlopu, urlop, urlopem
-  - miejscownik: o kim? o czym?: Marzę o czym? O urlopie. / Dreaming of time off: o + locative.
-- `prz-41` [W domu] Użyj wołacza: dobranoc, **kotku**! (kotek) {Mówisz prosto do niego.} ✗ kotka, kotkiem, kotkowi
-  - wołacz: hej!: Mówisz do kotka: kotku. / Kotku is also a common pet name for someone you love.
-
-### Dlaczego tak?
-
-- `prz-45` [Na spacerze] Widzę kota. „Kota” wygląda jak dopełniacz. Skąd wiesz, że to biernik? **Pytasz: widzę kogo? co? To pytania biernika.** ✗ Po każdym czasowniku jest biernik. ✗ „Kot” ma tylko jedną formę.
-  - biernik czy dopełniacz?: Dla zwierząt i mężczyzn te formy są takie same. Sprawdź na innym słowie: widzę kawę, nie ma kawy. / For animals and men the two look the same. Swap in kawa to tell: widzę kawę, but nie ma kawy.
-- `prz-46` [Gdy masz gości] Lubię kawę, ale nie lubię herbaty. Dlaczego „kawę” jest w bierniku, a „herbaty” w dopełniaczu? **„Nie” zmienia biernik na dopełniacz.** ✗ Herbata jest rodzaju męskiego. ✗ Po „ale” zawsze jest dopełniacz.
-  - nie: biernik → dopełniacz: Lubię herbatę. Nie lubię herbaty. / Negation turns the accusative into the genitive.
-- `prz-47` [O zwierzakach] Kot wskoczył na stół i śpi na stole. Dlaczego raz „na stół”, a raz „na stole”? **Najpierw jest ruch, a potem miejsce.** ✗ To dwa różne stoły. ✗ Po „i” zmienia się przypadek.
-  - dokąd? czy gdzie?: Dokąd? Na stół, biernik. Gdzie? Na stole, miejscownik. / Onto the table: accusative. On the table: locative.
-
-### Posortuj
-
-- `prz-42` Które słowa zapowiadają który przypadek? **dopełniacz**: bez, nie ma, szukam; **celownik**: pomagam, dziękuję, ufam; **biernik**: widzę, lubię, kupuję
-  - słowa, które rządzą: Bez kota, pomagam kotu, widzę kota. / Genitive: without, there’s no, looking for. Dative: help, thank, trust. Accusative: see, like, buy.
-- `prz-43` Które pytanie należy do którego przypadka? **dopełniacz**: bez czego?, do kogo?; **celownik**: komu?, czemu?; **narzędnik**: z kim?, czym?
-  - pytania przypadków: Bez cukru, do mamy; pomagam bratu; z kolegą, autobusem. / If you can ask the question, you’ve found the case.
-- `prz-44` Jedna kawa, jedna szkoła, jedna książka. Jaki to przypadek? **biernik**: kawę, szkołę, książkę; **narzędnik**: kawą, szkołą, książką; **dopełniacz**: kawy, szkoły, książki
-  - końcówki słów na -a: Piję kawę, pachnie kawą, nie ma kawy. / For words in -a: -ę is accusative, -ą instrumental, -y or -i genitive.
-
-### Historia
-
-- `prz-48` [W domu] **Dzień Szarlotki**: Rano Szarlotka pije **wodę**. Potem idzie do **sklepu**, bo w domu nie ma chleba. Wraca z ciężką **torbą** i odpoczywa na **kanapie**. Daje **bratu** kawałek sera. „**Mamo**, a gdzie jest ryba?”, pyta.
-  - wodę ✗ woda, wody: Pije co? Wodę. To biernik. / Drinks what? Accusative.
-  - sklepu ✗ sklepie, sklep: Do czego? Do sklepu. To dopełniacz. / Do takes the genitive.
-  - torbą ✗ torbę, torby: Z czym? Z torbą. To narzędnik. / With what? Instrumental.
-  - kanapie ✗ kanapę, kanapą: Odpoczywa na czym? Na kanapie. To miejscownik. / Resting on something: na + locative.
-  - bratu ✗ brata, bratem: Daje komu? Bratu. To celownik. / Gives to whom? Dative.
-  - Mamo ✗ Mamę, Mamy: Mówi prosto do mamy. To wołacz. / Speaking to mum: vocative.
-  - wszystkie przypadki: A Szarlotka, która to wszystko robi, jest w mianowniku. / And Szarlotka, who does it all, is nominative. That’s all seven cases.
 
 ## Slang · Slang (Ziomek, 37)
 
