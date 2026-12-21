@@ -9,6 +9,7 @@
    base (dictionary form, shown in brackets), hint + hintEn (extra context).
 
    type 'pick'     prompt with ___, answer, wrong: []
+   type 'case'     prompt with ___, base, answer = a key of CASES, form = the word in that case, wrong: [keys]
    type 'type'     prompt with ___ right after the stem, answer = the ending
    type 'mistake'  prompt = a sentence with one wrong word, bad = that word, answer = the fix
    type 'why'      prompt = a sentence, question + questionEn, answer, wrong: []
@@ -17,6 +18,13 @@
                    icon: kielbasa, kabanos, pierog or tabletka (cats if left out)
    type 'story'    title, text with {0} {1} ..., blanks: [{ base, answer, wrong, why, whyEn }]      */
 const UNITS = [];
+
+// The seven cases: name, English name, the question each one answers. Shown in this order.
+const CASES = {
+  M: ['mianownik', 'nominative', 'kto? co?'], D: ['dopełniacz', 'genitive', 'kogo? czego?'], C: ['celownik', 'dative', 'komu? czemu?'],
+  B: ['biernik', 'accusative', 'kogo? co?'], N: ['narzędnik', 'instrumental', 'z kim? czym?'],
+  Ms: ['miejscownik', 'locative', 'o kim? o czym?'], W: ['wołacz', 'vocative', 'hej!'],
+};
 
 // Where you would say it. Shown as a small label above an exercise.
 const SCENES = {

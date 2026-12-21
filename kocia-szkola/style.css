@@ -112,6 +112,8 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .options.two { grid-template-columns: 1fr 1fr; }
 .option { min-height: 52px; padding: 8px 12px; border: 0; border-radius: 16px; background: #fff; font-size: 18px; font-weight: 800; line-height: 1.25; box-shadow: 0 4px 0 var(--thin), 0 5px 14px var(--shade); overflow-wrap: anywhere; }
 .option.long { font-size: 16px; text-align: left; }
+.cases .option { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 14px; text-align: left; } .cases small, .pile h3 small { display: block; font-size: 13px; font-weight: 700; color: var(--soft); } .cases i { font-style: normal; font-size: 16px; color: var(--teal-dark); text-align: right; }
+.no-en .cases .en, .no-en .pile .en { display: none; }
 .option:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--thin); }
 .option.right { background: var(--good-bg); color: var(--good-ink); box-shadow: 0 4px 0 var(--good-line); }
 .option.missed { background: var(--bad-bg); color: var(--bad-ink); box-shadow: 0 4px 0 var(--bad-line); }
