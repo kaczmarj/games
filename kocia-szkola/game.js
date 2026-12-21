@@ -194,13 +194,16 @@ let lesson = null, task = null;      // task: the exercise on screen
 function startUnit(unit) {
   const list = unit.sheet.when, turn = whole(turns[unit.id]);
   turns[unit.id] = turn + 1; store.set('turns', turns);
-  show('intro', `${catTag(unit.cat.coat, '', 'smile')}<h2>Kiedy to powiesz?</h2>${en('When you’d say it')}
+  show('intro', `<button class="btn close" type="button" id="introClose" aria-label="Wróć do szkoły"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${catTag(unit.cat.coat, '', 'smile')}<h2>Kiedy to powiesz?</h2>${en('When you’d say it')}
     ${whenCard(list[turn % list.length])}
     <button class="btn main wide" type="button" id="goBtn">Zaczynamy</button>
     <button class="btn wide" type="button" id="introCheat">Najpierw ściąga</button>`);
   $('#goBtn').onclick = () => { hide('intro'); startLesson(chooseItems(unit), unit); };
   $('#introCheat').onclick = () => openCheat(unit);
+  $('#introClose').onclick = leaveIntro;
 }
+// After "Następna lekcja" the finished lesson is still behind the card, so go all the way home.
+function leaveIntro() { hide('intro'); if (lesson) toHome(); }
 function startLesson(items, unit = null) {
   if (!items.length) return;
   lesson = { unit, queue: items.map(item => ({ item, again: false })), at: 0, right: 0, first: items.length, earned: 0, repeat: new Set() };
@@ -568,7 +571,7 @@ addEventListener('pointermove', track, { passive: true }); addEventListener('poi
 
 document.addEventListener('keydown', e => {
   const sheet = topSheet();
-  if (e.key === 'Escape') { if (sheet === 'end') toHome(); else if (sheet) hide(sheet); else if (lesson) toHome(); return; }
+  if (e.key === 'Escape') { if (sheet === 'end') toHome(); else if (sheet === 'intro') leaveIntro(); else if (sheet) hide(sheet); else if (lesson) toHome(); return; }
   if (sheet || !task || e.ctrlKey || e.metaKey) return;
   pointer.t = performance.now();
   if (task.done) return;                                        // Enter presses the focused "Dalej"
