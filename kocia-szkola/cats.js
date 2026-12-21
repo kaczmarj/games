@@ -30,6 +30,9 @@ const COATS = {
                lid: '#6b4a2c', mouth: '#6b4a2c', brow: '#b98a55', nose: '#e9828c', whisker: '#c39a6b', blush: '#ff9d96' },
   lilac:     { name: 'Lilac', fur: '#c9bbdc', stripe: '#a593c2', paw: '#efe8f7', pawLine: '#9a87b8', ear: '#f7b3c4', iris: '#e0a63a', slit: '#2a2036',
                lid: '#4a3d5e', mouth: '#4a3d5e', brow: '#7c6a9c', nose: '#e0708c', whisker: '#7c6a9c', blush: '#ff92b0' },
+  // The cat that teaches the names of the cases.
+  apple:     { name: 'Apple', fur: '#b9d99a', stripe: '#8fbb6d', paw: '#eaf5dc', pawLine: '#7ea75d', ear: '#f7b7b0', iris: '#e8a13c', slit: '#22301a',
+               lid: '#3c5230', mouth: '#3c5230', brow: '#66894c', nose: '#e2707a', whisker: '#66894c', blush: '#ff9f9a' },
 };
 
 let catUid = 0;

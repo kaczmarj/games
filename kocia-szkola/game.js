@@ -29,7 +29,7 @@ for (const [id, p] of Object.entries(loadObject('progress')))
   if (isObject(p)) progress[id] = { box: Math.min(5, whole(p.box)), due: whole(p.due), seen: whole(p.seen), missed: whole(p.missed) };
 
 /* ================= Content lookups ================= */
-const TYPES = ['pick', 'type', 'mistake', 'why', 'sort', 'count', 'story'];
+const TYPES = ['pick', 'case', 'type', 'mistake', 'why', 'sort', 'count', 'story'];
 const ALL = [];
 // An item of a type this version doesn't know is skipped, in case an old page meets a newer unit file.
 for (const unit of UNITS) for (const item of unit.items) if (TYPES.includes(item.type)) { item.unit = unit; ALL.push(item); }
@@ -71,7 +71,7 @@ function record(item, right, again) {
 }
 const known = unit => unit.items.reduce((sum, i) => sum + Math.min(boxOf(i), 3) / 3, 0) / unit.items.length;
 
-const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, type: 3, pick: 5 };
+const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, type: 3, pick: 5, case: 6 };
 function chooseItems(unit) {
   const old = shuffle(unit.items.filter(isDue)), fresh = shuffle(unit.items.filter(i => i.unit && !isSeen(i)));
   const rest = unit.items.filter(i => isSeen(i) && !isDue(i)).sort((a, b) => boxOf(a) - boxOf(b));
@@ -207,7 +207,7 @@ $('#closeBtn').onclick = toHome;
 $('#helpBtn').onclick = () => { if (task) openCheat(task.item.unit); };
 
 const ASK = {
-  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], type: ['Dopisz końcówkę.', 'Type the ending.'],
+  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], case: ['Jaki to przypadek?', 'Which case does the gap need?'], type: ['Dopisz końcówkę.', 'Type the ending.'],
   mistake: ['Znajdź błąd i dotknij go.', 'Tap the word that’s wrong.'], why: ['Dlaczego właśnie tak?', 'Why is it like this?'],
   sort: ['Przeciągnij słowa albo dotknij słowa, a potem pola.', 'Drag, or tap a word and then a box.'],
   count: ['Dodawaj i patrz, co się zmienia.', 'Add more and watch the sentence change.'],
@@ -255,6 +255,10 @@ const DRAW = {
   pick(box, item) {
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div>${optionList([item.answer, ...item.wrong])}`;
   },
+  case(box, item) {
+    const keys = Object.keys(CASES).filter(k => k === item.answer || item.wrong.includes(k));   // always in the same order, so the names sink in
+    box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div><div class="options cases">${keys.map(k => `<button class="option" type="button" data-option="${k}"><span>${CASES[k][0]}${en(CASES[k][1], 'small')}</span><i>${CASES[k][2]}</i></button>`).join('')}</div>`;
+  },
   type(box, item) {
     box.classList.add('typing');
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div>`;
@@ -269,7 +273,7 @@ const DRAW = {
   sort(box, item) {
     const words = shuffle(Object.values(item.piles).flat());
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${esc(item.prompt)}</p><div class="tray" data-tray>${words.map(w => `<button class="chip" type="button" data-chip="${esc(w)}">${esc(w)}</button>`).join('')}</div></div>
-      <div class="piles">${Object.keys(item.piles).map(p => `<div class="pile" data-pile="${esc(p)}"><h3>${esc(p)}</h3></div>`).join('')}</div>
+      <div class="piles">${Object.keys(item.piles).map(p => `<div class="pile" data-pile="${esc(p)}"><h3>${esc(p)}${en(GLOSSARY[p], 'small')}</h3></div>`).join('')}</div>
       <button class="btn main wide" type="button" id="sortCheck" style="margin-top:12px" hidden>Sprawdź</button>`;
     $('#sortCheck').onclick = checkSort;
   },
@@ -302,7 +306,7 @@ $('#exercise').addEventListener('click', e => {
     const right = opt.dataset.option === item.answer;
     markOptions(opt, item.answer);
     const line = $('#exercise .sentence');
-    line.innerHTML = item.type === 'why' ? highlight(esc(item.prompt), item.trigger) : sentence(item, item.answer, right);
+    line.innerHTML = item.type === 'why' ? highlight(esc(item.prompt), item.trigger) : sentence(item, item.form || item.answer, right);
     return settle(right);
   }
   if (word) {
@@ -453,7 +457,7 @@ function settle(right, typed = '') {
     : ['pick', 'count', 'why'].includes(item.type) ? `Poprawnie: ${item.answer}` : '';
   const slips = item.type === 'story' ? task.errors.map(b => `<p><b>${esc(b.answer)}</b>: ${explain(b.why)}</p>${en(b.whyEn)}`).join('') : '';
   f.innerHTML = `<h2>${word}${right ? ' +1 🐟' : ''}</h2><span class="rule-tag">${esc(item.rule)}</span>
-    ${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
+    ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
     <div class="row"><button class="btn report" type="button" id="reportBtn"></button><button class="btn main" type="button" id="nextBtn">Dalej</button></div>`;
   f.hidden = false; f.scrollTop = 0;
   const drawReport = () => { $('#reportBtn').textContent = reports[item.id] ? 'Zgłoszone ✓' : 'Zgłoś błąd'; $('#reportBtn').setAttribute('aria-pressed', !!reports[item.id]); };
@@ -488,6 +492,7 @@ function confetti() {
 /* ================= My mistakes ================= */
 function solution(item) {
   if (item.type === 'type' || item.type === 'pick' || item.type === 'count') return item.prompt.replace('___', item.answer);
+  if (item.type === 'case') return `${item.prompt.replace('___', item.form)} (${CASES[item.answer][0]})`;
   if (item.type === 'mistake') return item.prompt.replace(wordRe(item.bad), item.answer);
   return item.title || item.prompt;
 }
