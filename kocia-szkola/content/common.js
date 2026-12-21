@@ -1,6 +1,7 @@
 /* Shared by every unit file. Load this one first.
 
    A unit is UNITS.push({ id, title, en, blurb, blurbEn, cat, sheet, items }).
+   Units with group: 'life' go under "W praktyce" on the home screen, group: 'med' under "Dla medyków"; the rest are grammar.
    Item ids must never change or be reused: saved progress is stored under them.
 
    Every item has: id, type, rule (what it practises), why + whyEn (one-line explanation).
@@ -12,7 +13,8 @@
    type 'mistake'  prompt = a sentence with one wrong word, bad = that word, answer = the fix
    type 'why'      prompt = a sentence, question + questionEn, answer, wrong: []
    type 'sort'     prompt = the task, piles: { name: [words] }
-   type 'count'    prompt with a number and ___, answer, wrong: [], live: { 1: sentence, ... }
+   type 'count'    prompt with a number and ___, answer, wrong: [], live: { 1: sentence, ... },
+                   icon: kielbasa, kabanos, pierog or tabletka (cats if left out)
    type 'story'    title, text with {0} {1} ..., blanks: [{ base, answer, wrong, why, whyEn }]      */
 const UNITS = [];
 
@@ -24,6 +26,8 @@ const SCENES = {
   goscie: ['Gdy masz gości', 'When you have guests'], podroz: ['W podróży', 'Travelling'], znajomi: ['Ze znajomymi', 'With friends'],
   opis: ['Gdy coś opisujesz', 'Describing something'], zyczenia: ['Życzenia', 'Good wishes'], miasto: ['Na mieście', 'Around town'],
   zguba: ['Gdy czegoś szukasz', 'Looking for something'], czat: ['Na czacie', 'Texting'], oficjalnie: ['Oficjalnie', 'Being formal'],
+  lada: ['Przy ladzie', 'At the deli counter'], gabinet: ['W gabinecie', 'In the exam room'],
+  dyzur: ['Na dyżurze', 'On shift'], raport: ['Raport dla zespołu', 'Reporting to a colleague'], nagle: ['Nagły przypadek', 'Emergency'],
   zwierzaki: ['O zwierzakach', 'Talking about pets'], poznanie: ['Gdy kogoś poznajesz', 'Meeting someone'],
 };
 
@@ -33,5 +37,5 @@ const GLOSSARY = {
   'narzędnik': 'instrumental', 'miejscownik': 'locative', 'wołacz': 'vocative',
   'męski': 'masculine', 'żeńsk': 'feminine', 'nijaki': 'neuter', 'żywotn': 'animate, a living thing',
   'przyim': 'preposition', 'rzeczownik': 'noun', 'przymiotnik': 'adjective', 'spółgłos': 'consonant',
-  'końców': 'ending', 'przeczeni': 'negation', 'podmiot': 'subject',
+  'końców': 'ending', 'przeczeni': 'negation', 'podmiot': 'subject', 'bezokolicznik': 'infinitive',
 };

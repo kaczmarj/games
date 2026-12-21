@@ -962,3 +962,725 @@ Imię: Ziomek, Ziomka, Ziomkowi, Ziomka, Ziomkiem, Ziomku, Ziomku!
   - Dzień dobry ✗ Siema, Elo: Do starszej sąsiadki mówimy oficjalnie. / Be formal with an older neighbour.
   - spiny ✗ spinę, spina: „Bez” łączy się z dopełniaczem: bez spiny. / Bez takes the genitive.
   - slang i grzeczność: Ziomek zmienia język zależnie od tego, z kim rozmawia. / He switches style depending on who he’s talking to.
+
+## Delikatesy · At the deli (Pączek, 40)
+
+Jedna rzecz po „poproszę” stoi w bierniku: kiełbasę. Po wadze, opakowaniu i liczbach od pięciu w górę jest dopełniacz: pół kilo kiełbasy, pięć kiełbas. „Deka” to 10 gramów i nigdy się nie zmienia.
+
+*One thing after “poproszę” is accusative. After a weight, a container, or any number from 5 up, use the genitive. A “deka” is 10 grams, so 20 deka = 200 g.*
+
+Imię: Pączek, Pączka, Pączkowi, Pączka, Pączkiem, Pączku, Pączku!
+
+| 1 | 2, 3, 4 | 5 i więcej |
+|---|---|---|
+| jedną kiełbasę | dwie kiełbasy | pięć kiełbas |
+| jedną bułkę | dwie bułki | pięć bułek |
+| jedną parówkę | dwie parówki | pięć parówek |
+| jeden kabanos | dwa kabanosy | pięć kabanosów |
+| jedno jajko | dwa jajka | pięć jajek |
+
+- Pączek prosi o dwadzieścia deka szynki.
+- Pączek zjadł pięć kabanosów.
+- To jest kiełbasa dla Pączka.
+
+### Kiedy tego używamy?
+
+- **Na wagę** (By weight): „Poproszę dwadzieścia deka szynki, w plasterkach.” Wędliny i ser zwykle zamawia się na „deka”. / Cold cuts and cheese are usually ordered in deka: 20 deka = 200 g.
+- **Na sztuki** (By the piece): „Poproszę dwie kiełbasy i sześć kabanosów.” Liczba decyduje o końcówce. / The number decides the ending.
+- **Gdy sprzedawca pyta** (When they ask you something): „To wszystko, dziękuję.” „Co podać?” to pytanie o zamówienie, a „coś jeszcze?” o resztę zakupów. / Co podać? = What can I get you? Coś jeszcze? = Anything else?
+- **Gdy chcesz coś sprawdzić** (Checking before you buy): „Czy ta kiełbasa jest świeża? Mogę spróbować?” Można też poprosić „cienko” albo „grubo” pokrojone. / You can also ask for it sliced thin (cienko) or thick (grubo).
+- **Przy kasie** (Paying): „Ile płacę? Zapłacę kartą.” Płacisz czym? Kartą albo gotówką, bez „z”. / By card or cash: just the ending, no “z”.
+
+### Wybierz formę
+
+- `del-01` [Przy ladzie] Poproszę dwadzieścia deka **szynki**. (szynka) ✗ szynkę, szynka, szynką
+  - waga → dopełniacz: Dwadzieścia deka czego? Szynki. Po wadze jest dopełniacz. / 200 g of ham. Weights take the genitive.
+- `del-02` [Przy ladzie] Poproszę pół kilo **kiełbasy**. (kiełbasa) ✗ kiełbasę, kiełbasa, kiełbasą
+  - waga → dopełniacz: Poproszę kiełbasę, ale pół kilo kiełbasy. / Half a kilo of what? Genitive.
+- `del-03` [Przy ladzie] Poproszę **dwie** kiełbasy. (2) ✗ dwa, dwoje, dwóch
+  - dwa czy dwie?: Ta kiełbasa, więc „dwie”. „Dwa” pasuje do słów męskich i nijakich. / Feminine words take dwie.
+- `del-04` [Przy ladzie] Poproszę **dwa** kabanosy. (2) ✗ dwie, dwoje, dwóch
+  - dwa czy dwie?: Ten kabanos, więc „dwa”. Kabanosy to cienkie, suszone kiełbaski. / Masculine words take dwa. Kabanosy are thin dried sausages.
+- `del-05` [Przy ladzie] Poproszę pięć **kiełbas**. (kiełbasa) ✗ kiełbasy, kiełbasów, kiełbasę
+  - 5 i więcej → dopełniacz: Cztery kiełbasy, ale pięć kiełbas. Końcówka znika. / From 5 up, feminine words just drop the -a.
+- `del-06` [Przy ladzie] Poproszę dziesięć **kabanosów**. (kabanos) ✗ kabanosy, kabanos, kabanosami
+  - 5 i więcej → dopełniacz: Dwa kabanosy, ale dziesięć kabanosów. / Masculine words take -ów from 5 up.
+- `del-07` [Przy ladzie] Poproszę dziesięć plasterków **sera**. (ser) ✗ ser, seru, serem
+  - ilość → dopełniacz: Plasterków czego? Sera. Plasterek to cienki kawałek. / Plasterek = a slice. Slices of what? Genitive.
+- `del-08` [Przy ladzie] Poproszę **dziesięć** jajek. ✗ dwa, trzy, cztery
+  - 5 i więcej → dopełniacz: „Jajek” pasuje tylko do pięciu i więcej. Mówimy: dwa, trzy, cztery jajka. / 2-4 take jajka, so only 10 works with jajek.
+- `del-09` [Przy ladzie] Ten ser poproszę w **plasterkach**. (plasterki) ✗ plasterki, plasterków, plasterkami
+  - w + miejscownik: W czym? W plasterkach. Można też poprosić „w kawałku”. / Sliced = w plasterkach. In one piece = w kawałku.
+- `del-10` [Przy ladzie] Sprzedawczyni pyta: „Co podać?”. O co pyta? **Co chcesz kupić.** ✗ Kto był ostatni., Ile masz pieniędzy., Czy masz torbę.
+  - pytania w sklepie: „Co podać?” znaczy „co dla pani, co dla pana?”. Teraz twoja kolej. / What can I get you? It’s your turn to order.
+- `del-11` [Przy ladzie] Dwadzieścia deka to **200 gramów**. ✗ 20 gramów, 2 gramy, 2 kilogramy
+  - waga: Jedno deka to 10 gramów, więc dwadzieścia deka to 200 gramów. / 1 deka = 10 g, so 20 deka is a bit under half a pound.
+- `del-12` [Przy ladzie] „Coś jeszcze?” „Nie, dziękuję, **to wszystko**.” ✗ smacznego, nie ma za co, na zdrowie
+  - pytania w sklepie: Tak kończysz zamówienie: „to wszystko”. / That’s everything. The standard way to finish an order.
+- `del-13` [Przy ladzie] Czy może pani cienko **pokroić** tę szynkę? ✗ pokroi, pokroiła, pokrojona
+  - móc + bezokolicznik: Po „może” jest forma podstawowa: pokroić. „Cienko” to przeciwieństwo „grubo”. / Could you slice it thin? After może use the infinitive.
+- `del-14` [W sklepie] Poproszę kostkę **masła**. (masło) ✗ masło, masłem, masłu
+  - opakowanie → dopełniacz: Kostkę czego? Masła. Tak samo: kostka twarogu. / A block of butter. Containers take the genitive.
+- `del-15` [W sklepie] Poproszę słoik **ogórków**. (ogórki) ✗ ogórki, ogórek, ogórkami
+  - opakowanie → dopełniacz: Słoik czego? Ogórków, na przykład kiszonych. / A jar of pickles. Kiszone = fermented in brine.
+- `del-16` [W sklepie] Zapłacę **kartą**. (karta) ✗ z kartą, kartę, karta
+  - czym? narzędnik bez „z”: Czym zapłacisz? Kartą albo gotówką. Bez „z”. / By card. No preposition needed.
+- `del-17` [W sklepie] Poproszę bochenek **chleba**. (chleb) ✗ chleb, chlebu, chlebem
+  - ilość → dopełniacz: Bochenek czego? Chleba. Bochenek to cały chleb. / Bochenek = a loaf. A loaf of what? Genitive.
+- `del-18` [W sklepie] Poproszę trzy **bułki**. (bułka) ✗ bułek, bułkę, bułka
+  - 2, 3, 4 → liczba mnoga: Trzy bułki, ale pięć bułek. / 2-4 take the ordinary plural. Bułka = a bread roll.
+
+### Dopisz końcówkę
+
+- `del-19` [Przy ladzie] Poproszę piętnaście deka boczk**u**. (boczek)
+  - waga → dopełniacz: „Boczek” dostaje -u: boczku. Tak jak cukru. / Boczek = bacon. It takes -u.
+- `del-20` [W sklepie] Poproszę pięć buł**ek**. (bułka)
+  - 5 i więcej → dopełniacz: Pojawia się „e”, żeby łatwiej było wymówić: bułek, parówek. / An e slips in to make it easier to say: bułka → bułek.
+- `del-21` [Przy ladzie] Poproszę pół kilo twarog**u**. (twaróg)
+  - waga → dopełniacz: Twaróg → twarogu. „Ó” zmienia się w „o”. / Twaróg = farmer’s cheese. The ó becomes o.
+- `del-22` [Przy ladzie] Poproszę sześć kabanos**ów**. (kabanos)
+  - 5 i więcej → dopełniacz: Sześć kabanosów. Końcówkę -ów piszemy zawsze przez „ó”. / The ending -ów is always spelled with ó.
+- `del-23` [Przy ladzie] Poproszę dwie kiełbas**y**. (kiełbasa)
+  - 2, 3, 4 → liczba mnoga: Dwie, trzy, cztery kiełbasy. / The ordinary plural for 2, 3 and 4.
+- `del-24` [Przy ladzie] Poproszę jedną kaszank**ę**. (kaszanka)
+  - poproszę + biernik: Jedna rzecz po „poproszę” stoi w bierniku: kaszankę. / Kaszanka = blood sausage with buckwheat. One item: accusative.
+- `del-25` [Przy ladzie] Poproszę kilogram kapust**y** kiszonej. (kapusta)
+  - waga → dopełniacz: Kilogram czego? Kapusty kiszonej. Oba słowa są w dopełniaczu. / A kilo of sauerkraut. Both words are genitive.
+
+### Znajdź błąd
+
+- `del-26` [Przy ladzie] ✗ Poproszę pół kilo szynkę. → szynkę → **szynki**
+  - waga → dopełniacz: Poproszę szynkę, ale pół kilo szynki. / Once there’s a weight, switch to the genitive.
+- `del-27` [Przy ladzie] ✗ Poproszę pięć kiełbasy. → kiełbasy → **kiełbas**
+  - 5 i więcej → dopełniacz: Od pięciu w górę: kiełbas. / From 5 up: kiełbas.
+- `del-28` [Przy ladzie] ✗ Poproszę dwa parówki. → dwa → **dwie**
+  - dwa czy dwie?: Ta parówka, więc „dwie parówki”. / Parówka (a frankfurter) is feminine, so dwie.
+- `del-29` [Przy ladzie] ✗ Poproszę osiem kabanosy. → kabanosy → **kabanosów**
+  - 5 i więcej → dopełniacz: Cztery kabanosy, ale osiem kabanosów. / From 5 up: kabanosów.
+- `del-30` [Przy ladzie] ✗ Czy jest świeża kaszankę? → kaszankę → **kaszanka**
+  - jest + mianownik: Jest kto? co? Kaszanka. Ale: nie ma kaszanki. / After jest use the basic form; after nie ma, kaszanki.
+- `del-31` [W sklepie] ✗ Poproszę duży słoik ogórki. → ogórki → **ogórków**
+  - opakowanie → dopełniacz: Słoik czego? Ogórków. / A jar of what? Genitive.
+
+### Dlaczego tak?
+
+- `del-32` [Przy ladzie] Poproszę dwadzieścia deka szynki. Dlaczego „szynki”, a nie „szynkę”? **Podajesz wagę, a po niej jest dopełniacz.** ✗ „Szynki” to liczba mnoga. ✗ Po „poproszę” zawsze jest dopełniacz.
+  - waga → dopełniacz: Poproszę szynkę. Poproszę dwadzieścia deka szynki. / The weight changes the case, not poproszę.
+- `del-33` [Przy ladzie] Poproszę cztery kiełbasy i pięć kabanosów. Dlaczego „kiełbasy”, ale „kabanosów”? **Decyduje liczba: od pięciu jest dopełniacz.** ✗ Męskie słowa zawsze mają -ów. ✗ Kabanosów nie da się policzyć.
+  - 5 i więcej → dopełniacz: Odwróć liczby, a zmienią się słowa: pięć kiełbas i cztery kabanosy. / Swap the numbers and the endings swap: pięć kiełbas, cztery kabanosy.
+
+### Posortuj
+
+- `del-37` [Przy ladzie] Zamawiasz po 2 sztuki. Dwa czy dwie? **dwa**: kabanosy, jajka, pierogi; **dwie**: kiełbasy, bułki, parówki
+  - dwa czy dwie?: Dwie dla słów żeńskich, dwa dla męskich i nijakich. / Dwie for feminine words, dwa for everything else here.
+- `del-38` [W sklepie] W czym to kupisz? **kostka**: masła, twarogu; **słoik**: ogórków, dżemu; **butelka**: wody, oleju
+  - opakowanie → dopełniacz: Wszystkie te słowa są już w dopełniaczu: kostka masła, słoik dżemu, butelka oleju. / Notice that every word here is already in the genitive.
+
+### Ile kotów?
+
+- `del-34` [Przy ladzie] Poproszę 12 **kiełbas**. (kiełbasa) ✗ kiełbasy, kiełbasę
+  - 12, 13, 14 → jak 5: 12 działa jak 5: dwanaście kiełbas, choć dwie kiełbasy. / 12-14 work like 5, not like 2-4.
+  - Poproszę jedną kiełbasę.
+  - Poproszę dwie kiełbasy.
+  - Poproszę trzy kiełbasy.
+  - Poproszę cztery kiełbasy.
+  - Poproszę pięć kiełbas.
+  - Poproszę sześć kiełbas.
+  - Poproszę siedem kiełbas.
+  - Poproszę osiem kiełbas.
+  - Poproszę dziewięć kiełbas.
+- `del-35` [Przy ladzie] W paczce są 24 **kabanosy**. (kabanos) ✗ kabanosów, kabanos
+  - 22, 23, 24 → jak 2: 24 kończy się na 4, więc kabanosy, tak jak cztery kabanosy. / 24 ends in 4, so it works like 4.
+  - W paczce jest jeden kabanos.
+  - W paczce są dwa kabanosy.
+  - W paczce są trzy kabanosy.
+  - W paczce są cztery kabanosy.
+  - W paczce jest pięć kabanosów.
+  - W paczce jest sześć kabanosów.
+  - W paczce jest siedem kabanosów.
+  - W paczce jest osiem kabanosów.
+  - W paczce jest dziewięć kabanosów.
+- `del-36` [Przy ladzie] Poproszę 15 **pierogów**. (pieróg) ✗ pierogi, pieróg
+  - 5 i więcej → dopełniacz: Piętnaście pierogów. Uwaga: „pieróg” ma „ó”, a „pierogi” i „pierogów” mają w środku „o”. / One pieróg has ó; pierogi and pierogów have o in the middle.
+  - Na talerzu jest jeden pieróg.
+  - Na talerzu są dwa pierogi.
+  - Na talerzu są trzy pierogi.
+  - Na talerzu są cztery pierogi.
+  - Na talerzu jest pięć pierogów.
+  - Na talerzu jest sześć pierogów.
+  - Na talerzu jest siedem pierogów.
+  - Na talerzu jest osiem pierogów.
+  - Na talerzu jest dziewięć pierogów.
+
+### Historia
+
+- `del-39` [Przy ladzie] **Pączek przy ladzie**: Sprzedawczyni: Dzień dobry, co podać? Pączek: Poproszę dwadzieścia deka **szynki**. Sprzedawczyni: W kawałku czy w **plasterkach**? Pączek: Cienko pokrojoną. I jeszcze dziesięć **kabanosów**. Sprzedawczyni: Coś jeszcze? Pączek: Trzy białe **kiełbasy** i to **wszystko**.
+  - szynki ✗ szynkę, szynka: Po wadze jest dopełniacz. / Weights take the genitive.
+  - plasterkach ✗ plasterki, plasterków: W czym? W plasterkach. / Sliced: w plasterkach.
+  - kabanosów ✗ kabanosy, kabanos: Od pięciu w górę: kabanosów. / From 5 up: kabanosów.
+  - kiełbasy ✗ kiełbas, kiełbasę: Trzy kiełbasy. / 2-4 take the ordinary plural.
+  - wszystko ✗ wszystkiego, wszystkim: „To wszystko” kończy zamówienie. / That’s everything.
+  - zamawianie: Tę rozmowę możesz powtórzyć w każdym polskim sklepie. / You can use this conversation in any Polish deli.
+- `del-40` [Gdy masz gości] **Przyjęcie Pączka**: Pączek robi przyjęcie, więc ma długą listę. Kupuje pół kilo **sera**, słoik **ogórków** i dwa bochenki **chleba**. Chce też osiem **parówek**, ale zostały tylko **cztery**. Płaci **gotówką** i wraca do domu.
+  - sera ✗ ser, seru: Pół kilo czego? Sera. / Half a kilo of what?
+  - ogórków ✗ ogórki, ogórkami: Słoik czego? Ogórków. / A jar of what?
+  - chleba ✗ chleb, chlebu: Bochenki czego? Chleba. / Loaves of what?
+  - parówek ✗ parówki, parówków: Osiem parówek: od pięciu jest dopełniacz. / From 5 up: parówek.
+  - cztery ✗ pięć, sześć: Zostały cztery, ale zostało pięć. / The plural “zostały” only fits 2-4.
+  - gotówką ✗ z gotówką, gotówkę: Czym płaci? Gotówką. / In cash, without “z”.
+  - ilości: Waga, opakowanie i duże liczby: wszędzie dopełniacz. / Weights, containers and bigger numbers all take the genitive.
+
+## Wywiad · Taking a history (Tygrys, 38)
+
+Do dorosłego pacjenta mówimy „pan” albo „pani” i czasownik jak dla „on” i „ona”: „Czy bierze pan leki?”. W czasie przeszłym liczy się płeć: „miał pan”, „miała pani”. „Pan” i „pani” też się odmieniają: co panu dolega, ale co pana boli.
+
+*With adult patients use pan or pani plus the he/she verb form. In the past tense the verb shows gender: miał pan, miała pani. Pan and pani also change case: co panu dolega, but co pana boli.*
+
+Imię: Tygrys, Tygrysa, Tygrysowi, Tygrysa, Tygrysem, Tygrysie, Tygrysie!
+
+| Pytanie | Do mężczyzny | Do kobiety |
+|---|---|---|
+| Co … dolega? | panu | pani |
+| Co … boli? | pana | panią |
+| Czy bierze … leki? | pan | pani |
+| Czy … operację? | miał pan | miała pani |
+| Czy jest … na coś? | pan uczulony | pani uczulona |
+| Na co się … leczy? | pan | pani |
+| Czy … dziś leki? | brał pan | brała pani |
+| Od kiedy … to boli? | pana | panią |
+
+- Doktor Tygrys pyta: „Co panią boli?”.
+- Pacjent opowiada Tygrysowi o objawach.
+- Tygrys pyta o leki i uczulenia.
+
+### Kiedy tego używamy?
+
+- **Początek wizyty** (Opening the visit): „Dzień dobry, co pani dolega?” To uprzejme, otwarte pytanie na start. / A polite, open question to start with.
+- **Pytania o ból** (Asking about pain): „Od kiedy pana boli? Jak silny jest ból w skali od zera do dziesięciu?” Gdzie, od kiedy, jak mocno i czy promieniuje. / Where, since when, how bad, and does it spread.
+- **Choroby i leki** (Past history and medicines): „Na co się pan leczy? Jakie leki bierze pan na stałe?” „Na co się pan leczy?” to pytanie o choroby przewlekłe. / “What are you being treated for?” is a natural way to ask about chronic illness.
+- **Uczulenia** (Allergies): „Czy jest pani uczulona na jakieś leki?” Do kobiety „uczulona”, do mężczyzny „uczulony”. / Uczulona for a woman, uczulony for a man.
+- **Tematy delikatne** (Sensitive questions): „Muszę zadać kilka osobistych pytań. Czy pije pan alkohol?” Takie zdanie na początku pomaga pacjentowi. / “I have to ask a few personal questions” softens what comes next.
+
+### Wybierz formę
+
+- `wyw-01` [W gabinecie] Co **panu** dolega? {Pytasz mężczyznę.} ✗ pan, pana, panem
+  - dolega komu?: Dolega komu? Panu. To celownik. / What’s the matter? Dolegać takes the dative.
+- `wyw-02` [W gabinecie] Dzień dobry, co **pani** dzisiaj dolega? {Pytasz kobietę.} ✗ panią, panu, paniom
+  - dolega komu?: Dolega komu? Pani. „Panią” pasuje do „boli”. / Dative pani here; panią goes with boli.
+- `wyw-03` [W gabinecie] Od kiedy **panią** to boli? {Pytasz kobietę.} ✗ pani, pana, paniom
+  - boli kogo?: Boli kogo? Panią. To biernik. / Boli takes the accusative: panią.
+- `wyw-04` [W gabinecie] Od kiedy boli **pana** brzuch? {Pytasz mężczyznę.} ✗ panu, pan, panem
+  - boli kogo?: Boli kogo? Pana. Ale: co panu dolega? / Boli pana, but dolega panu.
+- `wyw-05` [W gabinecie] Czy **bierze** pani jakieś leki na stałe? ✗ bierzesz, biorą, brać
+  - pan, pani + 3. osoba: Ona bierze, więc także: pani bierze. „Na stałe” znaczy regularnie. / Do you take any regular medicines? Same form as “she”.
+- `wyw-06` [W gabinecie] Czy jest pani na coś **uczulona**? (uczulony) ✗ uczulony, uczulone, uczuloną
+  - rodzaj: pan czy pani?: Mówisz do kobiety, więc „uczulona”. / Are you allergic to anything? Feminine for a woman.
+- `wyw-07` [W gabinecie] Czy **miał** pan kiedyś operację? ✗ miała, miałeś, mieli
+  - czas przeszły: miał pan: Miał pan, miała pani. „Miałeś” mówimy tylko do kogoś na „ty”. / Have you ever had surgery? Miałeś is only for people you call “ty”.
+- `wyw-08` [W gabinecie] Czy **brała** pani dziś swoje leki? ✗ brał, brałaś, brali
+  - czas przeszły: brała pani: Do kobiety: brała pani. Do mężczyzny: brał pan. / Have you taken your medicines today?
+- `wyw-09` [W gabinecie] Czy choruje pan na **nadciśnienie**? (nadciśnienie) ✗ nadciśnieniem, nadciśnieniu, nadciśnienię
+  - chorować na + biernik: Chorować na co? Na nadciśnienie, bez zmian. / Do you have high blood pressure? Neuter, so no change.
+- `wyw-10` [W gabinecie] Czy ktoś w rodzinie chorował na **raka**? (rak) ✗ rak, rakiem, raku
+  - chorować na + biernik: Choroba „rak” odmienia się jak zwierzę: na raka. / Any cancer in the family? The illness declines like the animal: raka.
+- `wyw-11` [W gabinecie] Czy ból **promieniuje** do ręki albo do żuchwy? ✗ promieniują, promieniuję, promieniować
+  - pytania o ból: „Promieniować” to rozchodzić się. Żuchwa to dolna szczęka. / Does the pain spread to your arm or jaw?
+- `wyw-12` [W gabinecie] Jak **silny** jest ból w skali od zera do dziesięciu? (silny) ✗ silna, silne, silnie
+  - przymiotnik + rodzaj: „Ból” jest męski, więc „silny”. / How strong is the pain from 0 to 10?
+- `wyw-13` [W gabinecie] Kiedy **zaczęły** się te objawy? ✗ zaczęli, zaczęła, zaczął
+  - liczba mnoga: -ły czy -li?: Objawy to rzeczy, więc „zaczęły”. „Zaczęli” jest tylko dla osób. / When did these symptoms start? -li is only for people.
+- `wyw-14` [W gabinecie] Ile papierosów dziennie pan **pali**? ✗ palisz, palą, palić
+  - pan, pani + 3. osoba: On pali, więc także: pan pali. / How many cigarettes a day do you smoke?
+- `wyw-15` [W gabinecie] Kiedy miała pani ostatnią **miesiączkę**? (miesiączka) ✗ miesiączka, miesiączką, miesiączce
+  - mieć + biernik: Miała co? Miesiączkę. Wiele pacjentek powie „okres”. / When was your last period? Many patients will say “okres”.
+- `wyw-16` [W gabinecie] Czy jest pani w **ciąży**? (ciąża) ✗ ciążę, ciąża, ciążą
+  - w + miejscownik: W czym? W ciąży. Po „ż” piszemy -y. / Are you pregnant?
+- `wyw-17` [Nagły przypadek] Czy stracił pan **przytomność**? (przytomność) ✗ przytomnością, przytomnościę, przytomnościami
+  - biernik: -ść bez zmian: Słowa na -ść nie zmieniają się w bierniku. / Did you lose consciousness? Words in -ść don’t change here.
+- `wyw-18` [W gabinecie] Zadam pani kilka **pytań**. (pytanie) ✗ pytania, pytaniami, pytanie
+  - ilość → dopełniacz: Kilka czego? Pytań. „Kilka” działa jak pięć. / I’ll ask you a few questions. Kilka works like 5.
+- `wyw-19` [W gabinecie] „Na co się pani leczy?” To pytanie o **choroby przewlekłe** ✗ ulubionego lekarza, cenę leków, termin wizyty
+  - zwroty: wywiad: Tak naturalnie pytamy o choroby, które ktoś ma od dawna. / What are you being treated for? It asks about chronic conditions.
+
+### Dopisz końcówkę
+
+- `wyw-20` [W gabinecie] Czy ma pan gorączk**ę**? (gorączka)
+  - mieć + biernik: Ma co? Gorączkę. / Do you have a fever?
+- `wyw-21` [W gabinecie] Od kiedy ma pani tę wysypk**ę**? (wysypka)
+  - mieć + biernik: Ma co? Tę wysypkę. / How long have you had this rash?
+- `wyw-22` [W gabinecie] Czy choruje pani na cukrzyc**ę**? (cukrzyca)
+  - chorować na + biernik: Na co? Na cukrzycę. Starsi pacjenci mówią czasem „na cukier”. / Do you have diabetes? Older patients may call it “cukier”.
+- `wyw-23` [W gabinecie] Czy miał pan kiedyś zawał serc**a**? (serce)
+  - dopełniacz: Zawał czego? Serca. A udar dotyczy mózgu. / Have you ever had a heart attack? Udar = a stroke.
+- `wyw-24` [W gabinecie] Czy boli pan**a** głowa?
+  - boli kogo?: Boli kogo? Pana. / Does your head hurt? Accusative: pana.
+- `wyw-25` [W gabinecie] Czy ma pani problemy ze sn**em**? (sen)
+  - z (z czym?) + narzędnik: Problemy z czym? Ze snem. „E” wypada: sen, snem. / Do you have trouble sleeping?
+- `wyw-26` [W gabinecie] Czy ma pan trudności z oddychani**em**? (oddychanie)
+  - z (z czym?) + narzędnik: Trudności z czym? Z oddychaniem. / Do you have trouble breathing?
+
+### Znajdź błąd
+
+- `wyw-27` [W gabinecie] ✗ Co pana dolega? → pana → **panu**
+  - dolega komu?: Co panu dolega, ale co pana boli. / Dolega panu; boli pana.
+- `wyw-28` [W gabinecie] ✗ Czy pan bierzesz leki na serce? → bierzesz → **bierze**
+  - pan, pani + 3. osoba: „Pan bierzesz” brzmi niegrzecznie. Mówimy „pan bierze”. / Pan with a “ty” verb sounds rude. Use bierze.
+- `wyw-29` [W gabinecie] ✗ Czy pani miałaś kiedyś operację? → miałaś → **miała**
+  - czas przeszły: miała pani: Ty miałaś, ale pani miała. / With pani, drop the “ty” ending.
+- `wyw-30` [W gabinecie] ✗ Co pani najbardziej boli? {Pytasz kobietę.} → pani → **panią**
+  - boli kogo?: Boli kogo? Panią. / Accusative: panią.
+- `wyw-31` [W gabinecie] ✗ Czy jest pan uczulony na penicylina? → penicylina → **penicylinę**
+  - uczulony na + biernik: Uczulony na co? Na penicylinę. / Uczulony na takes the accusative.
+- `wyw-32` [W gabinecie] ✗ Kiedy zaczęli się bóle głowy? → zaczęli → **zaczęły**
+  - liczba mnoga: -ły czy -li?: Bóle to nie osoby, więc „zaczęły się”. / When did the headaches start? Not people, so -ły.
+
+### Dlaczego tak?
+
+- `wyw-33` [W gabinecie] Czy brała pani dziś leki? Dlaczego „brała”? **Rozmawiasz z kobietą o przeszłości.** ✗ „Leki” to liczba mnoga. ✗ Pytasz o jutro.
+  - czas przeszły: brała pani: Brał pan, brała pani, brali państwo. / For a couple or a family: brali państwo.
+- `wyw-34` [W gabinecie] Co panu dolega i od kiedy pana boli? Dlaczego raz „panu”, a raz „pana”? **Dolega komu, ale boli kogo.** ✗ „Panu” jest po prostu grzeczniejsze. ✗ „Pana” mówimy tylko do starszych.
+  - dolega komu? boli kogo?: Celownik po „dolega”, biernik po „boli”. Do kobiety: pani dolega, panią boli. / Dative after dolega, accusative after boli.
+
+### Posortuj
+
+- `wyw-35` [W gabinecie] O co pytasz? **ból**: Gdzie boli?, Od kiedy?; **leki**: Co pan bierze?, Jaka dawka?; **nałogi**: Czy pan pali?, Ile pan pije?
+  - zwroty: wywiad: „Nałogi” to na przykład palenie i alkohol. „Dawka” to ilość leku. / Nałogi = habits like smoking and alcohol; dawka = dose.
+- `wyw-36` [W gabinecie] Mówisz do dziecka czy do dorosłej pacjentki? **do dziecka**: Co cię boli?, Otwórz buzię., Pokaż gardło.; **do dorosłej**: Co panią boli?, Proszę otworzyć usta., Proszę pokazać gardło.
+  - ty czy pani?: Do dzieci mówimy na „ty”, a do dorosłych „pan” i „pani”. / Children get “ty”; adults always get pan or pani.
+
+### Historia
+
+- `wyw-37` [Nagły przypadek] **Dyżur doktora Tygrysa**: Tygrys: Dzień dobry, co **panu** dolega? Pacjent: Boli mnie w klatce piersiowej. Tygrys: Od **kiedy**? Pacjent: Od godziny. Tygrys: Czy ból **promieniuje** do ręki? Pacjent: Tak, do lewej. Tygrys: Czy **miał** pan kiedyś zawał? Pacjent: Nie, ale biorę leki na **nadciśnienie**.
+  - panu ✗ pana, pan: Dolega komu? Panu. / Dative after dolega.
+  - kiedy ✗ kiedyś, gdzie: „Od kiedy?” pyta o początek. / Since when?
+  - promieniuje ✗ promieniują, promieniować: Jeden ból promieniuje. / Does it spread?
+  - miał ✗ miałeś, miała: Do mężczyzny: miał pan. / To a man: miał pan.
+  - nadciśnienie ✗ nadciśnieniem, nadciśnieniu: Leki na co? Na nadciśnienie. / Medicine for high blood pressure.
+  - wywiad: ból: Gdzie, od kiedy, dokąd promieniuje i co było wcześniej. / Where, since when, does it spread, and past history.
+- `wyw-38` [W gabinecie] **Nowa pacjentka**: Tygrys: Zadam pani kilka **pytań**. Czy jest pani na coś **uczulona**? Pacjentka: Na penicylinę. Tygrys: Na co się pani **leczy**? Pacjentka: Na cukrzycę. Tygrys: Czy **brała** pani dziś leki? Pacjentka: Tak, rano. Tygrys: Czy miała pani kiedyś **operację**?
+  - pytań ✗ pytania, pytaniami: Kilka czego? Pytań. / Genitive plural after kilka.
+  - uczulona ✗ uczulony, uczulone: Do kobiety: uczulona. / Feminine for a woman.
+  - leczy ✗ leczysz, leczyć: Pani leczy się, tak jak ona. / Same form as “she”.
+  - brała ✗ brałaś, brał: Do kobiety: brała pani. / To a woman: brała pani.
+  - operację ✗ operacja, operacją: Miała co? Operację. / Accusative after mieć.
+  - wywiad: choroby i leki: Uczulenia, choroby, leki, operacje: stały plan wywiadu. / Allergies, conditions, medicines, surgeries.
+
+## Badanie · The physical exam (Figa, 37)
+
+Polecenie do pacjenta to „proszę” i forma podstawowa czasownika: „proszę oddychać”, nigdy „proszę oddychaj”. Gdy mówisz, co robisz: badasz kogo (pana, panią), ale mierzysz ciśnienie komu (panu, pani).
+
+*Give instructions with “proszę” plus the infinitive, never “proszę oddychaj”. When you say what you’re doing: you examine pana / panią (accusative), but take blood pressure for panu / pani (dative).*
+
+Imię: Figa, Figi, Fidze, Figę, Figą, Fidze, Figo!
+
+| Po polsku | Po angielsku |
+|---|---|
+| Zbadam pana / panią. | I’m going to examine you. |
+| Zmierzę panu / pani ciśnienie. | I’ll take your blood pressure. |
+| Pobiorę panu / pani krew. | I’ll draw some blood. |
+| Proszę się położyć na plecach. | Please lie on your back. |
+| Proszę wziąć głęboki wdech. | Take a deep breath in. |
+| Proszę wstrzymać oddech. | Hold your breath. |
+| Proszę podwinąć rękaw. | Roll up your sleeve. |
+| Proszę rozluźnić brzuch. | Relax your stomach. |
+| Czy boli, kiedy naciskam? | Does it hurt when I press? |
+| Poczuje pan lekkie ukłucie. | You’ll feel a small prick. |
+
+- Figa mierzy pacjentowi ciśnienie.
+- Pacjentka rozmawia z Figą.
+- Figa bada małą pacjentkę.
+
+### Kiedy tego używamy?
+
+- **Zanim dotkniesz pacjenta** (Before you touch the patient): „Teraz panią zbadam, dobrze?” Powiedz, co zrobisz, i poczekaj na zgodę. / Say what you’re about to do and wait for a yes.
+- **Osłuchiwanie** (Listening to the chest): „Proszę głęboko oddychać ustami.” „Osłuchać” to zbadać stetoskopem. / Osłuchać = to listen with a stethoscope.
+- **Pobieranie krwi** (Drawing blood): „Proszę zacisnąć pięść. Poczuje pan lekkie ukłucie.” Uprzedź pacjenta, zanim zaboli. / Warn the patient before it hurts.
+- **Badanie brzucha** (Examining the abdomen): „Proszę zgiąć kolana. Czy tu boli?” Pytaj po każdym naciśnięciu. / Ask each time you press.
+- **Po badaniu** (After the exam): „Dziękuję, może się pan ubrać.” Do kobiety: „może się pani ubrać”. / You can get dressed now.
+
+### Wybierz formę
+
+- `bad-01` [W gabinecie] Teraz zbadam **panią**. {Badasz kobietę.} ✗ pani, paniom, pana
+  - zbadać kogo?: Zbadam kogo? Panią. To biernik. / I’ll examine you now. Accusative: panią.
+- `bad-02` [W gabinecie] Zmierzę **panu** ciśnienie. {Twój pacjent to mężczyzna.} ✗ pan, panem, panią
+  - zmierzyć komu?: Zmierzę ciśnienie komu? Panu. To celownik. / I’ll take your blood pressure. Dative: panu.
+- `bad-03` [W gabinecie] Proszę wziąć głęboki **wdech**. ✗ wydech, kaszel, puls
+  - słownictwo: oddech: „Wdech” to powietrze do środka, a „wydech” na zewnątrz. / Wdech = breath in, wydech = breath out.
+- `bad-04` [W gabinecie] Proszę **wstrzymać** oddech. ✗ wstrzymaj, wstrzyma, wstrzymał
+  - proszę + bezokolicznik: Po „proszę” jest forma podstawowa. „Wstrzymaj” mówimy do dziecka, bez „proszę”. / Hold your breath. Don’t mix proszę with the “ty” command.
+- `bad-05` [W gabinecie] Pobiorę krew, więc proszę **podwinąć** rękaw. ✗ zapiąć, uszyć, wyprać
+  - słownictwo: polecenia: „Podwinąć” to odsłonić rękę, zwijając rękaw do góry. / Podwinąć rękaw = to roll up a sleeve.
+- `bad-06` [W gabinecie] Proszę się **położyć** na plecach. ✗ położy, połóż, położył
+  - proszę + bezokolicznik: Proszę co zrobić? Położyć się. / Please lie on your back.
+- `bad-07` [W gabinecie] Proszę rozebrać się do **pasa**. (pas) ✗ pas, pasem, pasie
+  - do + dopełniacz: Do pasa, czyli bez ubrania na górze. / Please undress to the waist.
+- `bad-08` [W gabinecie] Proszę szeroko otworzyć **usta**. (usta) ✗ ust, ustami, ustach
+  - biernik: rzecz bez zmian: Otworzyć co? Usta. Do dziecka powiesz „buzię”. / Open wide, please. With kids, say buzię.
+- `bad-09` [W gabinecie] Czy boli, kiedy **naciskam** tutaj? {To ty badasz brzuch.} ✗ naciskać, naciskasz, naciskają
+  - czasownik: ja: Ja naciskam. Tak pytasz podczas badania brzucha. / Does it hurt when I press here?
+- `bad-10` [W gabinecie] Teraz posłucham **płuc**. (płuca) ✗ płuca, płucami, płucach
+  - słuchać + dopełniacz: „Słuchać” łączy się z dopełniaczem: płuc, serca. / I’ll listen to your lungs. Słuchać takes the genitive.
+- `bad-11` [W gabinecie] Proszę **rozluźnić** brzuch. ✗ rozluźnij, rozluźnia, rozluźniła
+  - proszę + bezokolicznik: „Rozluźnić” to przestać napinać mięśnie. / Relax your stomach. The opposite is napiąć, to tense.
+- `bad-12` [W gabinecie] To może trochę **zaboleć**. ✗ zaboli, zabolało, boli
+  - móc + bezokolicznik: Po „może” jest forma podstawowa: zaboleć. / This might hurt a little.
+- `bad-13` [W gabinecie] Poczuje pani lekkie **ukłucie**. (ukłucie) ✗ ukłuciem, ukłuciu, ukłucię
+  - biernik: nijakie bez zmian: Poczuje co? Ukłucie. Tak uprzedzasz przed igłą. / You’ll feel a small prick.
+- `bad-14` [W gabinecie] Proszę stanąć na **wadze**. (waga) ✗ wagie, wagi, wagą
+  - g → dz: Jak noga i nodze: waga → na wadze. / Please step on the scale. G becomes dz.
+- `bad-15` [W gabinecie] Pobiorę **pani** krew do badania. {Twoja pacjentka to kobieta.} ✗ panią, paniom, panie
+  - pobrać komu?: Pobiorę krew komu? Pani. Tak jak: zmierzę pani ciśnienie. / I’ll draw some blood. Dative: pani.
+- `bad-16` [W gabinecie] „Osłuchać” pacjenta to zbadać go **stetoskopem**. ✗ młotkiem, termometrem, lusterkiem
+  - słownictwo: badanie: Osłuchać płuca i serce. Pacjenci mówią „słuchawkami”. / Patients often call a stethoscope “słuchawki”.
+- `bad-17` [W gabinecie] Proszę patrzeć na mój **palec**. (palec) ✗ palca, palcem, palcu
+  - patrzeć na + biernik: Patrzeć na co? Na palec, bez zmian. / Follow my finger with your eyes.
+- `bad-18` [W gabinecie] Ciśnienie 130/80 to „sto trzydzieści **na** osiemdziesiąt”. ✗ do, z, od
+  - jak czytać wyniki: Ciśnienie czytamy z „na”: sto trzydzieści na osiemdziesiąt. / 130 over 80: “over” is na.
+
+### Dopisz końcówkę
+
+- `bad-19` [W gabinecie] Proszę się położyć na lewym bok**u**. (bok)
+  - miejscownik: -u po k: Na czym? Na lewym boku. / Lie on your left side, please.
+- `bad-20` [W gabinecie] Proszę oddychać ust**ami**. (usta)
+  - czym? narzędnik bez „z”: Oddychać czym? Ustami albo nosem. / Breathe through your mouth. No preposition needed.
+- `bad-21` [W gabinecie] Czy mogę pan**a** zbadać?
+  - zbadać kogo?: Zbadać kogo? Pana. / May I examine you? Accusative: pana.
+- `bad-22` [W gabinecie] Proszę zacisnąć prawą pięś**ć**. (pięść)
+  - biernik: -ść bez zmian: Zacisnąć co? Pięść, bez zmian. / Make a fist with your right hand.
+- `bad-23` [W gabinecie] Proszę dotknąć palcem nos**a**. (nos)
+  - dotknąć + dopełniacz: „Dotknąć” łączy się z dopełniaczem: nosa. / Touch your nose with your finger. Dotknąć takes the genitive.
+- `bad-24` [W gabinecie] Zrobimy pani badanie krw**i**. (krew)
+  - dopełniacz: Badanie czego? Krwi. „E” wypada: krew, krwi. / We’ll do a blood test. The e drops out.
+- `bad-25` [W gabinecie] Proszę przez chwilę nie oddych**ać**. (oddychać)
+  - proszę + bezokolicznik: Także po „proszę nie” jest forma podstawowa. / Please don’t breathe for a moment.
+
+### Znajdź błąd
+
+- `bad-26` [W gabinecie] ✗ Proszę oddychaj głęboko. → oddychaj → **oddychać**
+  - proszę + bezokolicznik: Dorosły: proszę oddychać. Dziecko: oddychaj głęboko. / Adults: proszę oddychać. Children: oddychaj.
+- `bad-27` [W gabinecie] ✗ Teraz zbadam pani. → pani → **panią**
+  - zbadać kogo?: Zbadam kogo? Panią. / Accusative: panią.
+- `bad-28` [W gabinecie] ✗ Zmierzę panią ciśnienie. → panią → **pani**
+  - zmierzyć komu?: Zmierzę ciśnienie komu? Pani. / Dative: pani.
+- `bad-29` [W gabinecie] ✗ Proszę otworzy usta. → otworzy → **otworzyć**
+  - proszę + bezokolicznik: Po „proszę” jest forma podstawowa: otworzyć. / Infinitive after proszę.
+- `bad-30` [W gabinecie] ✗ Teraz posłucham serce. → serce → **serca**
+  - słuchać + dopełniacz: Słuchać czego? Serca. Ale: osłuchać serce. / Słuchać takes the genitive; osłuchać takes the accusative.
+- `bad-31` [W gabinecie] ✗ Proszę podnieść prawy rękę. → prawy → **prawą**
+  - biernik: przymiotnik: Ręka jest żeńska: prawą rękę. / Raise your right arm. Ręka is feminine.
+
+### Dlaczego tak?
+
+- `bad-32` [W gabinecie] Zbadam panią i zmierzę pani ciśnienie. Dlaczego raz „panią”, a raz „pani”? **Badasz kogo, a mierzysz ciśnienie komu.** ✗ Mowa o dwóch różnych pacjentkach. ✗ „Panią” mówimy do młodszych kobiet.
+  - kogo? czy komu?: Do mężczyzny: zbadam pana i zmierzę panu ciśnienie. / For a man: zbadam pana, zmierzę panu ciśnienie.
+- `bad-33` [W gabinecie] Proszę powoli wstać. Dlaczego „wstać”, a nie „wstań”? **Do pana i pani mówimy „proszę” i formę podstawową.** ✗ „Wstań” to czas przeszły. ✗ Pacjent już stoi.
+  - proszę + bezokolicznik: „Wstań” jest dla dzieci i osób, z którymi jesteś na „ty”. / Wstań is for children and people you’re on “ty” terms with.
+
+### Posortuj
+
+- `bad-34` [W gabinecie] Pacjent to mężczyzna. „Pana” czy „panu”? **pana**: zbadam …, osłucham …, co … boli?; **panu**: co … dolega?, zrobię … zastrzyk, przepiszę … lek
+  - kogo? czy komu?: Zbadam pana, ale zrobię panu zastrzyk. Zastrzyk to lek podany igłą. / Accusative: what happens to him. Dative: what you do for him.
+- `bad-35` [W gabinecie] Co badasz tym poleceniem? **płuca**: Proszę zakaszleć., Proszę wziąć wdech.; **oczy**: Proszę patrzeć w górę., Proszę nie mrugać.; **kolano**: Proszę zgiąć nogę., Proszę kucnąć.
+  - słownictwo: polecenia: „Mrugać” to szybko zamykać oczy, a „kucnąć” to zejść nisko na zgiętych nogach. / Zakaszleć = to cough, mrugać = to blink, kucnąć = to squat.
+
+### Historia
+
+- `bad-36` [W gabinecie] **Figa bada pacjentkę**: Figa: Zaraz **panią** zbadam. Proszę **usiąść**. Pacjentka: Tutaj? Figa: Tak. Proszę wziąć głęboki **wdech** i wstrzymać oddech. Dziękuję. Pacjentka: Czy coś słychać? Figa: Płuca są **czyste**. Teraz zmierzę **pani** ciśnienie.
+  - panią ✗ pani, paniom: Zbadam kogo? Panią. / Accusative.
+  - usiąść ✗ usiądź, usiadła: Proszę i forma podstawowa. / Please sit down: infinitive.
+  - wdech ✗ wydech, puls: Bierzemy wdech. / A breath in.
+  - czyste ✗ czyści, czysta: Płuca to rzeczy, w liczbie mnogiej: czyste. / Your lungs are clear.
+  - pani ✗ panią, panie: Zmierzę komu? Pani. / Dative.
+  - badanie: Mów pacjentce, co robisz, krok po kroku. / Tell her what you’re doing, step by step.
+- `bad-37` [Na dyżurze] **Pobieranie krwi**: Figa: Dzień dobry, pobiorę **panu** krew. Czy jest pan na **czczo**? Pacjent: Tak, nic nie jadłem. Figa: Proszę podwinąć **rękaw** i zacisnąć **pięść**. Pacjent: Boję się igieł. Figa: Proszę nie **patrzeć**. Lekkie ukłucie i gotowe!
+  - panu ✗ pan, panem: Pobiorę komu? Panu. / Dative.
+  - czczo ✗ głodny, śniadanie: „Na czczo” znaczy z pustym żołądkiem. / Na czczo = on an empty stomach, fasting.
+  - rękaw ✗ rękawa, rękawem: Podwinąć co? Rękaw. / Accusative; a thing doesn’t change.
+  - pięść ✗ pięścią, pięściami: Zacisnąć co? Pięść. / Make a fist.
+  - patrzeć ✗ patrz, patrzy: Po „proszę nie” jest forma podstawowa. / Don’t look: infinitive.
+  - badanie krwi: Uprzedzaj i uspokajaj: krótkie zdania z „proszę”. / Warn and reassure with short “proszę” sentences.
+
+## Diagnoza i leczenie · Diagnosis and treatment (Mięta, 38)
+
+Przepisujesz lek komu: panu albo pani. Kierujesz kogo: pana albo panią, do lekarza (dopełniacz) albo na badanie (biernik). „Przez tydzień” mówi, jak długo, a „za tydzień” mówi, kiedy.
+
+*You prescribe for panu / pani (dative). You refer pana / panią (accusative): do a specialist (genitive), or na a test (accusative). Przez tydzień = for a week; za tydzień = in a week. The doses here are sample sentences, not medical guidance.*
+
+Imię: Mięta, Mięty, Mięcie, Miętę, Miętą, Mięcie, Mięto!
+
+| Po polsku | Po angielsku |
+|---|---|
+| Ma pan / pani zapalenie płuc. | You have pneumonia. |
+| Wyniki są w normie. | Your results are normal. |
+| Przepiszę panu / pani lek. | I’ll prescribe you a medicine. |
+| Wypiszę receptę. | I’ll write a prescription. |
+| dwa razy dziennie, przez 7 dni | twice a day, for 7 days |
+| przed jedzeniem, po jedzeniu | before food, after food |
+| Skieruję pana do kardiologa. | I’ll refer you to a cardiologist. |
+| Skieruję panią na prześwietlenie. | I’ll send you for an X-ray. |
+| skutki uboczne | side effects |
+| Proszę przyjść na kontrolę. | Please come back for a follow-up. |
+| Proszę nie odstawiać leku. | Please don’t stop taking it. |
+
+- Mięta wypisuje receptę.
+- Pacjent dziękuje Mięcie.
+- Pacjentka wróci do Mięty za tydzień.
+
+### Kiedy tego używamy?
+
+- **Gdy omawiasz wyniki** (Going over results): „Wyniki są w normie, ale poziom cukru jest trochę za wysoki.” „W normie” uspokaja lepiej niż „negatywne”. / Patients may misread “negatywny”. “W normie” is clearer.
+- **Gdy wypisujesz receptę** (Prescribing): „Proszę brać jedną tabletkę dwa razy dziennie, po jedzeniu.” Ile, jak często, kiedy i jak długo. / How much, how often, when, and for how long.
+- **Gdy kierujesz dalej** (Referring): „Skieruję panią do okulisty.” Do lekarza, ale na badanie. / Do a doctor, but na a test.
+- **Gdy ostrzegasz** (Safety-netting): „Jeśli pojawi się duszność, proszę od razu wezwać pogotowie.” Po „jeśli” mówimy tu o przyszłości: pojawi się. / After jeśli, use the future: pojawi się.
+- **Gdy sprawdzasz zrozumienie** (Teach-back): „Czy może mi pan powtórzyć, jak brać ten lek?” To grzeczny sposób, żeby się upewnić. / A polite way to check understanding.
+
+### Wybierz formę
+
+- `lec-01` [W gabinecie] Ma pan zapalenie **płuc**. (płuca) ✗ płuca, płucami, płucach
+  - dopełniacz: Zapalenie czego? Płuc. Tak samo: zapalenie ucha. / You have pneumonia: inflammation of what? Genitive.
+- `lec-02` [W gabinecie] Przepiszę **panu** syrop na kaszel. {Twój pacjent to mężczyzna.} ✗ pan, panem, panią
+  - przepisać komu?: Przepiszę komu? Panu. To celownik. / I’ll prescribe you a cough syrup. Dative: panu.
+- `lec-03` [W gabinecie] Skieruję **panią** do specjalisty. {Twoja pacjentka to kobieta.} ✗ pani, paniom, pana
+  - skierować kogo?: Skieruję kogo? Panią. To biernik. / I’ll refer you to a specialist. Accusative: panią.
+- `lec-04` [W gabinecie] Powinien pan pójść do **kardiologa**. (kardiolog) ✗ kardiolog, kardiologu, kardiologiem
+  - do + dopełniacz: Do kogo? Do kardiologa. / You should see a cardiologist.
+- `lec-05` [W gabinecie] Skieruję pana na **tomografię**. (tomografia) ✗ tomografia, tomografii, tomografią
+  - skierować na + biernik: Na jakie badanie? Na tomografię, na USG, na prześwietlenie. / I’ll send you for a CT scan. Na + accusative.
+- `lec-06` [W gabinecie] Proszę brać ten lek trzy **razy** dziennie. (raz) ✗ raz, razów, razem
+  - ile razy?: Raz dziennie, dwa razy, trzy razy dziennie. / Three times a day.
+- `lec-07` [W gabinecie] Proszę brać tabletki przez siedem **dni**. (dzień) ✗ dnia, dzień, dniów
+  - 5 i więcej → dopełniacz: Siedem dni. „Przez” mówi, jak długo. / For seven days.
+- `lec-08` [W gabinecie] Proszę wrócić za dwa **tygodnie**. (tydzień) ✗ tygodni, tydzień, tygodniach
+  - 2, 3, 4 → liczba mnoga: Dwa, trzy, cztery tygodnie, ale pięć tygodni. / Come back in two weeks. Za + time = in.
+- `lec-09` [W gabinecie] Ten lek bierze się po **jedzeniu**. (jedzenie) ✗ jedzenie, jedzenia, jedzeniem
+  - po + miejscownik: Po jedzeniu, ale przed jedzeniem. / After food: po + locative.
+- `lec-10` [W gabinecie] Pani wyniki są w **normie**. (norma) ✗ normę, norma, normą
+  - w + miejscownik: „W normie” znaczy, że wszystko jest dobrze. / Your results are normal.
+- `lec-11` [W gabinecie] Podejrzewam **złamanie**. (złamanie) ✗ złamaniem, złamaniu, złamanię
+  - biernik: nijakie bez zmian: Podejrzewam co? Złamanie. Prześwietlenie to pokaże. / I suspect a fracture.
+- `lec-12` [W gabinecie] Jeśli **pojawi się** gorączka, proszę zadzwonić. ✗ pojawiła się, pojawić się, pojawił się
+  - jeśli + przyszłość: Mówisz o tym, co dopiero może się stać: pojawi się. / If a fever develops, please call. Polish uses the future here.
+- `lec-13` [W gabinecie] Proszę nie **odstawiać** tego leku bez rozmowy ze mną. ✗ odstawia, odstaw, odstawiała
+  - proszę + bezokolicznik: „Odstawić lek” to przestać go brać. / Please don’t stop taking it without talking to me.
+- `lec-14` [W gabinecie] Czy ma pani jakieś **pytania**? (pytania) ✗ pytań, pytaniami, pytaniach
+  - mieć + biernik: Ma pytania, ale nie ma pytań. / Do you have any questions?
+- `lec-15` [W gabinecie] Operacja będzie **konieczna**. (konieczny) ✗ konieczny, konieczne
+  - przymiotnik + rodzaj: „Operacja” jest żeńska, więc „konieczna”. To znaczy: trzeba ją zrobić. / Surgery will be necessary.
+- `lec-16` [W gabinecie] Jak powiesz prościej: „hipertensja”? **wysokie ciśnienie** ✗ wysoka gorączka, wysoki cukier, szybki puls
+  - prosty język: Pacjent lepiej zrozumie „wysokie ciśnienie” albo „nadciśnienie”. / Use plain words: high blood pressure.
+- `lec-17` [Nagły przypadek] Założę panu trzy **szwy**. (szew) ✗ szwów, szew, szwami
+  - 2, 3, 4 → liczba mnoga: Trzy szwy, ale pięć szwów. „E” wypada: szew, szwy. / I’ll put in three stitches.
+- `lec-18` [W gabinecie] „Zwolnienie” dla pacjenta to dokument do **pracy**. ✗ apteki, szpitala, banku
+  - słownictwo: dokumenty: Pacjent zapyta: „Czy dostanę zwolnienie?”, a w Polsce też: „L4”. / A sick note for work. In Poland patients may call it “L4”.
+
+### Dopisz końcówkę
+
+- `lec-19` [W gabinecie] Proszę brać jedną tabletk**ę** rano. (tabletka)
+  - biernik: -a → -ę: Brać co? Tabletkę. / One tablet in the morning.
+- `lec-20` [W gabinecie] Proszę pić dużo wod**y**. (woda)
+  - ilość → dopełniacz: Dużo czego? Wody. / Drink plenty of water.
+- `lec-21` [W gabinecie] Ten lek bierze się przed jedzeni**em**. (jedzenie)
+  - przed + narzędnik: Przed czym? Przed jedzeniem. / Before food: przed + instrumental.
+- `lec-22` [W gabinecie] Zapraszam panią na następną kontrol**ę**. (kontrola)
+  - na + biernik: Na co? Na kontrolę, czyli wizytę sprawdzającą. / Kontrola = a follow-up visit.
+- `lec-23` [W gabinecie] Zalecam dietę bez sol**i**. (sól)
+  - bez + dopełniacz: Bez czego? Bez soli. „Ó” zmienia się w „o”. / I recommend a salt-free diet.
+- `lec-24` [W gabinecie] Ma pani za wysoki poziom cukr**u**. (cukier)
+  - dopełniacz: Poziom czego? Cukru. / Your blood sugar is too high.
+
+### Znajdź błąd
+
+- `lec-25` [W gabinecie] ✗ Przepiszę panią tabletki na ból. → panią → **pani**
+  - przepisać komu?: Przepiszę komu? Pani. Skieruję kogo? Panią. / Prescribe takes the dative: pani.
+- `lec-26` [W gabinecie] ✗ Proszę bierze ten lek wieczorem. → bierze → **brać**
+  - proszę + bezokolicznik: Po „proszę” jest forma podstawowa: brać. / Infinitive after proszę.
+- `lec-27` [W gabinecie] ✗ Proszę wrócić za trzy tygodni. → tygodni → **tygodnie**
+  - 2, 3, 4 → liczba mnoga: Trzy tygodnie, ale sześć tygodni. / 2-4 tygodnie, 5 and up tygodni.
+- `lec-28` [W gabinecie] ✗ Skieruję pana na prześwietleniem. → prześwietleniem → **prześwietlenie**
+  - skierować na + biernik: Na co? Na prześwietlenie, bez zmian. / Accusative; neuter words don’t change.
+- `lec-29` [W gabinecie] ✗ Wypiszę panu przepis na antybiotyk. → przepis → **receptę**
+  - recepta czy przepis?: Przepis jest na ciasto, a recepta na lek. / Przepis is a cooking recipe. A prescription is recepta.
+- `lec-30` [W gabinecie] ✗ W opakowaniu jest dziesięć tabletki. → tabletki → **tabletek**
+  - 5 i więcej → dopełniacz: Dwie tabletki, ale dziesięć tabletek. / From 5 up: tabletek.
+- `lec-31` [W gabinecie] ✗ To jest maść na bólu pleców. → bólu → **ból**
+  - lek na + biernik: Maść na co? Na ból. Maść to gęsty lek na skórę. / An ointment for back pain: na + accusative.
+
+### Dlaczego tak?
+
+- `lec-32` [W gabinecie] Proszę brać lek przez tydzień i wrócić za miesiąc. Czym różnią się „przez” i „za”? **„Przez” mówi, jak długo, a „za” mówi, kiedy.** ✗ Znaczą dokładnie to samo. ✗ „Za” znaczy tu „z tyłu”.
+  - przez czy za?: Przez tydzień = siedem dni leczenia. Za miesiąc = data wizyty. / Przez = for a week; za = in a month. Mixing them up can change a treatment.
+- `lec-33` [W gabinecie] Skieruję panią do okulisty na badanie wzroku. Dlaczego raz „do”, a raz „na”? **Idzie się do lekarza, ale na badanie.** ✗ „Na” jest tylko dla kobiet. ✗ „Do” używamy tylko w szpitalu.
+  - do kogo? na co?: Do okulisty (dopełniacz), na badanie (biernik). „Wzrok” to widzenie. / Do a person, na a test. Wzrok = eyesight.
+
+### Posortuj
+
+- `lec-35` [W gabinecie] Język lekarski czy zwykły? **lekarski**: hipertensja, krwiak, hipoglikemia; **zwykły**: wysokie ciśnienie, siniak, niski cukier
+  - prosty język: Pary: hipertensja i wysokie ciśnienie, krwiak i siniak, hipoglikemia i niski cukier. / Each medical term has a plain twin your patient will understand.
+- `lec-36` [W gabinecie] Pacjent wraca do domu. Kiedy ma wezwać pogotowie? **od razu 112**: duszność, ból w klatce, omdlenie; **umówić wizytę**: nowa recepta, kontrola, szczepienie
+  - ostrzeżenia: Omdlenie to krótka utrata przytomności. Numer 112 działa w Polsce i w całej Unii. / Omdlenie = fainting. 112 is for Poland and the EU; in the US, tell patients 911.
+
+### Ile kotów?
+
+- `lec-34` [W gabinecie] W opakowaniu są 32 **tabletki**. (tabletka) ✗ tabletek, tabletkę
+  - 22, 32, 42 → jak 2: 32 kończy się na 2, więc tabletki. Ale: trzydzieści tabletek. / 32 ends in 2, so tabletki; 30 would take tabletek.
+  - Zostaje jedna tabletka.
+  - Zostają dwie tabletki.
+  - Zostają trzy tabletki.
+  - Zostają cztery tabletki.
+  - Zostaje pięć tabletek.
+  - Zostaje sześć tabletek.
+  - Zostaje siedem tabletek.
+  - Zostaje osiem tabletek.
+  - Zostaje dziewięć tabletek.
+
+### Historia
+
+- `lec-37` [W gabinecie] **Mięta omawia wyniki**: Mięta: Mam już wyniki. Ma pan zapalenie **płuc**. Pacjent: Czy to poważne? Mięta: Można to wyleczyć. Przepiszę **panu** antybiotyk. Proszę brać jedną **tabletkę** dwa razy dziennie, przez siedem **dni**. Pacjent: A potem? Mięta: Proszę przyjść na kontrolę **za** tydzień.
+  - płuc ✗ płuca, płucami: Zapalenie czego? Płuc. / Pneumonia.
+  - panu ✗ pan, panem: Przepiszę komu? Panu. / Dative.
+  - tabletkę ✗ tabletka, tabletki: Brać co? Tabletkę. / Accusative.
+  - dni ✗ dnia, dzień: Siedem dni. / Seven days.
+  - za ✗ do, od: Kiedy? Za tydzień. / In a week.
+  - diagnoza i dawki: Diagnoza, lek, dawka, czas i kontrola. / Diagnosis, medicine, dose, duration, follow-up.
+- `lec-38` [W gabinecie] **Czy wszystko jasne?**: Mięta: Czy może mi pani **powtórzyć**, jak brać ten lek? Pacjentka: Raz dziennie, po **jedzeniu**. Mięta: Świetnie. Proszę go nie **odstawiać**, nawet jeśli poczuje się pani lepiej. Pacjentka: A skutki **uboczne**? Mięta: Czasem nudności. Jeśli **pojawi** się wysypka, proszę od razu zadzwonić.
+  - powtórzyć ✗ powtórz, powtórzy: Po „może” jest forma podstawowa. / Could you repeat: infinitive.
+  - jedzeniu ✗ jedzenie, jedzeniem: Po czym? Po jedzeniu. / After food.
+  - odstawiać ✗ odstaw, odstawia: Odstawiać lek to przestawać go brać. / Don’t stop taking it.
+  - uboczne ✗ uboczni, uboczny: Skutki to rzeczy: uboczne. / Side effects.
+  - pojawi ✗ pojawiła, pojawić: Mowa o przyszłości: jeśli pojawi się. / Future after jeśli.
+  - sprawdzanie zrozumienia: Poproś pacjentkę, żeby powtórzyła plan własnymi słowami. / Teach-back: ask the patient to repeat the plan.
+
+## Co mówi pacjent · What patients say (Lusia, 37)
+
+Pacjenci rzadko mówią jak podręcznik: „strzyka mnie w krzyżu”, „zatyka mnie”, „choruję na cukier”. Gdy przekazujesz to dalej, pacjent zmienia formę: „pacjenta boli głowa”, „pacjentce jest słabo”, „pacjent skarży się na ból”.
+
+*Patients rarely talk like a textbook. When you pass it on to a colleague, the word pacjent changes: pacjenta boli (accusative), pacjentce jest słabo (dative), pacjent skarży się na… (na + accusative).*
+
+Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
+
+| Pacjent mówi | Co to znaczy |
+|---|---|
+| strzyka mnie w krzyżu | sharp pain in the lower back |
+| mam korzonki | sciatica-type back pain |
+| zatyka mnie | I get short of breath |
+| serce mi kołacze | palpitations |
+| łamie mnie w kościach | aching all over, as with flu |
+| mam zgagę | heartburn |
+| drętwieją mi palce | my fingers go numb |
+| choruję na cukier | I have diabetes |
+| wycięli mi woreczek | I had my gallbladder out |
+| nie mogę się załatwić | I’m constipated, or can’t pass urine |
+| coś na rozrzedzenie krwi | a blood thinner |
+
+- Lusia słucha pacjentów.
+- Pacjent mówi Lusi, że go zatyka.
+- Lekarz pyta Lusię o pacjentkę.
+
+### Kiedy tego używamy?
+
+- **Gdy słuchasz pacjenta** (Listening to a patient): „Co to znaczy, że pana zatyka? Brakuje panu powietrza?” Powtórz jego słowo i dopytaj prostym językiem. / Repeat their word, then check in plain language.
+- **Gdy przekazujesz dyżur** (Handing over a shift): „Pacjentka z sali drugiej skarży się na ból brzucha.” „Skarżyć się na” to stały zwrot w raportach. / Skarżyć się na… = to complain of.
+- **Gdy dzwonisz do lekarza** (Calling a colleague): „Pacjenta boli w klatce piersiowej od godziny.” Boli kogo? Pacjenta albo pacjentkę. / Boli pacjenta, boli pacjentkę: accusative.
+- **Pytania wstydliwe** (Embarrassing topics): „Kiedy ostatnio był pan w toalecie?” Pacjent powie „załatwić się”, a w dokumentach pisze się „oddać stolec” albo „mocz”. / Patients say załatwić się; charts say stolec (stool) and mocz (urine).
+
+### Wybierz formę
+
+- `pac-01` [W gabinecie] „Strzyka mnie w krzyżu.” Co boli? **dół pleców** ✗ środek brzucha, tył głowy, lewa stopa
+  - mowa pacjentów: ból: „Krzyż” to dolna część pleców, a „strzykać” to boleć nagle i ostro. / Sharp twinges in the lower back.
+- `pac-02` [W gabinecie] „Od lat choruję na cukier.” Co to za choroba? **cukrzyca** ✗ próchnica, uczulenie na słodycze, nadwaga
+  - mowa pacjentów: choroby: Tak mówią często starsze osoby. W dokumentach: cukrzyca. / Diabetes. Common with older patients.
+- `pac-03` [W gabinecie] „Mam zgagę” znaczy: **Piecze mnie w przełyku.** ✗ Leci mi krew z nosa., Nie mogę zasnąć., Swędzi mnie skóra.
+  - mowa pacjentów: brzuch: Zgaga to pieczenie za mostkiem, zwykle po jedzeniu. / Heartburn. Przełyk = oesophagus, mostek = breastbone.
+- `pac-04` [W gabinecie] „Zatyka mnie na schodach” znaczy: **Brakuje mi powietrza.** ✗ Bolą mnie kolana., Zatkało mi uszy., Kręci mi się w głowie.
+  - mowa pacjentów: oddech: To duszność przy wysiłku. Dopytaj, od kiedy i po ilu schodach. / Shortness of breath on exertion.
+- `pac-05` [W gabinecie] „Drętwieją mi palce” znaczy: **Słabo je czuję.** ✗ Są gorące., Mocno krwawią., Swędzą w nocy.
+  - mowa pacjentów: nerwy: „Drętwieć” to tracić czucie, często z mrowieniem. / My fingers go numb. Mrowienie = tingling.
+- `pac-06` [W gabinecie] „Łamie mnie w kościach” mówi zwykle ktoś, kto **ma początek grypy** ✗ złamał nogę, dużo ćwiczy, ma słabe zęby
+  - mowa pacjentów: infekcje: To ból całego ciała przy infekcji. Kości nie są złamane. / Aching all over, as when flu is starting. Nothing is broken.
+- `pac-07` [W gabinecie] „Mam korzonki.” Na co skarży się pacjent? **na ból pleców od nerwu** ✗ na ból zęba, na wypadanie włosów, na kaszel
+  - mowa pacjentów: ból: Potoczna nazwa bólu od korzeni nerwów. Podobna nazwa lekarska: rwa kulszowa. / Nerve-root back pain. Rwa kulszowa = sciatica.
+- `pac-08` [W gabinecie] „Wycięli mi woreczek.” Czego pacjent nie ma? **pęcherzyka żółciowego** ✗ wyrostka robaczkowego, migdałków, jednej nerki
+  - mowa pacjentów: operacje: „Woreczek” to pęcherzyk żółciowy. A „wyrostek” to inny narząd. / Woreczek = gallbladder; wyrostek = appendix; migdałki = tonsils.
+- `pac-09` [W gabinecie] „Biorę coś na rozrzedzenie krwi.” To lek **przeciwzakrzepowy** ✗ przeciwbólowy, nasenny, na alergię
+  - mowa pacjentów: leki: To ważne przed zabiegiem. Dopytaj o nazwę leku. / A blood thinner. Always ask which one.
+- `pac-10` [W gabinecie] „Serce mi kołacze” znaczy, że bije **szybko albo nierówno** ✗ bardzo cicho, spokojnie, tylko w nocy
+  - mowa pacjentów: serce: W dokumentach: kołatanie serca. / Palpitations: kołatanie serca in a chart.
+- `pac-11` [W gabinecie] „Zrobiło mi się ciemno przed oczami.” Pacjent prawie **zemdlał** ✗ zasnął, zwymiotował, oślepł na stałe
+  - mowa pacjentów: omdlenia: Tak pacjenci opisują chwilę przed omdleniem. / Everything went dark: he nearly fainted.
+- `pac-12` [W gabinecie] „Od trzech dni nie byłam w toalecie, mam twardy brzuch.” To **zaparcie** ✗ biegunka, zgaga, przeziębienie
+  - mowa pacjentów: brzuch: Zaparcie to przeciwieństwo biegunki. / Zaparcie = constipation, biegunka = diarrhoea.
+- `pac-13` [W gabinecie] W dokumentach piszesz „mocz”. Dziecko powie: **siusiu** ✗ buzia, kupka, brzuszek
+  - mowa pacjentów: dzieci: Mocz to siusiu, a stolec to kupka. / Mocz = urine, stolec = stool. Kids say siusiu and kupka.
+- `pac-14` [Raport dla zespołu] **Pacjenta** boli głowa. (pacjent) ✗ Pacjent, Pacjentowi, Pacjentem
+  - boli kogo?: Boli kogo? Pacjenta. / The patient has a headache. Accusative: pacjenta.
+- `pac-15` [Raport dla zespołu] **Pacjentkę** boli brzuch. (pacjentka) ✗ Pacjentka, Pacjentce, Pacjentką
+  - boli kogo?: Boli kogo? Pacjentkę. / Accusative: pacjentkę.
+- `pac-16` [Raport dla zespołu] **Pacjentce** jest niedobrze. (pacjentka) ✗ Pacjentka, Pacjentkę, Pacjentką
+  - jest komu + jak?: Komu jest niedobrze? Pacjentce. To celownik. / The patient feels sick. Dative: pacjentce.
+- `pac-17` [Raport dla zespołu] Pacjent skarży się na **duszność**. (duszność) ✗ dusznością, dusznościę, dusznościach
+  - skarżyć się na + biernik: Na co? Na duszność. Słowa na -ść się nie zmieniają. / The patient complains of breathlessness.
+- `pac-18` [Raport dla zespołu] Pacjenta **bolą** plecy. ✗ boli, bolę, boleć
+  - boli czy bolą?: „Plecy” są zawsze w liczbie mnogiej, więc „bolą”. / Plecy is plural-only, so bolą.
+- `pac-19` [Raport dla zespołu] Pacjent nie ma **gorączki**. (gorączka) ✗ gorączkę, gorączka, gorączką
+  - przeczenie → dopełniacz: Ma gorączkę, ale nie ma gorączki. / No fever: genitive after nie ma.
+
+### Dopisz końcówkę
+
+- `pac-20` [Raport dla zespołu] Pacjentka ma wysypkę na plec**ach**. (plecy)
+  - na + miejscownik: Gdzie? Na plecach. / A rash on her back.
+- `pac-21` [Raport dla zespołu] Pacjent kaszle od tygodni**a**. (tydzień)
+  - od + dopełniacz: Od kiedy? Od tygodnia. / He’s been coughing for a week.
+- `pac-22` [Raport dla zespołu] Pacjentka jest uczulona na penicylin**ę**. (penicylina)
+  - uczulony na + biernik: Na co? Na penicylinę. / She’s allergic to penicillin.
+- `pac-23` [Raport dla zespołu] Pacjent ma zawroty głow**y**. (głowa)
+  - dopełniacz: Pacjent powie „kręci mi się w głowie”, a ty zapiszesz: zawroty głowy. / He says kręci mi się w głowie; you write zawroty głowy.
+- `pac-24` [Nagły przypadek] Pacjent ma ból w klatce piersiow**ej**. (klatka piersiowa)
+  - w + miejscownik: Gdzie? W klatce piersiowej. / Chest pain.
+- `pac-25` [Raport dla zespołu] Pacjentka źle się czuj**e**. (czuć się)
+  - czasownik: on, ona: Ja czuję się, ona czuje się. / The patient feels unwell. Ona czuje, ja czuję.
+
+### Znajdź błąd
+
+- `pac-26` [Raport dla zespołu] ✗ Pacjent boli ucho. → Pacjent → **Pacjenta**
+  - boli kogo?: Boli kogo? Pacjenta. / The ear hurts him: accusative.
+- `pac-27` [Raport dla zespołu] ✗ Pacjentka boli prawa noga. → Pacjentka → **Pacjentkę**
+  - boli kogo?: Boli kogo? Pacjentkę. / Accusative: pacjentkę.
+- `pac-28` [Raport dla zespołu] ✗ Pacjenta boli oczy. → boli → **bolą**
+  - boli czy bolą?: Oczy to liczba mnoga, więc „bolą”. / Plural: bolą.
+- `pac-29` [Raport dla zespołu] ✗ Pacjent skarży się na bólem brzucha. → bólem → **ból**
+  - skarżyć się na + biernik: Skarży się na co? Na ból. / Skarżyć się na takes the accusative.
+- `pac-30` [Raport dla zespołu] ✗ Od rana pacjentka jest niedobrze. → pacjentka → **pacjentce**
+  - jest komu + jak?: Komu jest niedobrze? Pacjentce. O mężczyźnie: pacjentowi jest niedobrze. / She feels sick: dative. For a man, pacjentowi.
+- `pac-31` [Raport dla zespołu] ✗ Pacjent nie ma apetyt od wczoraj. → apetyt → **apetytu**
+  - przeczenie → dopełniacz: Po „nie ma” jest dopełniacz: apetytu. / Genitive after nie ma.
+
+### Dlaczego tak?
+
+- `pac-32` [Raport dla zespołu] Pacjenta boli kolano. Dlaczego „pacjenta”, a nie „pacjent”? **To kolano boli, a pacjent to ten, kogo boli.** ✗ Pacjentów jest kilku. ✗ W raporcie nie wolno pisać „pacjent”.
+  - boli kogo?: Pacjent ma ból kolana, ale pacjenta boli kolano. / The knee is the subject; the patient is the one it hurts.
+- `pac-33` [Raport dla zespołu] Pacjentkę boli głowa i jest jej słabo. Dlaczego „jej”, a nie „ją”? **Boli kogo, ale jest słabo komu.** ✗ „Jej” znaczy tu: jej głowa. ✗ „Ją” to forma męska.
+  - kogo? czy komu?: Boli ją głowa. Jest jej słabo. O mężczyźnie: boli go, jest mu słabo. / For a man: boli go głowa, jest mu słabo.
+
+### Posortuj
+
+- `pac-34` [Raport dla zespołu] Pacjent mówi, a ty zapisujesz. Kto używa tych słów? **pacjent**: korzonki, woreczek, choruję na cukier; **dokumenty**: rwa kulszowa, pęcherzyk żółciowy, cukrzyca
+  - potocznie czy medycznie?: Korzonki i rwa kulszowa, woreczek i pęcherzyk żółciowy, cukier i cukrzyca. / Match what you hear to what you write.
+- `pac-35` [W gabinecie] Gdzie boli? **głowa**: skroń, czoło, szczęka; **w środku**: żołądek, wątroba, nerka; **noga**: kolano, kostka, pięta
+  - słownictwo: ciało: Skroń jest z boku głowy, a pięta z tyłu stopy. / Temple, forehead, jaw; stomach, liver, kidney; knee, ankle, heel.
+
+### Historia
+
+- `pac-36` [Raport dla zespołu] **Raport Lusi**: Pacjentka z sali trzeciej skarży się na **ból** brzucha. Od wczoraj ma **gorączkę**. Jest **jej** niedobrze i nie ma **apetytu**. Jest uczulona na **penicylinę**. Ciśnienie ma w normie.
+  - ból ✗ bólu, bólem: Skarży się na co? Na ból. / Accusative after skarżyć się na.
+  - gorączkę ✗ gorączka, gorączki: Ma co? Gorączkę. / Accusative after ma.
+  - jej ✗ ją, ona: Komu jest niedobrze? Jej. / Dative: jej.
+  - apetytu ✗ apetyt, apetytem: Po „nie ma” jest dopełniacz. / Genitive after nie ma.
+  - penicylinę ✗ penicylina, penicyliną: Uczulona na co? Na penicylinę. / Accusative after uczulona na.
+  - przekazywanie dyżuru: Krótko: na co się skarży, od kiedy, uczulenia i parametry. / Complaint, duration, allergies and vital signs.
+- `pac-37` [W gabinecie] **Lusia słucha pacjenta**: Pacjent: Łamie mnie w **kościach** i leci mi z **nosa**. Lusia: Czy boli **pana** gardło? Pacjent: Tak, od trzech **dni**. I jeszcze strzyka mnie w **krzyżu**. Lusia: Rozumiem. To mogą być dwie różne rzeczy.
+  - kościach ✗ kości, kościami: W czym? W kościach. / I ache all over.
+  - nosa ✗ nos, nosem: Skąd leci? Z nosa. To katar. / My nose is running.
+  - pana ✗ panu, pan: Boli kogo? Pana. / Accusative: pana.
+  - dni ✗ dnia, dzień: Od trzech dni. / For three days.
+  - krzyżu ✗ krzyż, krzyżem: Gdzie? W krzyżu, czyli w dole pleców. / In the lower back.
+  - mowa pacjentów: Pacjent opisuje grypę i ból pleców, każde własnymi słowami. / Flu symptoms and back pain, in everyday words.

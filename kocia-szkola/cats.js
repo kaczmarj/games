@@ -21,6 +21,15 @@ const COATS = {
                lid: '#6b5a50', mouth: '#6b5a50', brow: '#b8a89c', nose: '#ff9aae', whisker: '#c8b8ac', blush: '#ffa0b4' },
   bubblegum: { name: 'Bubblegum', fur: '#f8b9cf', stripe: '#ee93b5', paw: '#ffe3ee', pawLine: '#e27aa2', ear: '#fff0f6', iris: '#4b2a5a',
                lid: '#6a2f4f', mouth: '#7a3456', brow: '#c4588a', nose: '#e2557f', whisker: '#c4588a', blush: '#ff6f9a' },
+  // Four more coats, for the cats that teach medical Polish.
+  cocoa:     { name: 'Cocoa', fur: '#8a5a44', stripe: '#6b4231', paw: '#c99a80', pawLine: '#6b4231', ear: '#eba9a4', iris: '#f0c14b', slit: '#2a1a12',
+               lid: '#2f1b12', mouth: '#2f1b12', brow: '#4a2c1f', nose: '#f0a0a4', whisker: '#e0c3b2', blush: '#ff9a8f' },
+  tabby:     { name: 'Tabby', fur: '#c7a77d', stripe: '#7a5b3c', paw: '#f3e3c8', pawLine: '#8f6e4b', ear: '#f3aeb0', iris: '#5fae6b', slit: '#1f2a1c',
+               lid: '#4a3522', mouth: '#4a3522', brow: '#6d4f33', nose: '#d9707c', whisker: '#7d6144', blush: '#ff9a8f' },
+  cream:     { name: 'Cream', fur: '#fbe3bd', stripe: '#efc993', outline: '#e3bf8c', paw: '#fff6e6', pawLine: '#d9b078', ear: '#ffb9b4', iris: '#4fb39a', slit: '#17332c',
+               lid: '#6b4a2c', mouth: '#6b4a2c', brow: '#b98a55', nose: '#e9828c', whisker: '#c39a6b', blush: '#ff9d96' },
+  lilac:     { name: 'Lilac', fur: '#c9bbdc', stripe: '#a593c2', paw: '#efe8f7', pawLine: '#9a87b8', ear: '#f7b3c4', iris: '#e0a63a', slit: '#2a2036',
+               lid: '#4a3d5e', mouth: '#4a3d5e', brow: '#7c6a9c', nose: '#e0708c', whisker: '#7c6a9c', blush: '#ff92b0' },
 };
 
 let catUid = 0;

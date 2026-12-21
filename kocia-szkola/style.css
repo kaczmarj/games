@@ -56,6 +56,7 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .tagline b { color: var(--ink); white-space: nowrap; }
 .top-buttons { margin-bottom: 14px; }
 .top-buttons .btn { flex-direction: column; gap: 0; line-height: 1.2; min-height: 60px; }
+.jumps { margin-bottom: 14px; } .jumps .btn { flex-direction: column; gap: 0; min-height: 50px; padding: 6px 4px; font-size: 15px; line-height: 1.15; background: #dff1ee; box-shadow: 0 4px 0 #b9d9d4; }
 #units { display: grid; gap: 14px; }
 .unit { padding: 12px 14px 16px; border-radius: 22px; background: var(--paper); box-shadow: 0 5px 0 var(--thin), 0 8px 20px var(--shade); }
 .unit-top { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; align-items: center; }
@@ -71,6 +72,7 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .unit .row { margin-top: 10px; }
 .unit .btn { min-height: 46px; font-size: 16px; }
 .unit .btn:not(.main) { background: var(--cream); }
+.group { margin: 8px 4px -4px; font-size: 21px; font-weight: 900; } .group span { font-size: 15px; color: var(--teal); }
 .soon { text-align: center; } .soon .cat { width: 84px; height: 60px; margin-top: 12px; }
 .home-foot { margin: 18px 0 8px; }
 
@@ -142,12 +144,15 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .yard { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
 .yard .btn { flex: none; width: 48px; font-size: 26px; padding: 0; background: var(--cream); }
 .herd { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 2px; min-height: 92px; }
-.herd button { padding: 0; border: 0; background: none; width: 44px; height: 44px; display: grid; place-items: center; animation: up .25s both; } .herd .cat { width: 42px; height: 30px; }
+.herd button { padding: 0; border: 0; background: none; width: 44px; height: 44px; display: grid; place-items: center; animation: up .25s both; } .herd .cat, .thing { width: 42px; height: 30px; }
 .live { margin: 6px 0 0; text-align: center; font-size: 18px; font-weight: 800; color: var(--teal); }
 .target { margin-top: 12px; padding-top: 12px; border-top: 2px solid var(--cream); }
 .story h2 { margin: 0 0 6px; font-size: 20px; font-weight: 900; }
 .story .sentence { font-size: 18px; line-height: 1.75; white-space: pre-line; }
-.story .blank { min-width: 48px; }
+.story .blank { min-width: 48px; scroll-margin: 20px 0 210px; }
+/* The answers stay in reach while a long conversation scrolls behind them. */
+#storyOptions { position: sticky; bottom: -8px; margin: 0 -4px; padding: 1px 4px 12px; background: linear-gradient(transparent, var(--bg) 14px); }
+#storyOptions:empty { display: none; } #storyOptions .options { margin-top: 6px; }
 /* Feedback */
 .feedback { flex: none; max-height: 62%; overflow-y: auto; padding: 12px 16px 14px; border-radius: 20px; background: var(--good-bg); color: var(--good-ink); box-shadow: 0 -2px 18px var(--shade); animation: up .25s both; }
 .feedback.bad { background: var(--bad-bg); color: var(--bad-ink); }

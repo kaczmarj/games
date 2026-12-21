@@ -1,7 +1,7 @@
 /* Polish slang only: no American or internet English.
    Last reviewed in December 2026. The newest words may fade quickly. */
 UNITS.push({
-  id: 'slang', title: 'Slang', en: 'Slang', star: true,
+  id: 'slang', title: 'Slang', en: 'Slang', group: 'life',
   blurb: 'Siema! Spoko, ogarniesz.', blurbEn: 'What people really say to their friends.',
   cat: { name: 'Ziomek', coat: 'midnight', forms: { M: 'Ziomek', D: 'Ziomka', C: 'Ziomkowi', B: 'Ziomka', N: 'Ziomkiem', Ms: 'Ziomku', W: 'Ziomku!' } },
   sheet: {

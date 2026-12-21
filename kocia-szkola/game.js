@@ -145,19 +145,25 @@ function renderCounts() {
 function renderHome() {
   document.body.classList.toggle('no-en', !settings.english);
   renderCounts();
-  $('#units').innerHTML = UNITS.map((u, n) => {
+  const card = (u, n) => {
     const k = known(u), pct = Math.round(k * 100);
     return `<article class="unit"><div class="unit-top">
       <button class="feed" type="button" data-feed="${u.id}" aria-label="Daj rybę: ${esc(u.cat.name)}">${catTag(u.cat.coat, 'lounge')}</button>
-      <div><h2>${u.star ? '★' : n + 1 + '.'} ${unitName(u)}</h2>
+      <div><h2>${u.group ? '' : n + 1 + '. '}${unitName(u)}</h2>
         <p>${esc(u.blurb)}</p>${en(u.blurbEn)}
         <div class="meter" role="img" aria-label="Umiesz ${pct}%">${[0, 1, 2, 3, 4].map(i => heart(Math.max(0, Math.min(1, k * 5 - i)))).join('')}<span>uczy ${esc(u.cat.name)}</span></div></div>
     </div><div class="row"><button class="btn main" type="button" data-learn="${u.id}">Ucz się</button><button class="btn" type="button" data-cheat="${u.id}">Ściąga</button></div></article>`;
-  }).join('') + `<article class="unit soon">${['tuxedo', 'ginger', 'smokey'].map(c => catTag(c, '', 'sleep')).join('')}
-    <h2>Wkrótce więcej <span lang="en">· More soon</span></h2><p>Celownik, wołacz, liczebniki, czas, czasowniki, ruch, ortografia i inne.</p>
-    ${en('Dative, vocative, numbers, time, verbs, motion, spelling and more.')}</article>`;
+  };
+  const head = (id, pl, eng) => `<h2 class="group" id="group-${id}">${pl} <span lang="en">· ${eng}</span></h2>`;
+  const grammar = UNITS.filter(u => !u.group), life = UNITS.filter(u => u.group === 'life'), med = UNITS.filter(u => u.group === 'med');
+  $('#units').innerHTML = head('grammar', 'Gramatyka', 'Grammar') + grammar.map(card).join('') + soon + head('life', 'W praktyce', 'Real life') + life.map(card).join('')
+    + head('med', 'Dla medyków', 'For medical providers') + med.map(card).join('');
   drawCats($('#units'));
 }
+const soon = `<article class="unit soon">${['tuxedo', 'ginger', 'smokey'].map(c => catTag(c, '', 'sleep')).join('')}
+    <h2>Wkrótce więcej <span lang="en">· More soon</span></h2><p>Celownik, wołacz, liczebniki, czas, czasowniki, ruch, ortografia i inne.</p>
+    ${en('Dative, vocative, numbers, time, verbs, motion, spelling and more.')}</article>`;
+document.querySelectorAll('[data-jump]').forEach(b => { b.onclick = () => $('#group-' + b.dataset.jump).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 $('#units').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   const unit = UNITS.find(u => u.id === (b.dataset.learn || b.dataset.cheat || b.dataset.feed));
@@ -204,7 +210,7 @@ const ASK = {
   pick: ['Wybierz dobrą formę.', 'Pick the right form.'], type: ['Dopisz końcówkę.', 'Type the ending.'],
   mistake: ['Znajdź błąd i dotknij go.', 'Tap the word that’s wrong.'], why: ['Dlaczego właśnie tak?', 'Why is it like this?'],
   sort: ['Przeciągnij słowa albo dotknij słowa, a potem pola.', 'Drag, or tap a word and then a box.'],
-  count: ['Dodawaj koty i patrz, co się zmienia.', 'Add cats and watch the sentence change.'],
+  count: ['Dodawaj i patrz, co się zmienia.', 'Add more and watch the sentence change.'],
   story: ['Uzupełnij moją historię.', 'Fill in my story.'],
 };
 function say(text, eng = '', tone = '') { const b = $('#bubble'); b.className = 'bubble ' + tone; b.innerHTML = esc(text) + en(eng, 'small'); }
@@ -268,7 +274,7 @@ const DRAW = {
     $('#sortCheck').onclick = checkSort;
   },
   count(box, item) {
-    box.innerHTML = `<div class="paper"><div class="yard"><button class="btn" type="button" data-step="-1" aria-label="Zabierz kota">−</button><div class="herd"></div><button class="btn" type="button" data-step="1" aria-label="Dodaj kota">+</button></div>
+    box.innerHTML = `<div class="paper"><div class="yard"><button class="btn" type="button" data-step="-1" aria-label="Zabierz">−</button><div class="herd"></div><button class="btn" type="button" data-step="1" aria-label="Dodaj">+</button></div>
       <p class="live" aria-live="polite"></p><div class="target">${sceneOf(item)}<p class="sentence">${sentence(item)}</p></div></div>${optionList([item.answer, ...item.wrong])}`;
     task.cats = 0; addCats(2);
   },
@@ -304,7 +310,7 @@ $('#exercise').addEventListener('click', e => {
     if (!right) word.classList.add('missed');
     const target = [...document.querySelectorAll('[data-word]')].find(w => w.dataset.word === item.bad);
     const text = target.textContent, at = text.indexOf(item.bad);
-    target.classList.add('fixed'); target.innerHTML = `${esc(text.slice(0, at))}<s>${esc(item.bad)}</s>${esc(item.answer + text.slice(at + item.bad.length))}`;
+    target.classList.add('fixed'); target.innerHTML = `${esc(text.slice(0, at))}<s>${esc(item.bad)}</s><wbr>${esc(item.answer + text.slice(at + item.bad.length))}`;
     const keys = item.trigger.split(' ');
     document.querySelectorAll('[data-word]').forEach(w => { if (w !== target && keys.includes(w.dataset.word)) w.classList.add('key'); });
     settle(right);
@@ -316,12 +322,19 @@ function markOptions(chosen, answer) {
   if (chosen.dataset.option !== answer) chosen.classList.add('missed');
 }
 
-/* ---------- Cat counter ---------- */
+/* ---------- Counter ---------- */
+const thing = body => `<svg class="thing" viewBox="0 0 44 32" aria-hidden="true">${body}</svg>`;
+const THINGS = {
+  kielbasa: thing('<path d="M7 9Q22 33 37 9" fill="none" stroke="#8c3b28" stroke-width="13" stroke-linecap="round"/><path d="M7 9Q22 33 37 9" fill="none" stroke="#b9553b" stroke-width="9" stroke-linecap="round"/><path d="M12 13l4-3M20 20l3-5M29 17l1-5" stroke="#e39a7c" stroke-width="2" stroke-linecap="round"/>'),
+  kabanos: thing('<path d="M5 21Q22 9 39 13" fill="none" stroke="#6e2b1e" stroke-width="7" stroke-linecap="round"/><path d="M5 21Q22 9 39 13" fill="none" stroke="#964130" stroke-width="4" stroke-linecap="round"/><path d="M12 17l1 2M20 13.5l1 2M29 12l0 2" stroke="#c97f68" stroke-width="1.6" stroke-linecap="round"/>'),
+  pierog: thing('<path d="M4 23Q6 5 22 5T40 23Q22 31 4 23Z" fill="#f7e3b5" stroke="#cfa55f" stroke-width="2" stroke-linejoin="round"/><path d="M9 20l-1-5M14 14l-2-4M22 11V6M30 14l2-4M35 20l1-5" stroke="#cfa55f" stroke-width="1.8" stroke-linecap="round"/>'),
+  tabletka: thing('<circle cx="22" cy="16" r="12" fill="#fff" stroke="#9db8c9" stroke-width="2.4"/><path d="M14 16h16" stroke="#9db8c9" stroke-width="2.4" stroke-linecap="round"/>'),
+};
 function addCats(n) {
   const next = Math.max(1, Math.min(9, task.cats + n)), herd = $('.herd');
   while (herd.children.length < next) {
-    const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Zabierz tego kota');
-    b.innerHTML = catTag(Object.keys(COATS)[herd.children.length % 8], '', 'idle'); drawCats(b); herd.append(b);
+    const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Zabierz');
+    b.innerHTML = task.item.icon ? THINGS[task.item.icon] : catTag(Object.keys(COATS)[herd.children.length % 8], '', 'idle'); drawCats(b); herd.append(b);
   }
   while (herd.children.length > next) herd.lastElementChild.remove();
   task.cats = next; $('.live').textContent = task.item.live[next];

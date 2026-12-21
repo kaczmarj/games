@@ -44,6 +44,7 @@ function options(where, x) {
 for (const u of UNITS) {
   for (const key of ['id', 'title', 'en', 'blurb', 'blurbEn']) if (!has(u[key])) bad(u.id, `missing ${key}`);
   for (const key of ['M', 'D', 'C', 'B', 'N', 'Ms', 'W']) if (!has(u.cat?.forms?.[key])) bad(u.id, `cat name is missing form ${key}`);
+  if (!read('cats.js').includes(`\n  ${u.cat.coat}: `)) bad(u.id, `unknown coat ${u.cat.coat}`);
   const s = u.sheet;
   if (!has(s?.rule) || !has(s?.ruleEn)) bad(u.id, 'cheat sheet needs a rule in both languages');
   if (s.examples?.length !== 3) bad(u.id, 'cheat sheet needs 3 examples');
@@ -73,6 +74,7 @@ for (const u of UNITS) {
       if (Object.keys(i.piles || {}).length < 2 || new Set(words).size !== words.length) bad(at, 'needs two or more piles and no repeated words');
     }
     if (i.type === 'count') for (let n = 1; n <= 9; n++) if (!has(i.live?.[n])) bad(at, `no sentence for ${n} cats`);
+    if (i.icon && !read('game.js').includes(`\n  ${i.icon}: thing(`)) bad(at, `unknown icon ${i.icon}`);
     if (i.type === 'story') {
       const slots = [...i.text.matchAll(/\{(\d)\}/g)].map(m => +m[1]);
       if (slots.join() !== i.blanks.map((_, n) => n).join()) bad(at, 'blanks and {n} markers do not match');
