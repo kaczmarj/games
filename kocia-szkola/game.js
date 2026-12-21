@@ -29,7 +29,7 @@ for (const [id, p] of Object.entries(loadObject('progress')))
   if (isObject(p)) progress[id] = { box: Math.min(5, whole(p.box)), due: whole(p.due), seen: whole(p.seen), missed: whole(p.missed) };
 
 /* ================= Content lookups ================= */
-const TYPES = ['pick', 'case', 'type', 'mistake', 'why', 'sort', 'count', 'story'];
+const TYPES = ['pick', 'case', 'mistake', 'why', 'sort', 'count', 'story'];
 const ALL = [];
 // An item of a type this version doesn't know is skipped, in case an old page meets a newer unit file.
 for (const unit of UNITS) for (const item of unit.items) if (TYPES.includes(item.type)) { item.unit = unit; ALL.push(item); }
@@ -71,7 +71,7 @@ function record(item, right, again) {
 }
 const known = unit => unit.items.reduce((sum, i) => sum + Math.min(boxOf(i), 3) / 3, 0) / unit.items.length;
 
-const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, type: 3, pick: 5, case: 6 };
+const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, case: 6 };
 function chooseItems(unit) {
   const old = shuffle(unit.items.filter(isDue)), fresh = shuffle(unit.items.filter(i => i.unit && !isSeen(i)));
   const rest = unit.items.filter(i => isSeen(i) && !isDue(i)).sort((a, b) => boxOf(a) - boxOf(b));
@@ -154,14 +154,14 @@ function renderHome() {
     const k = known(u), pct = Math.round(k * 100);
     return `<article class="unit"><div class="unit-top">
       <button class="feed" type="button" data-feed="${u.id}" aria-label="Daj rybę: ${esc(u.cat.name)}">${catTag(u.cat.coat, 'lounge')}</button>
-      <div><h2>${u.group ? '' : n + 1 + '. '}${unitName(u)}</h2>
+      <div><h2>${u.group && u.group !== 'case' ? '' : n + 1 + '. '}${unitName(u)}</h2>
         <p>${esc(u.blurb)}</p>${en(u.blurbEn)}
         <div class="meter" role="img" aria-label="Umiesz ${pct}%">${[0, 1, 2, 3, 4].map(i => heart(Math.max(0, Math.min(1, k * 5 - i)))).join('')}<span>uczy ${esc(u.cat.name)}</span></div></div>
     </div><div class="row"><button class="btn main" type="button" data-learn="${u.id}">Ucz się</button><button class="btn" type="button" data-cheat="${u.id}">Ściąga</button></div></article>`;
   };
   const head = (id, pl, eng) => `<h2 class="group" id="group-${id}">${pl} <span lang="en">· ${eng}</span></h2>`;
-  const grammar = UNITS.filter(u => !u.group), life = UNITS.filter(u => u.group === 'life'), med = UNITS.filter(u => u.group === 'med');
-  $('#units').innerHTML = head('grammar', 'Gramatyka', 'Grammar') + grammar.map(card).join('') + soon + head('life', 'W praktyce', 'Real life') + life.map(card).join('')
+  const cases = UNITS.filter(u => u.group === 'case'), grammar = UNITS.filter(u => !u.group), life = UNITS.filter(u => u.group === 'life'), med = UNITS.filter(u => u.group === 'med');
+  $('#units').innerHTML = head('cases', 'Przypadki', 'Cases') + cases.map(card).join('') + head('grammar', 'Gramatyka', 'Grammar') + grammar.map(card).join('') + soon + head('life', 'W praktyce', 'Real life') + life.map(card).join('')
     + head('med', 'Dla medyków', 'For medical providers') + med.map(card).join('');
   drawCats($('#units'));
 }
@@ -215,7 +215,7 @@ $('#closeBtn').onclick = toHome;
 $('#helpBtn').onclick = () => { if (task) openCheat(task.item.unit); };
 
 const ASK = {
-  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], case: ['Jaki to przypadek?', 'Which case does the gap need?'], type: ['Dopisz końcówkę.', 'Type the ending.'],
+  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], case: ['Jaki to przypadek?', 'Which case does the gap need?'],
   mistake: ['Znajdź błąd i dotknij go.', 'Tap the word that’s wrong.'], why: ['Dlaczego właśnie tak?', 'Why is it like this?'],
   sort: ['Przeciągnij słowa albo dotknij słowa, a potem pola.', 'Drag, or tap a word and then a box.'],
   count: ['Dodawaj i patrz, co się zmienia.', 'Add more and watch the sentence change.'],
@@ -231,13 +231,13 @@ function nextTask() {
   const entry = lesson.queue[lesson.at];
   if (!entry) return finish();
   const { item } = entry, box = $('#exercise');
-  task = { item, again: entry.again, done: false, typed: '', slipped: false, shown: performance.now(), blank: 0, errors: [] };
+  task = { item, again: entry.again, done: false, shown: performance.now(), blank: 0, errors: [] };
   const pct = lesson.at / lesson.queue.length * 100;
   $('.progress i').style.width = pct + '%'; $('.progress').setAttribute('aria-valuenow', Math.round(pct));
   $('.purse').textContent = `${fish} 🐟`;
   const cat = $('#teacher'); if (cat.dataset.coat !== item.unit.cat.coat || !cat.firstElementChild) { cat.dataset.coat = item.unit.cat.coat; drawCat(cat); }
   mood('idle'); gaze(cat, innerWidth / 2, innerHeight); say(...(entry.again ? ['Spróbujmy jeszcze raz.', 'Let’s try that one again.'] : ASK[item.type]));
-  $('#feedback').hidden = true; $('#keys').hidden = item.type !== 'type';
+  $('#feedback').hidden = true;
   box.className = 'exercise'; box.scrollTop = 0; DRAW[item.type](box, item);
 }
 
@@ -250,13 +250,11 @@ const optionList = options => {
 };
 // A sentence with its blank empty, or filled in once answered.
 function sentence(item, fill = null, right = true) {
-  let [before, after] = item.prompt.split('___');
+  const [before, after] = item.prompt.split('___');
   const mark = s => fill === null ? esc(s) : highlight(esc(s), item.trigger);
   const slot = `<span class="blank ${fill === null ? '' : right ? 'right' : 'missed'}">${fill === null ? '' : esc(fill)}</span>`;
-  const stem = item.type === 'type' ? before.match(/\S*$/)[0] : '';
-  before = before.slice(0, before.length - stem.length);
   const tail = after.match(/^[.,!?”]*/)[0];
-  return `${mark(before)}<span class="nowrap ${fill?.length > 15 ? 'wrap' : ''}">${esc(stem)}${slot}${fill === null && item.base ? '' : esc(tail)}</span>${fill === null && item.base ? base(item.base) + esc(tail) : ''}${mark(after.slice(tail.length))}`;
+  return `${mark(before)}<span class="nowrap ${fill?.length > 15 ? 'wrap' : ''}">${slot}${fill === null && item.base ? '' : esc(tail)}</span>${fill === null && item.base ? base(item.base) + esc(tail) : ''}${mark(after.slice(tail.length))}`;
 }
 
 const DRAW = {
@@ -266,11 +264,6 @@ const DRAW = {
   case(box, item) {
     const keys = Object.keys(CASES).filter(k => k === item.answer || item.wrong.includes(k));   // always in the same order, so the names sink in
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div><div class="options cases">${keys.map(k => `<button class="option" type="button" data-option="${k}"><span>${CASES[k][0]}${en(CASES[k][1], 'small')}</span><i>${CASES[k][2]}</i></button>`).join('')}</div>`;
-  },
-  type(box, item) {
-    box.classList.add('typing');
-    box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div>`;
-    drawTyped();
   },
   mistake(box, item) {
     box.innerHTML = `<div class="paper">${sceneOf(item)}<div class="words">${item.prompt.split(' ').map(w => `<button class="word" type="button" data-word="${esc(bare(w))}">${esc(w)}</button>`).join('')}</div>${hintLine(item)}</div>`;
@@ -353,35 +346,6 @@ function addCats(n) {
   document.querySelectorAll('[data-step]').forEach(b => { b.disabled = next + +b.dataset.step < 1 || next + +b.dataset.step > 9; });
 }
 
-/* ---------- Typing ---------- */
-const SPECIAL = [...'ąęółśćńźż'], PLAIN = { ą: 'a', ę: 'e', ó: 'o', ł: 'l', ś: 's', ć: 'c', ń: 'n', ź: 'z', ż: 'z' };
-$('#keys').innerHTML = [...SPECIAL, ...'abcdefghijklmnoprstuwyz'].map(k => `<button type="button" data-key="${k}" class="${PLAIN[k] ? 'pl' : ''}">${k}</button>`).join('')
-  + '<button type="button" class="back" data-key="back" aria-label="Usuń literę">⌫</button><button type="button" class="check" data-key="enter">Sprawdź</button>';
-$('#keys').addEventListener('click', e => { const b = e.target.closest('button'); if (b) typeKey(b.dataset.key); });
-function typeKey(key) {
-  if (!task || task.done || task.item.type !== 'type') return;
-  if (key === 'enter') return checkTyped();
-  if (key === 'back') task.typed = task.typed.slice(0, -1); else if (task.typed.length < 14) task.typed += key;
-  drawTyped();
-}
-function drawTyped() { $('#exercise .blank').textContent = task.typed; $('#keys .check').disabled = !task.typed; }
-// True when the only thing wrong is a Polish letter typed without its mark. "ą" for "ę" is a real mistake.
-const isSlip = (typed, answer) => typed.length === answer.length && [...answer].every((c, i) => typed[i] === c || typed[i] === PLAIN[c]);
-function checkTyped() {
-  const { item } = task; if (!task.typed) return;
-  const stem = item.prompt.split('___')[0].match(/\S*$/)[0].toLowerCase();
-  let typed = task.typed;
-  if (typed.startsWith(stem) && typed.length > stem.length) typed = typed.slice(stem.length);   // typed the whole word
-  if (typed !== item.answer && !task.slipped && isSlip(typed, item.answer)) {
-    task.slipped = true; mood('think');
-    return say('Prawie! Sprawdź polskie litery.', 'So close! Check the Polish letters.', 'bad');
-  }
-  const right = typed === item.answer;
-  $('#keys').hidden = true;
-  $('#exercise .sentence').innerHTML = sentence(item, item.answer, right);
-  settle(right, right ? '' : typed);
-}
-
 /* ---------- Sorting ---------- */
 let drag = null, skipClick = false;
 const place = (chip, home) => {
@@ -446,7 +410,7 @@ function answerBlank(opt) {
 
 /* ---------- Feedback ---------- */
 const PRAISE = ['Brawo!', 'Świetnie!', 'Super!', 'Doskonale!', 'Mrrr, dobrze!'], COMFORT = ['Prawie!', 'Jeszcze nie.', 'Nie tym razem.'];
-function settle(right, typed = '') {
+function settle(right) {
   const { item, again } = task; task.done = true;
   $('#exercise').classList.add('locked');
   record(item, right, again);
@@ -460,8 +424,7 @@ function settle(right, typed = '') {
   mood(right ? pick(['happy', 'happy', 'love']) : 'frown');
   say(right ? pick(['Mrrr…', 'Rybka dla ciebie!', 'Tak trzymaj!']) : 'To zdanie jeszcze wróci.', right ? '' : 'You’ll see this one again.', right ? 'good' : 'bad');
   const f = $('#feedback'); f.className = 'feedback' + (right ? '' : ' bad');
-  const fixed = right ? '' : item.type === 'mistake' ? `Błąd: „${item.bad}”. Poprawnie: „${item.answer}”.` : typed ? `Twoja końcówka: „${typed}”. Poprawnie: „${item.answer}”.`
-    : item.type === 'sort' ? Object.entries(item.piles).map(([p, words]) => `${p}: ${words.join(', ')}`).join('; ')
+  const fixed = right ? '' : item.type === 'mistake' ? `Błąd: „${item.bad}”. Poprawnie: „${item.answer}”.` : item.type === 'sort' ? Object.entries(item.piles).map(([p, words]) => `${p}: ${words.join(', ')}`).join('; ')
     : ['pick', 'count', 'why'].includes(item.type) ? `Poprawnie: ${item.answer}` : '';
   const slips = item.type === 'story' ? task.errors.map(b => `<p><b>${esc(b.answer)}</b>: ${explain(b.why)}</p>${en(b.whyEn)}`).join('') : '';
   f.innerHTML = `<h2>${word}${right ? ' +1 🐟' : ''}</h2><span class="rule-tag">${esc(item.rule)}</span>
@@ -500,7 +463,7 @@ function confetti() {
 
 /* ================= My mistakes ================= */
 function solution(item) {
-  if (item.type === 'type' || item.type === 'pick' || item.type === 'count') return item.prompt.replace('___', item.answer);
+  if (item.type === 'pick' || item.type === 'count') return item.prompt.replace('___', item.answer);
   if (item.type === 'case') return `${item.prompt.replace('___', item.form)} (${CASES[item.answer][0]})`;
   if (item.type === 'mistake') return item.prompt.replace(wordRe(item.bad), item.answer);
   return item.title || item.prompt;
@@ -563,7 +526,7 @@ setInterval(() => {
   // The teacher thinks along with you, then nods off if you wander away.
   if (task && !task.done && !topSheet()) {
     const idle = now - Math.max(task.shown, pointer.t), cat = $('#teacher');
-    if (idle > 45000) setMood(cat, 'sleep'); else if (idle > 9000) setMood(cat, 'think'); else if (['sleep', 'think'].includes(cat.dataset.mood) && !task.slipped) setMood(cat, 'idle');
+    if (idle > 45000) setMood(cat, 'sleep'); else if (idle > 9000) setMood(cat, 'think'); else if (['sleep', 'think'].includes(cat.dataset.mood)) setMood(cat, 'idle');
   }
 }, 400);
 const track = e => { pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = performance.now(); };
@@ -575,12 +538,7 @@ document.addEventListener('keydown', e => {
   if (sheet || !task || e.ctrlKey || e.metaKey) return;
   pointer.t = performance.now();
   if (task.done) return;                                        // Enter presses the focused "Dalej"
-  if (task.item.type === 'type') {
-    const key = e.key.toLowerCase();
-    if (e.key === 'Enter') { if (!e.target.closest?.('.bar')) { e.preventDefault(); typeKey('enter'); } }
-    else if (e.key === 'Backspace') { e.preventDefault(); typeKey('back'); }
-    else if (/^\p{L}$/u.test(key)) typeKey(key);
-  } else if (/^[1-4]$/.test(e.key)) document.querySelectorAll('#exercise .option')[e.key - 1]?.click();
+  if (/^[1-4]$/.test(e.key)) document.querySelectorAll('#exercise .option')[e.key - 1]?.click();
 });
 
 renderHome(); drawCats($('.logo'));

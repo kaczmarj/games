@@ -56,7 +56,7 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .tagline b { color: var(--ink); white-space: nowrap; }
 .top-buttons { margin-bottom: 14px; }
 .top-buttons .btn { flex-direction: column; gap: 0; line-height: 1.2; min-height: 60px; }
-.jumps { margin-bottom: 14px; } .jumps .btn { flex-direction: column; gap: 0; min-height: 50px; padding: 6px 4px; font-size: 15px; line-height: 1.15; background: #dff1ee; box-shadow: 0 4px 0 #b9d9d4; }
+.jumps { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 14px; } .jumps .btn { flex-direction: column; gap: 0; min-height: 50px; padding: 6px 4px; font-size: 15px; line-height: 1.15; background: #dff1ee; box-shadow: 0 4px 0 #b9d9d4; }
 #units { display: grid; gap: 14px; }
 .unit { padding: 12px 14px 16px; border-radius: 22px; background: var(--paper); box-shadow: 0 5px 0 var(--thin), 0 8px 20px var(--shade); }
 .unit-top { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; align-items: center; }
@@ -103,7 +103,6 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .no-en .question .en { display: none; }
 .nowrap { white-space: nowrap; } .nowrap.wrap { white-space: normal; }
 .blank { display: inline-block; min-width: 54px; padding: 0 6px; border-bottom: 3px solid var(--line); text-align: center; line-height: 1.25; min-height: 1.25em; vertical-align: baseline; }
-.typing .blank { min-width: 34px; color: var(--teal); }
 .blank.right { border-color: var(--green); color: var(--good-ink); background: var(--good-bg); border-radius: 8px 8px 0 0; }
 /* Always shows the correct form. Amber means it wasn't the first answer. */
 .blank.missed { border-color: #d98a1f; background: #ffe9c9; border-radius: 8px 8px 0 0; }
@@ -126,11 +125,6 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .word.missed { border-color: var(--red); background: var(--bad-bg); } .word.fixed { border-color: var(--green); background: var(--good-bg); color: var(--good-ink); }
 .word.fixed s { color: var(--bad-ink); opacity: .75; margin-right: 5px; } .word.key { background: var(--sun); }
 /* Letters */
-.keys { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; flex: none; }
-.keys button { min-height: 44px; padding: 0; border: 0; border-radius: 11px; background: #fff; font-size: 20px; font-weight: 800; box-shadow: 0 3px 0 var(--thin); }
-.keys button.pl { background: #fff0cf; } .keys button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--thin); }
-.keys .back { grid-column: span 3; background: var(--cream); } .keys .check { grid-column: span 5; background: #cf4c3a; color: #fff; box-shadow: 0 3px 0 #9d3527; font-size: 17px; }
-.keys .check:disabled { opacity: .45; }
 /* Piles */
 .tray:empty { display: none; }
 .tray { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; margin: 10px 0 0; }
@@ -230,7 +224,7 @@ th, td { padding: 7px 8px; text-align: left; vertical-align: top; overflow-wrap:
 @keyframes heartUp { 0% { transform: translateY(6px) scale(.6); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-10px) scale(1); opacity: 0; } }
 
 
-@media (max-width: 350px) { h1 { font-size: 37px; } .sentence { font-size: 20px; } .keys button { min-height: 40px; } }
+@media (max-width: 350px) { h1 { font-size: 37px; } .sentence { font-size: 20px; } }
 @media (max-height: 700px) { .stage { min-height: 60px; } #teacher { width: 84px; height: 60px; } #lesson { gap: 6px; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; }

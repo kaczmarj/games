@@ -1,7 +1,7 @@
 /* Shared by every unit file. Load this one first.
 
    A unit is UNITS.push({ id, title, en, blurb, blurbEn, cat, sheet, items }).
-   Units with group: 'life' go under "W praktyce" on the home screen, group: 'med' under "Dla medyków"; the rest are grammar.
+   The group picks the section on the home screen: 'case' is "Przypadki", 'life' "W praktyce", 'med' "Dla medyków"; the rest are grammar.
    Item ids must never change or be reused: saved progress is stored under them.
 
    Every item has: id, type, rule (what it practises), why + whyEn (one-line explanation).
@@ -12,7 +12,6 @@
 
    type 'pick'     prompt with ___, answer, wrong: []
    type 'case'     prompt with ___, base, answer = a key of CASES, form = the word in that case, wrong: [keys]
-   type 'type'     prompt with ___ right after the stem, answer = the ending
    type 'mistake'  prompt = a sentence with one wrong word, bad = that word, answer = the fix
    type 'why'      prompt = a sentence, question + questionEn, answer, wrong: []
    type 'sort'     prompt = the task, piles: { name: [words] }

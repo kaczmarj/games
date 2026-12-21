@@ -1,6 +1,6 @@
 /* Naming the case. type 'case': the answer is a key of CASES, form is the word in that case. */
 UNITS.push({
-  id: 'przypadki', title: 'Który przypadek?', en: 'Which case?',
+  id: 'przypadki', group: 'case', title: 'Który przypadek?', en: 'Which case?',
   blurb: 'Nie mam czasu. Biernik czy dopełniacz?', blurbEn: 'All seven cases by name: accusative, genitive, dative and the rest.',
   cat: { name: 'Szarlotka', coat: 'apple', forms: { M: 'Szarlotka', D: 'Szarlotki', C: 'Szarlotce', B: 'Szarlotkę', N: 'Szarlotką', Ms: 'Szarlotce', W: 'Szarlotko!' } },
   sheet: {

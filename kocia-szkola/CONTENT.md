@@ -101,22 +101,19 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
   - -o → to: „To” i „nowe” są nijakie, więc pasuje tylko „krzesło”. / Both “to” and “nowe” are neuter, so only krzesło fits.
 - `rod-17` Ta **powieść** ma czterysta stron. ✗ słownik, zeszyt, opowiadanie
   - wyjątek: ta + spółgłoska: „Powieść” to długa książka z fabułą. Słowa na -ść są zwykle żeńskie. / Powieść = a novel. Words in -ść are usually feminine.
-
-### Dopisz końcówkę
-
-- `rod-18` [Gdy coś opisujesz] Ogon Mruczka jest rud**y**. (rudy)
+- `rod-18` [Gdy coś opisujesz] Ogon Mruczka jest **rudy**. (rudy) ✗ ruda, rude, rudego
   - przymiotnik + rodzaj: „Ogon” jest męski, więc rudy. „Rudy” to pomarańczowobrązowy. / Ogon is masculine. Rudy = ginger.
-- `rod-19` Ta noc jest bardzo ciemn**a**. (ciemny)
+- `rod-19` Ta noc jest bardzo **ciemna**. (ciemny) ✗ ciemny, ciemne, ciemną
   - wyjątek: ta + spółgłoska: „Noc” jest żeńska, więc przymiotnik ma -a: ciemna. / Noc is feminine, so the adjective ends in -a.
-- `rod-20` [Gdy coś opisujesz] To akwarium jest ogromn**e**. (ogromny)
+- `rod-20` [Gdy coś opisujesz] To akwarium jest **ogromne**. (ogromny) ✗ ogromny, ogromna, ogromnym
   - -um → to: „Akwarium” jest nijakie, więc ogromne. / Words in -um are neuter, so the adjective ends in -e.
-- `rod-21` [W kuchni] Śniadanie było pyszn**e**. (pyszny)
+- `rod-21` [W kuchni] Śniadanie było **pyszne**. (pyszny) ✗ pyszny, pyszna, pysznie
   - -e → to: „Śniadanie” kończy się na -e, więc jest nijakie: pyszne. / Śniadanie is neuter. Pyszny = delicious.
-- `rod-22` [W podróży] Ta podróż była bardzo dług**a**. (długi)
+- `rod-22` [W podróży] Ta podróż była bardzo **długa**. (długi) ✗ długi, długie, długą
   - wyjątek: ta + spółgłoska: „Podróż” jest żeńska: ta podróż, więc długa. / Podróż (journey) is feminine.
-- `rod-23` Ten poeta jest już star**y**. (stary)
+- `rod-23` Ten poeta jest już **stary**. (stary) ✗ stara, stare, starego
   - wyjątek: ten + -a: Poeta to on, mimo końcówki -a: stary poeta. / Poeta is masculine in spite of the -a.
-- `rod-24` [U lekarza] Moja twarz jest cała czerwon**a**. (czerwony)
+- `rod-24` [U lekarza] Moja twarz jest cała **czerwona**. (czerwony) ✗ czerwony, czerwone, czerwoną
   - wyjątek: ta + spółgłoska: „Twarz” jest żeńska: ta twarz, więc czerwona. / Twarz (face) is feminine.
 
 ### Znajdź błąd
@@ -164,902 +161,6 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
   - mężczyzna ✗ kobieta, dziecko: „Ten” pasuje tylko do „mężczyzna”. / Only mężczyzna goes with “ten”.
   - twój ✗ twoja, twoje: „Tata” jest męski: twój tata. / Tata is masculine.
   - ten, ta, to: „Ten”, „ta” i „to” mówią, jaki rodzaj ma słowo. / Ten, ta and to tell you the gender.
-
-## Biernik · Accusative (Łatka, 37)
-
-Mówisz „mam kota”, ale „mam dom”. W bierniku słowa na -a dostają -ę. Męskie żywe istoty dostają -a, a męskie rzeczy i słowa nijakie zostają bez zmian.
-
-*You say “mam kota” but “mam dom”. Words in -a change to -ę. Living masculine nouns add -a. Masculine things and neuter words don’t change.*
-
-Imię: Łatka, Łatki, Łatce, Łatkę, Łatką, Łatce, Łatko!
-
-| Słowo | Biernik | Przykład |
-|---|---|---|
-| żeńskie na -a | -ę | ryba → rybę |
-| męskie żywotne | -a | kot → kota, pies → psa |
-| męskie rzeczy | bez zmian | dom → dom |
-| nijakie | bez zmian | mleko → mleko |
-| przymiotnik | -ą / -ego / bez zmian | nową, czarnego, świeży, małe |
-
-- Łatka je rybę.
-- Mam czarnego kota.
-- Widzę Łatkę na drzewie.
-
-### Kiedy tego używamy?
-
-- **W kawiarni** (At a café): „Poproszę kawę i ciasto.” Po „poproszę” mówisz, co zamawiasz. / After “poproszę”, what you order is accusative.
-- **W sklepie** (At the shop): „Biorę tę czerwoną kurtkę.” Kupujesz, bierzesz albo wybierasz coś. / Buying, taking or choosing something.
-- **Gdy mówisz, co masz** (Saying what you have): „Mam brata, siostrę i psa.” Tak opowiadasz o rodzinie i zwierzakach. / Handy for talking about family and pets.
-- **Gdy mówisz, co lubisz** (Saying what you like): „Lubię zieloną herbatę.” Po „lubię”, „kocham” i „wolę” jest biernik. / Lubić, kochać and woleć all take the accusative.
-- **Gdy na kogoś czekasz** (Waiting for someone): „Czekam na siostrę.” „Czekać na” i „prosić o” też łączą się z biernikiem. / Czekać na and prosić o take it too.
-
-### English guide
-
-**What it’s for.** The accusative marks what the action lands on: the thing you see, have, want, eat, buy or like. English shows this with word order (“the cat sees the dog”). Polish shows it with the ending, so you can move the words around without changing who does what.
-
-- Kot widzi psa. = The cat sees the dog.
-- Psa widzi kot. = It’s the cat that sees the dog.
-
-**Three endings to know.** Words in -a change to -ę. Living masculine words (people and animals) add -a. Everything else stays as it is: masculine objects and neuter words.
-
-- kawa → Piję kawę. = I’m drinking coffee.
-- kot → Mam kota. = I have a cat.
-- chleb, mleko → Kupuję chleb i mleko. = I’m buying bread and milk.
-
-**Adjectives and “my”.** They change with the noun. Feminine: -ą on the adjective, -ę on the noun. Living masculine: -ego on the adjective, -a on the noun.
-
-- Lubię twoją siostrę. = I like your sister.
-- Widzę czarnego kota. = I see a black cat.
-- Kupuję świeży chleb. = I’m buying fresh bread.
-
-**Him, her, it.** Pronouns have their own forms: go for “him”, ją for “her”. After a preposition they start with n: niego, nią.
-
-- Widzę go. Widzę ją. = I see him. I see her.
-- Czekam na niego. = I’m waiting for him.
-
-**Small words that ask for it.** Some verbs come with a preposition plus the accusative. It’s easiest to learn each as a whole phrase.
-
-- Czekam na siostrę. = I’m waiting for my sister.
-- Proszę o rachunek. = I’d like the bill, please.
-- Dziękuję za kolację. = Thank you for dinner.
-
-**Two things that switch it off.** With “nie”, the accusative becomes the genitive. And from 5 up, the number takes over and asks for the genitive as well. 2, 3 and 4 keep the ordinary plural.
-
-- Mam kota. Nie mam kota. = I have a cat. I don’t have a cat.
-- Piję kawę. Nie piję kawy. = I drink coffee. I don’t drink coffee.
-- Mam dwa koty. Mam pięć kotów. = I have two cats. I have five cats.
-
-
-### Wybierz formę
-
-- `bie-01` [O zwierzakach] Kot je **rybę**. (ryba) ✗ ryba, rybą, rybie
-  - biernik: -a → -ę: Kot je co? Rybę. Słowa na -a dostają w bierniku -ę. / What does he eat? Words in -a take -ę.
-- `bie-02` [O zwierzakach] Mam **kota**. (kot) ✗ kot, kotem, kotu
-  - biernik: męskie żywotne: Kot żyje, więc jako męski żywotny dostaje -a: mam kota. / Living masculine nouns add -a.
-- `bie-03` [O zwierzakach] Mój brat ma **psa**. (pies) ✗ pies, piesa, psem
-  - biernik: męskie żywotne: „Pies” gubi „ie”, kiedy się odmienia: psa, psem, psy. / The “ie” in pies drops out in other forms.
-- `bie-04` [Gdy czegoś szukasz] Widzę **Łatkę** na drzewie. (Łatka) ✗ Łatka, Łatką, Łatce
-  - biernik: -a → -ę: Imiona też się odmieniają: Łatka, ale widzę Łatkę. / Names change too.
-- `bie-05` [W kawiarni] Poproszę **kawę** z mlekiem. (kawa) ✗ kawa, kawą, kawie
-  - biernik: -a → -ę: Prosisz o co? O kawę. Po „poproszę” to, co zamawiasz, stoi w bierniku. / What you order goes in the accusative.
-- `bie-06` [O zwierzakach] Łatka pije **mleko**. (mleko) ✗ mlekę, mlekiem, mleku
-  - biernik: nijakie bez zmian: Słowa nijakie nie zmieniają się w bierniku: pije mleko. / Neuter words stay the same.
-- `bie-07` [Na spacerze] Widzę **czarnego** kota. (czarny) ✗ czarny, czarną, czarnym
-  - biernik: przymiotnik: Przy męskim żywotnym słowie przymiotnik ma -ego: czarnego kota. / With a living masculine noun the adjective ends in -ego.
-- `bie-08` [W sklepie] Kupuję **świeży** chleb. (świeży) ✗ świeżego, świeżą, świeżym
-  - biernik: rzecz bez zmian: Chleb to rzecz, więc nic się nie zmienia: świeży chleb. / Bread isn’t alive, so nothing changes.
-- `bie-09` [O zwierzakach] Łatka ma **nową** obrożę. (nowy) ✗ nowa, nowe, nowego
-  - biernik: przymiotnik: Rzeczownik ma -ę, ale przymiotnik ma -ą: nową obrożę. / Noun in -ę, adjective in -ą. Obroża = a collar.
-- `bie-10` [W domu] Czytam **tę** książkę o kotach. (ta) ✗ ta, te, to
-  - biernik: tę: W piśmie: tę książkę. W rozmowie często słychać też „tą książkę”. / Write “tę”. You’ll often hear “tą” in speech.
-- `bie-11` [W kawiarni] Chciałbym prosić o **rachunek**. (rachunek) ✗ rachunku, rachunkiem, rachunka
-  - prosić o + biernik: „Prosić o” łączy się z biernikiem, a rachunek to rzecz, więc bez zmian. / Prosić o takes the accusative; things don’t change.
-- `bie-12` [Na mieście] Znam **sąsiada** z parteru. (sąsiad) ✗ sąsiad, sąsiadem, sąsiadowi
-  - biernik: męskie żywotne: Sąsiad to osoba, więc dostaje -a. Parter to najniższe piętro. / A person, so -a. Parter = the ground floor.
-- `bie-13` [W domu] Łatka czeka na **kolację**. (kolacja) ✗ kolacja, kolacji, kolacją
-  - czekać na + biernik: „Czekać na” łączy się z biernikiem: na kolację. / Czekać na takes the accusative.
-- `bie-14` [Gdy czegoś szukasz] Gdzie jest Mruczek? Nie wiem, ale słyszę **go**. (on) ✗ mu, nim, on
-  - biernik: on → go: Słyszę kogo? Go. „Mu” znaczy „jemu” i pasuje do „daję mu”. / Accusative of on is go; mu is for giving to him.
-- `bie-15` [Gdy czegoś szukasz] Gdzie jest Łatka? Widzę **ją** pod łóżkiem. (ona) ✗ jej, ona, nią
-  - biernik: ona → ją: Widzę ją, ale nie widzę jej. „Jej” pojawia się dopiero po „nie”. / Widzę ją, but nie widzę jej.
-- `bie-16` [O rodzinie] W niedzielę odwiedzam **tatę**. (tata) ✗ tata, tatą, taty
-  - biernik: -a → -ę: „Tata” jest męski, ale odmienia się jak słowa na -a: tatę. / Tata is masculine but declines like other -a words.
-- `bie-17` [U lekarza] Kot musi wziąć **lekarstwo**. (lekarstwo) ✗ lekarstwę, lekarstwem, lekarstwu
-  - biernik: nijakie bez zmian: „Lekarstwo” jest nijakie, więc się nie zmienia. / Neuter, so no change.
-
-### Dopisz końcówkę
-
-- `bie-18` [O zwierzakach] Łatka goni jedną much**ę**. (mucha)
-  - biernik: -a → -ę: Goni kogo? Muchę. „Gonić” to biec za kimś. / Gonić = to chase. Words in -a take -ę.
-- `bie-19` [W kawiarni] Poproszę jedną herbat**ę**. (herbata)
-  - biernik: -a → -ę: Zamawiasz co? Herbatę. / What you order takes -ę if it ends in -a.
-- `bie-20` [O zwierzakach] Sąsiedzi mają małego ps**a**. (pies)
-  - biernik: męskie żywotne: Pies żyje, więc dostaje -a: psa. / Living masculine noun: -a.
-- `bie-21` [O rodzinie] Bardzo lubię twoj**ą** siostrę. (twoja)
-  - biernik: przymiotnik: Słowa opisujące mają -ą, a rzeczownik ma -ę: twoją siostrę. / Describing word in -ą, noun in -ę.
-- `bie-22` [U lekarza] Znam tego lekarz**a**. (lekarz)
-  - biernik: męskie żywotne: Lekarz to osoba, więc dostaje -a: lekarza. / A person, so -a.
-- `bie-23` [W sklepie] Kupiłam drapak i biał**ą** miskę. (biały)
-  - biernik: przymiotnik: Białą miskę: przymiotnik -ą, rzeczownik -ę. Drapak jest do drapania. / Drapak = a scratching post.
-- `bie-24` [Na spacerze] Widzę jakiegoś mężczyzn**ę** z kotem. (mężczyzna)
-  - biernik: -a → -ę: „Mężczyzna” kończy się na -a, więc dostaje -ę, ale mówimy „jakiegoś”. / The noun takes -ę, while the describing word stays masculine.
-
-### Znajdź błąd
-
-- `bie-25` [O zwierzakach] ✗ Mam czarnego kot. → kot → **kota**
-  - biernik: męskie żywotne: Oba słowa się zmieniają: czarnego kota. / Both words have to change.
-- `bie-26` [W kawiarni] ✗ Poproszę kawa i ciasto. → kawa → **kawę**
-  - biernik: -a → -ę: Prosisz o kawę. „Ciasto” jest nijakie, więc zostaje bez zmian. / Kawa changes; ciasto is neuter and doesn’t.
-- `bie-27` [O pracy] ✗ Widzę jej codziennie w pracy. → jej → **ją**
-  - biernik: ona → ją: Widzę ją, ale: nie widzę jej. / Jej only appears here after “nie”.
-- `bie-28` [O rodzinie] ✗ Lubię twoja siostrę. → twoja → **twoją**
-  - biernik: przymiotnik: „Twoja” też się odmienia: twoją siostrę. / The possessive has to change as well.
-- `bie-29` [Na mieście] ✗ Znam ten sąsiada od dawna. → ten → **tego**
-  - biernik: ten → tego: Przy osobie „ten” zmienia się w „tego”: znam tego sąsiada. / With a living masculine noun, ten becomes tego.
-- `bie-30` [W kuchni] ✗ Łatka je mięsę z miski. → mięsę → **mięso**
-  - biernik: nijakie bez zmian: -ę dostają słowa na -a. „Mięso” kończy się na -o, więc się nie zmienia. / Only -a words take -ę.
-
-### Dlaczego tak?
-
-- `bie-31` Mam kota i mam dom. Dlaczego „kota”, ale „dom”? **Kot żyje, a dom to rzecz.** ✗ „Dom” jest rodzaju nijakiego. ✗ „Kota” to liczba mnoga.
-  - żywotne i nieżywotne: W bierniku męskie żywe istoty dostają -a, a nazwy rzeczy zwykle się nie zmieniają. / Living masculine nouns add -a; things usually don’t change.
-- `bie-32` Łatka czeka na kolację. Dlaczego „kolację”? **„Czekać na” łączy się z biernikiem.** ✗ „Na” nigdy nie zmienia słowa. ✗ „Kolację” to liczba mnoga.
-  - czekać na + biernik: Czekać na kogo? na co? Na mamę, na autobus, na kolację. / Learn the verb and its preposition together.
-
-### Posortuj
-
-- `bie-35` Powiedz „Mam…”. Jak zmieni się słowo? **-ę**: kawa, ryba, miska; **-a**: kot, pies, brat; **bez zmian**: dom, mleko, okno
-  - biernik: końcówki: Mam kawę, mam kota, mam dom. / Say each one after “mam” and listen.
-
-### Ile kotów?
-
-- `bie-33` [O zwierzakach] Mam 22 **koty**. (kot) ✗ kotów, kota
-  - 22, 23, 24 → jak 2: Liczy się końcówka liczby: 22 kończy się na 2, więc koty, tak jak dwa koty. / 22 ends in 2, so it works like 2.
-  - Mam jednego kota.
-  - Mam dwa koty.
-  - Mam trzy koty.
-  - Mam cztery koty.
-  - Mam pięć kotów.
-  - Mam sześć kotów.
-  - Mam siedem kotów.
-  - Mam osiem kotów.
-  - Mam dziewięć kotów.
-- `bie-34` [Na spacerze] Widzę 14 **kotów**. (kot) ✗ koty, kota
-  - 12, 13, 14 → jak 5: 12, 13 i 14 to wyjątki: czternaście kotów, choć 24 koty. / 12, 13 and 14 work like 5, not like 2-4.
-  - Widzę jednego kota.
-  - Widzę dwa koty.
-  - Widzę trzy koty.
-  - Widzę cztery koty.
-  - Widzę pięć kotów.
-  - Widzę sześć kotów.
-  - Widzę siedem kotów.
-  - Widzę osiem kotów.
-  - Widzę dziewięć kotów.
-
-### Historia
-
-- `bie-36` [W kuchni] **Obiad Łatki**: Łatka jest głodna. Otwiera **lodówkę** i widzi **rybę**. Obok stoi mleko. Nagle do kuchni wchodzi pies. Łatka patrzy na **psa** i szybko zjada **całą** rybę. Na koniec wypija **mleko** i idzie spać.
-  - lodówkę ✗ lodówka, lodówką: Otwiera co? Lodówkę. / Opens what? Accusative.
-  - rybę ✗ ryba, rybą: Widzi co? Rybę. / Sees what? Accusative.
-  - psa ✗ pies, psem: „Patrzeć na” łączy się z biernikiem. / Patrzeć na takes the accusative.
-  - całą ✗ cała, cały: Przymiotnik ma -ą: całą rybę. / The adjective takes -ą.
-  - mleko ✗ mlekę, mlekiem: Słowa nijakie się nie zmieniają. / Neuter words don’t change.
-  - biernik: Kto? Łatka. Co je, widzi i otwiera? To stoi w bierniku. / What she eats, sees and opens is accusative.
-- `bie-37` [W kawiarni] **Łatka w kawiarni**: Łatka ma **wolną** sobotę. Idzie do kawiarni i zamawia **herbatę**. Kelner przynosi też **ciasto** z kremem. Przy oknie siedzi Mruczek. Łatka dobrze **go** zna, więc macha łapą. Na koniec prosi o **rachunek**.
-  - wolną ✗ wolna, wolny: Ma jaką sobotę? Wolną. Przymiotnik ma -ą. / The adjective takes -ą.
-  - herbatę ✗ herbata, herbatą: Zamawia co? Herbatę. / Orders what? Accusative.
-  - ciasto ✗ ciastę, ciastem: Słowa nijakie się nie zmieniają. / Neuter words don’t change.
-  - go ✗ mu, nim: Zna kogo? Go. / Knows whom? Go.
-  - rachunek ✗ rachunku, rachunkiem: „Prosić o” łączy się z biernikiem, a rzecz się nie zmienia. / Accusative, but things don’t change.
-  - biernik: Zamawianie, kupowanie i proszenie o coś to prawie zawsze biernik. / Ordering, buying and asking for things is nearly always accusative.
-
-## Dopełniacz · Genitive (Filemon, 40)
-
-Mówisz „mam rybę”, ale „nie mam ryby”. Dopełniacz pojawia się po „nie”, po słowach takich jak „dużo” i „kawałek”, po przyimkach do, od, bez, dla, u, z (skąd?) oraz gdy mówisz, czyje coś jest.
-
-*You say “mam rybę” but “nie mam ryby”. Use the genitive after “nie”, after amounts, after do, od, bez, dla, u, z (from), and to say whose something is.*
-
-Imię: Filemon, Filemona, Filemonowi, Filemona, Filemonem, Filemonie, Filemonie!
-
-| Słowo | Końcówka | Przykład |
-|---|---|---|
-| męskie żywotne | -a | kot → kota |
-| męskie rzeczy | -u albo -a | cukier → cukru, ser → sera |
-| żeńskie | -y, -i | ryba → ryby, Łatka → Łatki |
-| nijakie | -a | mleko → mleka |
-| liczba mnoga | -ów albo nic | kotów, ryb, jabłek |
-
-- Nie ma Filemona w domu.
-- To jest miska Filemona.
-- Filemon zjadł kawałek sera.
-
-### Kiedy tego używamy?
-
-- **Gdy czegoś brakuje** (When something is missing): „Nie ma już mleka.” W sklepie i w domu: nie ma, brakuje, nie mam. / At the shop or at home: there isn’t any, we’ve run out.
-- **Na zakupach** (Shopping): „Poproszę kilogram jabłek.” Po kilogramie, butelce, kawałku i „dużo”. / After a kilo, a bottle, a piece, or “a lot”.
-- **Gdy dokądś idziesz** (Going somewhere): „Idę do lekarza, a potem do babci.” „Do” działa z miejscami i z ludźmi. / “Do” works with places and with people.
-- **Życzenia** (Good wishes): „Miłego dnia! Smacznego!” To skrót od „życzę ci miłego dnia”. / Short for “I wish you…”, which takes the genitive.
-- **Gdy mówisz, czyje to jest** (Saying whose it is): „To jest samochód mojego brata.” Po polsku nie ma „’s”. Wystarczy dopełniacz. / Where English uses ’s, Polish uses the genitive.
-
-### English guide
-
-**What it’s for.** The genitive is the “of” and “none” case, and the one you’ll use most after the dictionary form. Think of three ideas: something is missing, something belongs to someone, or you’re giving an amount.
-
-- Nie ma mleka. = There’s no milk.
-- dom Mruczka = Mruczek’s house
-- szklanka wody = a glass of water
-
-**After “nie”.** If a verb normally takes the accusative, adding “nie” switches it to the genitive. Verbs that take another case stay the same.
-
-- Lubię wodę. Nie lubię wody. = I like water. I don’t like water.
-- Mam czas. Nie mam czasu. = I have time. I don’t have time.
-- Nie pomagam bratu. = I’m not helping my brother. (still dative)
-
-**After these prepositions.** Do (to), z (from), bez (without), dla (for), od (from, since) and u (at someone’s place) take the genitive. Z meaning “with” is different: it takes the instrumental.
-
-- Idę do lekarza. = I’m going to the doctor.
-- herbata bez cukru = tea without sugar
-- prezent dla mamy = a present for Mum
-- Mieszkam u babci. = I’m staying at Grandma’s.
-
-**Amounts and numbers.** Use it after measures, after words like dużo (a lot), mało (little) and kilka (a few), and after numbers from 5 up. Watch the last word of a big number: 22, 23 and 24 go back to the ordinary plural, but 12, 13 and 14 don’t.
-
-- kilogram jabłek = a kilo of apples
-- pięć kotów, dwanaście kotów = five cats, twelve cats
-- dwadzieścia dwa koty = twenty-two cats
-
-**The endings.** Words in -a take -y or -i. Neuter words take -a. Living masculine words take -a, and masculine objects take -a or -u. There’s no perfect rule for that last group, so trust your ear. In the plural, many masculine words take -ów and words in -a often just lose the -a.
-
-- woda → wody, babcia → babci = water, grandma
-- kot → kota, chleb → chleba, cukier → cukru = cat, bread, sugar
-- psy → psów, ryby → ryb = dogs, fish
-
-**Verbs and wishes that use it.** A few verbs always take the genitive: szukać (look for), bać się (be afraid of), słuchać (listen to), potrzebować (need). So do good wishes, because życzę (I wish) is understood.
-
-- Szukam kluczy. = I’m looking for my keys.
-- Boję się psa. = I’m afraid of the dog.
-- Miłego dnia! = Have a nice day!
-
-
-### Wybierz formę
-
-- `dop-01` [O zwierzakach] Nie mam **kota**. (kot) ✗ kot, kotem, kocie
-  - przeczenie → dopełniacz: Po „nie mam” jest dopełniacz: nie mam kota. / “Nie” turns what you’d have into the genitive.
-- `dop-02` [W kuchni] W lodówce nie ma **ryby**. (ryba) ✗ rybę, ryba, rybą
-  - przeczenie → dopełniacz: Jest ryba, ale nie ma ryby. Po „nie ma” zawsze jest dopełniacz. / “Nie ma” always takes the genitive.
-- `dop-03` [O zwierzakach] To jest miska mojego **kota**. (kot) ✗ kot, kotu, kotem
-  - czyje? → dopełniacz: Czyja miska? Kota. Właściciel stoi w dopełniaczu. / The owner goes in the genitive.
-- `dop-04` [O zwierzakach] To jest zabawka **Filemona**. (Filemon) ✗ Filemon, Filemonu, Filemonem
-  - czyje? → dopełniacz: Czyja zabawka? Filemona. Imiona męskie dostają -a. / Men’s and tomcats’ names add -a.
-- `dop-05` [Na spacerze] Na dachu śpi dużo **kotów**. (kot) ✗ koty, kotami, kot
-  - ilość → dopełniacz: Po „dużo” jest dopełniacz liczby mnogiej: dużo kotów. / “A lot of” takes the genitive plural.
-- `dop-06` [W sklepie] Poproszę kawałek **sera**. (ser) ✗ ser, seru, serem
-  - ilość → dopełniacz: Kawałek czego? Sera. Tak samo: kawałek chleba. / A piece of what? Ser and chleb take -a.
-- `dop-07` [U lekarza] Jutro idę do **lekarza**. (lekarz) ✗ lekarz, lekarzowi, lekarzem
-  - do + dopełniacz: „Do” zawsze łączy się z dopełniaczem: do lekarza. / “Do” always takes the genitive.
-- `dop-08` [O pracy] Wracam z **pracy** o piątej. (praca) ✗ pracę, pracu, praca
-  - z (skąd?) + dopełniacz: Skąd wracasz? Z pracy. „Z” w znaczeniu „skąd” to dopełniacz. / Z meaning “from” takes the genitive.
-- `dop-09` [W kawiarni] Poproszę herbatę bez **cukru**. (cukier) ✗ cukier, cukra, cukrem
-  - bez + dopełniacz: „Bez” łączy się z dopełniaczem. „Cukier” dostaje -u: cukru. / Bez takes the genitive; cukier becomes cukru.
-- `dop-10` [O rodzinie] To prezent dla **mamy**. (mama) ✗ mamie, mamę, mamą
-  - dla + dopełniacz: Dajesz mamie, ale prezent jest dla mamy. Po „dla” jest dopełniacz. / You give it mamie, but it’s a gift dla mamy.
-- `dop-11` [O zwierzakach] Filemon nie lubi **wody**. (woda) ✗ wodę, woda, wodą
-  - przeczenie → dopełniacz: Lubi wodę, ale nie lubi wody. „Nie” zmienia biernik na dopełniacz. / Negation switches the accusative to the genitive.
-- `dop-12` [Gdy czegoś szukasz] Nie widzę **twojego** samochodu. (twój) ✗ twój, twojemu, twoim
-  - przeczenie → dopełniacz: „Twój” też się odmienia: nie widzę twojego samochodu. / The describing word changes too.
-- `dop-13` [Gdy czegoś szukasz] Szukam **Łatki**. (Łatka) ✗ Łatkę, Łatką, Łatka
-  - szukać + dopełniacz: „Szukać” łączy się z dopełniaczem, nawet bez „nie”: szukam Łatki. / Szukać always takes the genitive.
-- `dop-14` [W sklepie] Poproszę kilogram **jabłek**. (jabłka) ✗ jabłków, jabłkami, jabłko
-  - ilość → dopełniacz: Słowa nijakie zwykle tracą końcówkę w liczbie mnogiej: jabłka → jabłek. / Neuter plurals usually drop the ending.
-- `dop-15` [W sklepie] Kupiłem pięć **ryb**. (ryba) ✗ ryby, rybów, rybę
-  - 5 i więcej → dopełniacz: Dwie ryby, ale pięć ryb. Słowa żeńskie tracą -a. / From 5 up use the genitive plural. Feminine words just drop -a.
-- `dop-16` [O rodzinie] W wakacje mieszkam u **babci**. (babcia) ✗ babcię, babcią, babcia
-  - u + dopełniacz: „U” znaczy „w czyimś domu” i łączy się z dopełniaczem: u babci. / “U” means “at someone’s place”.
-- `dop-17` [Życzenia] Miłego **dnia**! (dzień) ✗ dzień, dniu, dniem
-  - życzyć + dopełniacz: To skrót od „życzę ci miłego dnia”. „Życzyć” łączy się z dopełniaczem. / Short for “I wish you a nice day”.
-- `dop-18` [O zwierzakach] Filemon boi się **psa**. (pies) ✗ pies, psem, psu
-  - bać się + dopełniacz: Bać się kogo? czego? Psa, burzy, dentysty. / Bać się always takes the genitive.
-
-### Dopisz końcówkę
-
-- `dop-19` [Przez telefon] Teraz nie mam czas**u**. (czas)
-  - przeczenie → dopełniacz: „Czas” dostaje w dopełniaczu -u: nie mam czasu. / Many abstract masculine nouns take -u.
-- `dop-20` [W sklepie] Przepraszam, nie ma już mlek**a**. (mleko)
-  - przeczenie → dopełniacz: Słowa nijakie dostają -a: nie ma mleka. / Neuter nouns take -a.
-- `dop-21` To jest dom Mruczk**a**. (Mruczek)
-  - czyje? → dopełniacz: Czyj dom? Mruczka. „E” wypada: Mruczek → Mruczka. / The “e” drops out: Mruczek → Mruczka.
-- `dop-22` [W kawiarni] Poproszę szklankę wod**y**. (woda)
-  - ilość → dopełniacz: Szklankę czego? Wody. / A glass of what? Genitive.
-- `dop-23` [W sklepie] Idę do sklep**u** po chleb. (sklep)
-  - do + dopełniacz: Nazwy miejsc często mają -u: do sklepu, do domu, do parku. / Many places take -u after do.
-- `dop-24` [O rodzinie] To kocyk mojej siostr**y**. (siostra)
-  - czyje? → dopełniacz: Czyj kocyk? Mojej siostry. Kocyk to mały koc. / Kocyk = a small blanket.
-- `dop-25` [Na spacerze] W parku jest wiele ps**ów**. (pies)
-  - ilość → dopełniacz: Po „wiele” jest dopełniacz liczby mnogiej: psów, z „ó”. / The plural ending -ów is always spelled with ó.
-- `dop-26` [W domu] Filemon wyszedł z kuchn**i**. (kuchnia)
-  - z (skąd?) + dopełniacz: Skąd wyszedł? Z kuchni. Tu piszemy jedno „i”. / From where? Kuchnia → kuchni, with a single i.
-
-### Znajdź błąd
-
-- `dop-27` [Przez telefon] ✗ Nie mam czas na kawę. → czas → **czasu**
-  - przeczenie → dopełniacz: Mam czas, ale nie mam czasu. / Negation needs the genitive.
-- `dop-28` [Gdy masz gości] ✗ Dziękuję, nie piję kawę. → kawę → **kawy**
-  - przeczenie → dopełniacz: Piję kawę, ale nie piję kawy. / Accusative becomes genitive after “nie”.
-- `dop-29` [W kuchni] ✗ W domu nie ma mleko. → mleko → **mleka**
-  - przeczenie → dopełniacz: Jest mleko, ale nie ma mleka. / “Nie ma” always takes the genitive.
-- `dop-30` [O rodzinie] ✗ Idę do babcię na obiad. → babcię → **babci**
-  - do + dopełniacz: Odwiedzam babcię, ale idę do babci. / “Do” takes the genitive.
-- `dop-31` [O rodzinie] ✗ Kupiłam kwiaty dla mamie. → mamie → **mamy**
-  - dla + dopełniacz: Kupiłam mamie kwiaty albo kupiłam kwiaty dla mamy. / Either “mamie” without dla, or “dla mamy”.
-- `dop-32` [O zwierzakach] ✗ Moja ciocia ma pięć koty. → koty → **kotów**
-  - 5 i więcej → dopełniacz: Cztery koty, ale pięć kotów. / 2-4 koty, 5 and up kotów.
-
-### Dlaczego tak?
-
-- `dop-33` [Gdy masz gości] Nie jem ryby. Dlaczego „ryby”, a nie „rybę”? **Jest przeczenie, więc biernik zmienia się w dopełniacz.** ✗ „Jeść” zawsze łączy się z dopełniaczem. ✗ Chodzi o kilka ryb.
-  - przeczenie → dopełniacz: Jem rybę, ale nie jem ryby. / It’s the “nie” that changes the case.
-- `dop-34` [Gdy masz gości] Do Filemona przyszło sześć kotów. Dlaczego „kotów”? **Po „sześć” jest dopełniacz liczby mnogiej.** ✗ „Kotów” zależy od „do”. ✗ W zdaniu jest przeczenie.
-  - 5 i więcej → dopełniacz: „Do” łączy się z „Filemona”, a „kotów” zależy od liczby sześć. / Do goes with Filemona; the number decides kotów.
-
-### Posortuj
-
-- `dop-37` Powiedz „Nie ma…”. Jaka będzie końcówka? **-a**: chleb, ser, kot; **-u**: cukier, czas, dom; **-y / -i**: woda, babcia, sól
-  - dopełniacz: końcówki: Chleba, sera, kota; cukru, czasu, domu; wody, babci, soli. / Masculine things split between -a and -u, so learn them by ear.
-- `dop-38` Które przyimki łączą się z dopełniaczem? **dopełniacz**: do, bez, dla, u; **inny przypadek**: przy, nad, pod, o
-  - przyimki: Do domu, bez cukru, dla mamy, u babci, a także: od brata. / Do, bez, dla, u and od always take the genitive.
-
-### Ile kotów?
-
-- `dop-35` [Na spacerze] Na dachu siedzi 25 **kotów**. (kot) ✗ koty, kota
-  - 5 i więcej → dopełniacz: 25 kończy się na 5, więc kotów. Czasownik też się zmienia: siedzą dwa, siedzi pięć. / From 5 up, the verb is singular too: siedzi pięć kotów.
-  - Na dachu siedzi jeden kot.
-  - Na dachu siedzą dwa koty.
-  - Na dachu siedzą trzy koty.
-  - Na dachu siedzą cztery koty.
-  - Na dachu siedzi pięć kotów.
-  - Na dachu siedzi sześć kotów.
-  - Na dachu siedzi siedem kotów.
-  - Na dachu siedzi osiem kotów.
-  - Na dachu siedzi dziewięć kotów.
-- `dop-36` [Na spacerze] Za Filemonem idzie 12 **kotów**. (kot) ✗ koty, kota
-  - 12, 13, 14 → jak 5: 12, 13 i 14 działają jak 5: dwanaście kotów, choć 22 koty. / 12-14 are the exception: they work like 5.
-  - Za Filemonem idzie jeden kot.
-  - Za Filemonem idą dwa koty.
-  - Za Filemonem idą trzy koty.
-  - Za Filemonem idą cztery koty.
-  - Za Filemonem idzie pięć kotów.
-  - Za Filemonem idzie sześć kotów.
-  - Za Filemonem idzie siedem kotów.
-  - Za Filemonem idzie osiem kotów.
-  - Za Filemonem idzie dziewięć kotów.
-
-### Historia
-
-- `dop-39` [W sklepie] **Zakupy Filemona**: Filemon idzie do **sklepu**. W domu nie ma już **mleka**. Kupuje też duży kawałek **sera**. Nie bierze **wody**, bo jej nie lubi. Wraca do **domu** i robi kolację dla **Łatki**.
-  - sklepu ✗ sklep, sklepa: „Do” łączy się z dopełniaczem. / Do takes the genitive.
-  - mleka ✗ mleko, mlekiem: Po „nie ma” jest dopełniacz. / Genitive after “nie ma”.
-  - sera ✗ ser, seru: Kawałek czego? Sera. / A piece of what?
-  - wody ✗ wodę, woda: Po „nie” biernik zmienia się w dopełniacz. / Negation needs the genitive.
-  - domu ✗ dom, doma: Do domu: „dom” dostaje -u. / Dom takes -u.
-  - Łatki ✗ Łatce, Łatkę: „Dla” łączy się z dopełniaczem. / Dla takes the genitive.
-  - dopełniacz: Szukaj wskazówek: do, nie ma, kawałek, nie, dla. / Look for the clues: do, nie ma, kawałek, nie, dla.
-- `dop-40` [Życzenia] **Urodziny babci**: Dziś są urodziny **babci**. Filemon jedzie do niej bez **prezentu**! Po drodze kupuje bukiet **kwiatów**. Babcia ma pięć **kotów**, więc w domu jest głośno. „Wszystkiego **najlepszego**!”, woła Filemon.
-  - babci ✗ babcię, babcią: Czyje urodziny? Babci. / Whose birthday? Genitive.
-  - prezentu ✗ prezent, prezentem: „Bez” łączy się z dopełniaczem. / Bez takes the genitive.
-  - kwiatów ✗ kwiaty, kwiatami: Bukiet czego? Kwiatów. / A bunch of what?
-  - kotów ✗ koty, kota: Od pięciu w górę: kotów. / From 5 up: kotów.
-  - najlepszego ✗ najlepsze, najlepszym: Życzę ci czego? Wszystkiego najlepszego. / Wishes take the genitive.
-  - dopełniacz: Dopełniacz jest wszędzie tam, gdzie po angielsku byłoby „of”, „’s” albo „without”. / It often matches English “of”, “’s” and “without”.
-
-## Miejscownik · Locative (Śnieżka, 38)
-
-Mówisz „kot śpi na kanapie” i „myślę o kocie”. Miejscownik stoi zawsze po przyimku: w, na, przy, po albo o. Przed końcówką -e spółgłoska często się zmienia: kot → kocie, noga → nodze, ręka → ręce.
-
-*You say “na kanapie” and “o kocie”. The locative always follows w, na, przy, po or o. Before the ending -e the consonant often changes.*
-
-Imię: Śnieżka, Śnieżki, Śnieżce, Śnieżkę, Śnieżką, Śnieżce, Śnieżko!
-
-| Słowo | Końcówka | Przykład |
-|---|---|---|
-| większość słów | -e ze zmianą | kot → kocie, stół → stole |
-| męskie i nijakie na k, g, ch | -u | dach → dachu, pudełko → pudełku |
-| żeńskie na -ka, -ga | -ce, -dze | ręka → ręce, noga → nodze |
-| żeńskie miękkie | -i, -y | kuchnia → kuchni, praca → pracy |
-| liczba mnoga | -ach | góry → górach |
-
-- Śnieżka śpi w pudełku.
-- Śnieżka siedzi na oknie.
-- Wszyscy mówią o Śnieżce.
-
-### Kiedy tego używamy?
-
-- **Przez telefon** (On the phone): „Jestem w pracy, a potem będę w domu.” Mówisz, gdzie jesteś. / Saying where you are.
-- **Gdy czegoś szukasz** (Looking for something): „Klucze leżą na stole w kuchni.” Mówisz, gdzie coś leży, stoi albo wisi. / Saying where something is lying, standing or hanging.
-- **Gdy kogoś poznajesz** (Meeting someone): „Mieszkam w Krakowie, pracuję w szkole.” Miasto i miejsce pracy stoją w miejscowniku. / Where you live and work.
-- **W rozmowie** (In conversation): „Myślę o wakacjach.” Mówić, myśleć, marzyć i czytać „o” czymś. / Talking, thinking, dreaming or reading about something.
-- **Gdy się umawiasz** (Making plans): „Spotkajmy się po obiedzie.” „Po” w znaczeniu „później niż”. / “Po” meaning “after”.
-
-### English guide
-
-**What it’s for.** The locative says where something is or what you’re talking about. It’s the only case that never appears without a preposition, so the small word in front is your signal.
-
-- Mieszkam w Krakowie. = I live in Kraków.
-- Rozmawiamy o pracy. = We’re talking about work.
-
-**The prepositions.** W (in), na (on, at), o (about), po (after) and przy (by, next to). Learn them as the locative set.
-
-- Klucze są na stole. = The keys are on the table.
-- Spotkajmy się po obiedzie. = Let’s meet after lunch.
-- Stoję przy drzwiach. = I’m standing by the door.
-
-**Being there or going there.** W and na also work with the accusative when something moves to a place. Ask yourself whether you’re saying where it is (gdzie?) or where it’s going (dokąd?).
-
-- Kot śpi na stole. = The cat is sleeping on the table. (locative)
-- Kot wskoczył na stół. = The cat jumped onto the table. (accusative)
-
-**Three endings.** Most words take -e. Masculine and neuter words after k, g, ch or a soft sound take -u. Feminine words after c or a soft sound take -y or -i. In the plural, almost everything takes -ach.
-
-- w szkole, w oknie = at school, in the window
-- na dachu, w pudełku, w pokoju = on the roof, in the box, in the room
-- w pracy, w kuchni = at work, in the kitchen
-- w górach = in the mountains
-
-**Why the middle of the word changes.** The ending -e softens the consonant before it, in fixed pairs. This looks like a lot on paper, but you probably say most of these already.
-
-- t → ci: kot → o kocie = about the cat
-- d → dzi: woda → w wodzie = in the water
-- k → c: ręka → w ręce = in the hand
-- g → dz: noga → na nodze = on the leg
-- ł → l: szkoła → w szkole = at school
-
-**Words around the noun.** With masculine and neuter nouns, adjectives and “my” end in -ym or -im. With feminine nouns they end in -ej. In the plural it’s -ych or -ich.
-
-- w moim pokoju = in my room
-- w naszej lodówce = in our fridge
-- w moich butach = in my shoes
-
-
-### Wybierz formę
-
-- `mie-01` [O zwierzakach] Kot śpi w **pudełku**. (pudełko) ✗ pudełko, pudełkiem, pudełce
-  - miejscownik: -u po k: Słowa nijakie na -ko dostają -u: w pudełku. / Neuter words in -ko take -u.
-- `mie-02` [W domu] Śnieżka leży na **kanapie**. (kanapa) ✗ kanapę, kanapa, kanapą
-  - gdzie? na + miejscownik: Leży gdzie? Na kanapie. Wskakuje dokąd? Na kanapę. / Where = na kanapie. Where to = na kanapę.
-- `mie-03` [O zwierzakach] Opowiem ci o moim **kocie**. (kot) ✗ kotu, kota, kotem
-  - t → ci: Przed -e „t” zmienia się w „ci”: kot → o kocie. / T softens to ci before -e.
-- `mie-04` [U lekarza] Mam siniaka na **nodze**. (noga) ✗ nogie, nogę, nogą
-  - g → dz: „G” zmienia się w „dz”: noga → na nodze. / G becomes dz. Siniak = a bruise.
-- `mie-05` [Na spacerze] Trzymam smycz w **ręce**. (ręka) ✗ ręki, rękę, ręką
-  - k → c: „K” zmienia się w „c”: ręka → w ręce. / K becomes c. Smycz = a lead.
-- `mie-06` [Gdy kogoś poznajesz] Mieszkam w **Krakowie**. (Kraków) ✗ Krakowu, Kraków, Krakowem
-  - miejscownik: -ie: Kraków → w Krakowie. „Ó” zmienia się w „o”. / The ó turns into o when an ending is added.
-- `mie-07` [Przez telefon] Jestem jeszcze w **pracy**. (praca) ✗ pracę, pracą, pracie
-  - żeńskie na -ca → -y: Słowa żeńskie na -ca dostają -y: w pracy. / Feminine words in -ca take -y.
-- `mie-08` [W domu] Buty stoją przy **drzwiach**. (drzwi) ✗ drzwi, drzwiom, drzwiami
-  - liczba mnoga: -ach: „Drzwi” są zawsze w liczbie mnogiej, więc przy drzwiach. / Drzwi is always plural, so it takes -ach.
-- `mie-09` [Gdy czegoś szukasz] Klucze leżą na **stole**. (stół) ✗ stołu, stół, stołem
-  - ł → l: „Ł” zmienia się w „l”, a „ó” w „o”: stół → na stole. / Two changes: ł → l and ó → o.
-- `mie-10` [O zwierzakach] Rozmawiamy o **Śnieżce**. (Śnieżka) ✗ Śnieżkę, Śnieżki, Śnieżką
-  - k → c: Imiona na -ka też zmieniają „k” w „c”: o Śnieżce. / Names in -ka change too.
-- `mie-11` [O rodzinie] Dzieci są teraz w **szkole**. (szkoła) ✗ szkołę, szkoły, szkołą
-  - ł → l: „Ł” zmienia się w „l”: szkoła → w szkole. / Ł becomes l before -e.
-- `mie-12` [W podróży] W **górach** leży śnieg. (góry) ✗ góry, górami, górom
-  - liczba mnoga: -ach: W liczbie mnogiej miejscownik ma prawie zawsze -ach: w górach. / Locative plurals nearly always end in -ach.
-- `mie-13` [Na spacerze] Kot siedzi na **dachu**. (dach) ✗ dachie, dach, dachem
-  - miejscownik: -u po ch: Po „ch” jest -u: na dachu. / Masculine words in -ch take -u.
-- `mie-14` [Przez telefon] Jestem w **aptece**, kupuję syrop. (apteka) ✗ aptekę, apteki, apteką
-  - k → c: Jak „ręka” i „ręce”: apteka → w aptece. / Same change as ręka → ręce.
-- `mie-15` [O rodzinie] Opowiedz mi o swoim **bracie**. (brat) ✗ bratu, brata, bratem
-  - t → ci: Jak „kot” i „kocie”: brat → o bracie. / Works just like kot → kocie.
-- `mie-16` [Ze znajomymi] Spotkajmy się po **obiedzie**. (obiad) ✗ obiadu, obiadzie, obiad
-  - d → dzi, a → e: Tu zmieniają się dwie rzeczy: obiad → po obiedzie. / Both the d and the vowel change.
-- `mie-17` [Przez telefon] Często myślę o **tobie**. (ty) ✗ ciebie, cię, tobą
-  - o + miejscownik: Myślę o kim? O tobie. „Ciebie” pasuje do „nie widzę ciebie”. / After “o” you say tobie, not ciebie.
-- `mie-18` [Gdy masz gości] Możesz spać w **moim** pokoju. (mój) ✗ mój, mojego, mojemu
-  - miejscownik: moim: Słowo opisujące też się odmienia: w moim pokoju. / The describing word changes too.
-
-### Dopisz końcówkę
-
-- `mie-19` [W domu] Śnieżka siedzi w okn**ie**. (okno)
-  - miejscownik: -ie: Okno → w oknie. „N” mięknie, dlatego piszemy „i”. / The n softens, so you write -ie.
-- `mie-20` [W kuchni] Zupa jest w dużym garnk**u**. (garnek)
-  - miejscownik: -u po k: Po „k” jest -u: garnek → w garnku. / Masculine words in -k take -u.
-- `mie-21` [W domu] Zabawki leżą na podło**dze**. (podłoga)
-  - g → dz: Jak „noga” i „nodze”: podłoga → na podłodze. / Same change as noga → nodze.
-- `mie-22` [W domu] Mucha siedzi na sufi**cie**. (sufit)
-  - t → ci: „T” zmienia się w „ci”: sufit → na suficie. / Sufit = ceiling. T becomes ci.
-- `mie-23` [Gdy kogoś poznajesz] Moja siostra mieszka w Warszaw**ie**. (Warszawa)
-  - miejscownik: -ie: Warszawa → w Warszawie. / Most feminine words take -e or -ie.
-- `mie-24` [Przez telefon] Rozmawiamy o pogo**dzie**. (pogoda)
-  - d → dzi: „D” zmienia się w „dzi”: pogoda → o pogodzie. / D becomes dzi before -e.
-- `mie-25` [W kuchni] Mleko stoi w naszej lodów**ce**. (lodówka)
-  - k → c: „K” zmienia się w „c”: lodówka → w lodówce. / K becomes c before -e.
-- `mie-26` [W podróży] Jestem już na lotnisk**u**. (lotnisko)
-  - miejscownik: -u po k: Jestem gdzie? Na lotnisku. Słowa na -ko dostają -u. / Where are you? Words in -ko take -u.
-
-### Znajdź błąd
-
-- `mie-27` [W domu] ✗ Kot śpi na kanapę. → kanapę → **kanapie**
-  - gdzie? czy dokąd?: Śpi gdzie? Na kanapie. „Na kanapę” można wskoczyć. / Na kanapę is where he jumps, not where he sleeps.
-- `mie-28` [O zwierzakach] ✗ Mówimy o kotu sąsiadki. → kotu → **kocie**
-  - t → ci: Daję kotu, ale mówię o kocie. / Kotu is for giving; after “o” say kocie.
-- `mie-29` [U lekarza] ✗ Mam ranę na nogie. → nogie → **nodze**
-  - g → dz: „G” zawsze zmienia się tu w „dz”: na nodze. / G has to become dz here.
-- `mie-30` [Przez telefon] ✗ Jestem w pracę do piątej. → pracę → **pracy**
-  - gdzie? w + miejscownik: Jestem gdzie? W pracy. „Pracę” się ma albo zmienia. / Where are you? W pracy.
-- `mie-31` [W kuchni] ✗ Śnieżka siedzi na stołu. → stołu → **stole**
-  - ł → l: Nie ma stołu, ale kot siedzi na stole. / Stołu is the genitive; the locative is stole.
-- `mie-32` [Na mieście] ✗ Wczoraj byłam w kino. → kino → **kinie**
-  - miejscownik: -ie: Byłam gdzie? W kinie. „Kino” też się odmienia. / Kino changes like okno → oknie.
-
-### Dlaczego tak?
-
-- `mie-33` Kot wskoczył na stół i leży na stole. Dlaczego raz „stół”, a raz „stole”? **„Wskoczył” mówi dokąd, a „leży” mówi gdzie.** ✗ „Na” można łączyć z każdym przypadkiem. ✗ „Stole” to liczba mnoga.
-  - gdzie? czy dokąd?: Dokąd? Na stół (biernik). Gdzie? Na stole (miejscownik). / Movement to a place: accusative. Being there: locative.
-- `mie-34` Śnieżka ma wstążkę na nodze. Skąd się wzięło „dz” w „nodze”? **Przed końcówką -e „g” zmienia się w „dz”.** ✗ „Nodze” to zdrobnienie od „noga”. ✗ „Noga” jest rodzaju męskiego.
-  - g → dz: Tak samo: podłoga → podłodze, droga → drodze. / The same happens in podłoga and droga.
-
-### Posortuj
-
-- `mie-35` Powiedz „Myślę o…”. Jaka będzie końcówka? **-e**: kot, stół, kanapa; **-u**: dach, pudełko, pokój; **-i / -y**: praca, noc, kuchnia
-  - miejscownik: końcówki: O kocie, stole, kanapie; o dachu, pudełku, pokoju; o pracy, nocy, kuchni. / Say each one after “myślę o” and listen.
-- `mie-36` Co się stanie ze spółgłoską? **k → c**: ręka, apteka, lodówka; **g → dz**: noga, podłoga, droga; **t → ci**: kot, brat, sufit
-  - zmiany spółgłosek: Ręce, aptece, lodówce; nodze, podłodze, drodze; kocie, bracie, suficie. / These three changes cover a huge number of words.
-
-### Historia
-
-- `mie-37` [Gdy czegoś szukasz] **Gdzie jest Śnieżka?**: Śnieżki nie ma na **kanapie**. Nie ma jej też w **kuchni**. Może siedzi na **parapecie**? Nie, tam stoi tylko kwiat. Nagle słychać mruczenie w **szafie**. Śnieżka śpi na moim nowym **swetrze**!
-  - kanapie ✗ kanapę, kanapy: Gdzie? Na kanapie. / Where? Locative.
-  - kuchni ✗ kuchnię, kuchnie: Gdzie? W kuchni. / Where? Locative.
-  - parapecie ✗ parapetu, parapet: „T” zmienia się w „ci”. / Parapet = windowsill. T → ci.
-  - szafie ✗ szafę, szafy: Gdzie? W szafie. / Where? Locative.
-  - swetrze ✗ swetru, sweter: „R” zmienia się w „rz”: sweter → na swetrze. / R becomes rz before -e.
-  - miejscownik: Na pytanie „gdzie?” odpowiada miejscownik po „w” i „na”. / Where something is: w or na plus the locative.
-- `mie-38` [W podróży] **Wakacje Śnieżki**: Śnieżka jest na **wakacjach**. Mieszka w małym **hotelu** przy **plaży**. Rano spaceruje po **piasku**, a wieczorem siedzi w **restauracji** i marzy o **rybie**.
-  - wakacjach ✗ wakacje, wakacjami: Liczba mnoga ma -ach. / Plural: -ach.
-  - hotelu ✗ hotel, hotelem: Po „l” jest -u: w hotelu. / After l the ending is -u.
-  - plaży ✗ plażę, plażą: Po „ż” jest -y: przy plaży. / After ż the ending is -y.
-  - piasku ✗ piasek, piaskiem: Po „k” jest -u: po piasku. / After k the ending is -u.
-  - restauracji ✗ restaurację, restauracją: Słowa na -cja mają -cji. / Words in -cja end in -cji.
-  - rybie ✗ rybę, ryby: Marzy o czym? O rybie. / Dreams about what? Locative.
-  - miejscownik: Każde słowo stoi tu po przyimku: na, w, przy, po, o. / Each blank follows na, w, przy, po or o.
-
-## Narzędnik · Instrumental (Puszek, 37)
-
-Mówisz „bawię się z kotem” i „jestem nauczycielem”. Narzędnik mówi: z kim, czym, kim ktoś jest oraz gdzie coś jest, gdy użyjesz pod, nad, za, przed lub między.
-
-*You say “z kotem” and “jestem nauczycielem”. Use it for who you’re with, what you use, what someone is, and position with pod, nad, za, przed, między.*
-
-Imię: Puszek, Puszka, Puszkowi, Puszka, Puszkiem, Puszku, Puszku!
-
-| Słowo | Końcówka | Przykład |
-|---|---|---|
-| męskie i nijakie | -em | kot → kotem, okno → oknem |
-| po k i g | -iem | Puszek → Puszkiem, pociąg → pociągiem |
-| żeńskie i słowa na -a | -ą | mama → mamą, kolega → kolegą |
-| liczba mnoga | -ami | koty → kotami |
-| wyjątki | -mi | dzieci → dziećmi, przyjaciele → przyjaciółmi |
-
-- Bawię się z Puszkiem.
-- Puszek śpi pod łóżkiem.
-- Puszek jest kotem domowym.
-
-### Kiedy tego używamy?
-
-- **Gdy mówisz o pracy** (Talking about work): „Jestem nauczycielką, a mój mąż jest kucharzem.” Po „jestem” zawód stoi w narzędniku. / After “jestem”, your job is instrumental.
-- **W kawiarni** (At a café): „Poproszę kawę z mlekiem.” „Z” w znaczeniu „razem z”. / “Z” meaning “with”.
-- **W podróży** (Travelling): „Jadę autobusem, a potem pociągiem.” Bez „z” i bez „w”. Sama końcówka wystarczy. / No word for “by”. The ending does the job.
-- **Ze znajomymi** (With friends): „Idę do kina z siostrą i kolegą.” Mówisz, z kim coś robisz. / Saying who you’re doing something with.
-- **Gdy czegoś szukasz** (Looking for something): „Kapcie są pod łóżkiem.” Pod, nad, za, przed i między mówią, gdzie coś jest. / Under, above, behind, in front of, between.
-
-### English guide
-
-**What it’s for.** The instrumental has four main jobs: who or what you’re with, what you use, what someone is, and certain positions such as “under” and “behind”.
-
-- Bawię się z kotem. = I’m playing with the cat.
-- Piszę długopisem. = I’m writing with a pen.
-- Jestem lekarką. = I’m a doctor. (a woman speaking)
-- Kot śpi pod łóżkiem. = The cat is sleeping under the bed.
-
-**The endings.** This is one of the easiest cases. Masculine and neuter words take -em, spelled -iem after k and g. Every word in -a takes -ą, including men such as kolega. In the plural it’s nearly always -ami.
-
-- brat → bratem, pociąg → pociągiem = brother, train
-- mama → mamą, kolega → kolegą = mum, colleague
-- koty → kotami, dzieci → dziećmi = cats, children (an exception)
-
-**With: use z.** When you mean “together with” or “containing”, use z plus the instrumental. Careful: z can also mean “from”, and then it takes the genitive.
-
-- kawa z mlekiem = coffee with milk
-- Wracam z kolegą. = I’m coming back with a friend.
-- Wracam z pracy. = I’m coming back from work. (genitive)
-
-**By and with a tool: no z.** For transport, tools and payment, the ending does the whole job. Don’t add a preposition.
-
-- Jadę autobusem. = I’m going by bus.
-- Jem łyżką. = I’m eating with a spoon.
-- Płacę kartą. = I’m paying by card.
-
-**Saying what someone is.** After “to be” and “to become”, a job or role goes in the instrumental. If you start with to jest, use the dictionary form. Adjectives on their own don’t change.
-
-- Mój brat jest kucharzem. = My brother is a cook.
-- To jest kucharz. = This is a cook.
-- Jestem zmęczony. = I’m tired. (a man speaking)
-
-**Under, above, in front, behind, between.** Pod, nad, przed, za and między take the instrumental for position. When something moves there, pod, nad, przed and za take the accusative.
-
-- Samochód stoi przed domem. = The car is in front of the house.
-- Puszek śpi za lodówką. = Puszek is sleeping behind the fridge.
-- Kot wchodzi pod łóżko. = The cat is going under the bed. (accusative)
-
-
-### Wybierz formę
-
-- `nar-01` [O zwierzakach] Bawię się z **kotem**. (kot) ✗ kota, kotu, kot
-  - z (z kim?) + narzędnik: Z kim się bawisz? Z kotem. / Z meaning “with” takes the instrumental.
-- `nar-02` [O pracy] Jestem **nauczycielem**. (nauczyciel) ✗ nauczyciel, nauczyciela, nauczycielowi
-  - być + narzędnik: Kim jesteś? Nauczycielem. Po „być” rzeczownik jest w narzędniku. / What you are goes in the instrumental.
-- `nar-03` [W domu] Kot siedzi pod **stołem**. (stół) ✗ stół, stole, stołu
-  - gdzie? pod + narzędnik: Siedzi gdzie? Pod stołem. Wchodzi dokąd? Pod stół. / Where it is: pod stołem. Where it goes: pod stół.
-- `nar-04` [O pracy] Moja siostra jest **lekarką**. (lekarka) ✗ lekarka, lekarkę, lekarce
-  - być + narzędnik: Kim jest? Lekarką. Słowa na -a dostają -ą. / Words in -a take -ą.
-- `nar-05` [W podróży] Jadę do pracy **autobusem**. (autobus) ✗ z autobusem, autobusie, autobus
-  - czym? narzędnik bez „z”: Czym jedziesz? Autobusem. Bez żadnego przyimka. / For transport, no preposition at all.
-- `nar-06` [W kawiarni] Poproszę kawę z **mlekiem**. (mleko) ✗ mlekem, mleku, mleko
-  - po k: -iem: Po „k” piszemy -iem: z mlekiem. / After k you need the i: -iem.
-- `nar-07` [O pracy] Zwykle piszę **długopisem**. (długopis) ✗ z długopisem, długopisie, długopisowi
-  - czym? narzędnik bez „z”: Czym piszesz? Długopisem. „Z” mówi o towarzystwie, nie o narzędziu. / Tools go without “z”. Z is for company.
-- `nar-08` [Gdy kogoś poznajesz] Interesuję się **historią**. (historia) ✗ historię, historii, historia
-  - interesować się + narzędnik: Interesować się kim? czym? Historią, muzyką, kotami. / Interesować się always takes the instrumental.
-- `nar-09` [O zwierzakach] Puszek opiekuje się **małym** kotkiem. (mały) ✗ mały, małego, małemu
-  - narzędnik: przymiotnik: Opiekować się kim? Małym kotkiem. Przymiotnik ma -ym albo -im. / Opiekować się = to look after. Adjectives take -ym or -im.
-- `nar-10` [O zwierzakach] Rozmawiam z **Puszkiem**. (Puszek) ✗ Puszkem, Puszka, Puszkowi
-  - po k: -iem: Puszek → z Puszkiem. „E” wypada, a po „k” jest -iem. / The e drops out, and after k the ending is -iem.
-- `nar-11` [Przez telefon] Samochód stoi przed **domem**. (dom) ✗ domu, dom, domie
-  - gdzie? przed + narzędnik: Stoi gdzie? Przed domem. / Position with przed takes the instrumental.
-- `nar-12` [Na spacerze] Idę na spacer z **mamą**. (mama) ✗ mamę, mamie, mama
-  - z (z kim?) + narzędnik: Z kim idziesz? Z mamą. Pisz -ą, nie -om. / It sounds like “-om”, but it’s spelled -ą.
-- `nar-13` [W kawiarni] Poproszę kanapkę z **serem**. (ser) ✗ seru, ser, serze
-  - z (z czym?) + narzędnik: Z czym? Z serem. Ale bez sera. / Z serem (with), but bez sera (without).
-- `nar-14` [Ze znajomymi] Pójdziesz ze **mną** do weterynarza? (ja) ✗ mnie, mi, ja
-  - z (z kim?) + narzędnik: Z kim? Ze mną. „Ze” ułatwia wymowę. / Z becomes ze to make it easier to say.
-- `nar-15` [Gdy kogoś poznajesz] Kiedyś chcę zostać **weterynarzem**. (weterynarz) ✗ weterynarz, weterynarza, weterynarzowi
-  - zostać + narzędnik: „Zostać kimś” działa jak „być kimś”: weterynarzem. / Zostać (to become) works like być.
-- `nar-16` [O rodzinie] Puszek bawi się z **dziećmi**. (dzieci) ✗ dzieciami, dzieci, dzieciom
-  - wyjątek: -mi: To wyjątek: z dziećmi, z ludźmi, z przyjaciółmi. / A few words take -mi, not -ami.
-- `nar-17` [Gdy czegoś szukasz] Piłka jest między **szafą** a ścianą. (szafa) ✗ szafę, szafie, szafy
-  - gdzie? między + narzędnik: Gdzie? Między szafą a ścianą. Oba słowa mają -ą. / Both things you’re between take the instrumental.
-
-### Dopisz końcówkę
-
-- `nar-18` [W kuchni] Jem zupę dużą łyżk**ą**. (łyżka)
-  - czym? narzędnik bez „z”: Czym jem? Łyżką, nie „z łyżką”. / A tool, so no “z”.
-- `nar-19` [Gdy czegoś szukasz] Puszek śpi za lodówk**ą**. (lodówka)
-  - gdzie? za + narzędnik: Śpi gdzie? Za lodówką. / Behind what? Instrumental.
-- `nar-20` [Gdy kogoś poznajesz] Dzień dobry, jestem pana sąsiad**em**. (sąsiad)
-  - być + narzędnik: Kim jestem? Sąsiadem. / What you are: instrumental.
-- `nar-21` [W podróży] Jadę do babci pociąg**iem**. (pociąg)
-  - po g: -iem: Po „g” piszemy -iem: pociągiem. / After g you need the i: -iem.
-- `nar-22` [Przez telefon] Rozmawiam z brat**em**. (brat)
-  - z (z kim?) + narzędnik: Z kim? Z bratem. / With whom? Instrumental.
-- `nar-23` [O zwierzakach] Kot bawi się małą piłk**ą**. (piłka)
-  - czym? narzędnik bez „z”: Bawi się czym? Piłką. Tutaj oba słowa mają -ą: małą piłką. / In this case both the adjective and noun end in -ą.
-- `nar-24` [Na spacerze] Nad naszym dom**em** lata ptak. (dom)
-  - gdzie? nad + narzędnik: Gdzie lata? Nad domem. / Above what? Instrumental.
-- `nar-25` [W kuchni] Lubię chleb z masł**em**. (masło)
-  - z (z czym?) + narzędnik: Z czym? Z masłem. / With what? Neuter words take -em.
-
-### Znajdź błąd
-
-- `nar-26` [O pracy] ✗ Jestem nauczyciel w tej szkole. → nauczyciel → **nauczycielem**
-  - być + narzędnik: Kim jestem? Nauczycielem. Bardzo częsta pomyłka. / A very common slip: your job needs the instrumental.
-- `nar-27` [Gdy czegoś szukasz] ✗ Kot śpi pod łóżko. → łóżko → **łóżkiem**
-  - gdzie? pod + narzędnik: Śpi gdzie? Pod łóżkiem. „Pod łóżko” można wejść. / Pod łóżko is where he goes; pod łóżkiem is where he is.
-- `nar-28` [Ze znajomymi] ✗ Idę do kina z kolegem. → kolegem → **kolegą**
-  - słowa na -a → -ą: „Kolega” kończy się na -a, więc odmienia się tak: z kolegą. / Kolega is a man, but it declines like other -a words.
-- `nar-29` [O pracy] ✗ Moja mama jest lekarka. → lekarka → **lekarką**
-  - być + narzędnik: Kim jest mama? Lekarką. Ale: „To jest lekarka”. / Mama jest lekarką, but “To jest lekarka”.
-- `nar-30` [Przez telefon] ✗ Rozmawiam z moja siostrą. → moja → **moją**
-  - narzędnik: przymiotnik: „Moja” też się odmienia: z moją siostrą. / The possessive takes -ą as well.
-- `nar-31` [Gdy kogoś poznajesz] ✗ Od dziecka interesuję się muzykę. → muzykę → **muzyką**
-  - interesować się + narzędnik: Lubię muzykę, ale interesuję się muzyką. / Lubić takes the accusative, interesować się the instrumental.
-
-### Dlaczego tak?
-
-- `nar-32` Puszek jest kotem. To jest kot. Dlaczego raz „kotem”, a raz „kot”? **Po „ktoś jest” jest narzędnik, a po „to jest” mianownik.** ✗ „Kotem” to biernik. ✗ Drugie zdanie jest błędne.
-  - być czy to jest?: Jestem Polakiem, ale: to jest Polak. / “To jest…” keeps the dictionary form.
-- `nar-33` [O pracy] Wracam z pracy z kolegą. Dlaczego „z pracy”, ale „z kolegą”? **Pierwsze „z” znaczy „skąd”, a drugie „z kim”.** ✗ Po „z” można wybrać dowolny przypadek. ✗ „Z kolegą” to dopełniacz.
-  - dwa znaczenia „z”: Z = skąd? Dopełniacz. Z = z kim? Narzędnik. / Z = from takes the genitive; z = with takes the instrumental.
-
-### Posortuj
-
-- `nar-34` Powiedz „Idę z…”. Jaka będzie końcówka? **-em**: kot, brat, syn; **-iem**: Puszek, wujek, Mruczek; **-ą**: mama, kolega, Łatka
-  - narzędnik: końcówki: Po „k” i „g” jest -iem, a każde słowo na -a dostaje -ą, także „kolega”. / K and g take -iem; anything in -a takes -ą.
-- `nar-35` Co znaczy „z”? **razem z**: z kotem, z mlekiem, z bratem; **skąd?**: z pracy, z Krakowa, ze szkoły
-  - dwa znaczenia „z”: Razem z kimś: narzędnik. Skąd: dopełniacz. / With: instrumental. From: genitive.
-
-### Historia
-
-- `nar-36` [O pracy] **Puszek w pracy**: Puszek jest **kelnerem**. Codziennie jeździ do pracy **tramwajem**. Najczęściej podaje kawę z **mlekiem**. Kiedy nikt nie patrzy, śpi pod **stołem**. Po pracy spotyka się z **Łatką**.
-  - kelnerem ✗ kelner, kelnera: Kim jest? Kelnerem. / What he is: instrumental.
-  - tramwajem ✗ z tramwajem, tramwaju: Czym jeździ? Tramwajem, bez „z”. / Transport goes without “z”.
-  - mlekiem ✗ mleku, mlekem: Z czym? Z mlekiem. / With what? After k: -iem.
-  - stołem ✗ stół, stole: Śpi gdzie? Pod stołem. / Where? Under the table.
-  - Łatką ✗ Łatkę, Łatki: Z kim? Z Łatką. / With whom? Instrumental.
-  - narzędnik: Kim? Czym? Z kim? Pod czym? Na te pytania odpowiada narzędnik. / What he is, how he travels, who he’s with: all instrumental.
-- `nar-37` [Ze znajomymi] **Piknik**: Puszek idzie na piknik z **przyjaciółmi**. Siadają pod **drzewem**. Łatka kroi chleb **nożem**. Jedzą kanapki z **serem**. Nad **nimi** lata motyl. Puszek jest bardzo **szczęśliwy**.
-  - przyjaciółmi ✗ przyjacielami, przyjaciół: To wyjątek: z przyjaciółmi. / An exception with -mi.
-  - drzewem ✗ drzewie, drzewa: Pod czym? Pod drzewem. / Under what? Instrumental.
-  - nożem ✗ z nożem, nożu: Czym kroi? Nożem. „Ó” zmienia się w „o”. / A tool, so no “z”. The ó becomes o.
-  - serem ✗ seru, serze: Z czym? Z serem. / With what? Instrumental.
-  - nimi ✗ nich, im: Nad kim? Nad nimi. / Above whom? Nimi.
-  - szczęśliwy ✗ szczęśliwym, szczęśliwego: Sam przymiotnik po „jest” zostaje w mianowniku. / An adjective alone after jest keeps its basic form.
-  - narzędnik: Jest kelnerem, ale jest szczęśliwy: odmienia się rzeczownik, nie sam przymiotnik. / After być, nouns change but a lone adjective doesn’t.
-
-## Posiadanie · Possession (Kluska, 37)
-
-„Mój, twój, nasz, wasz” i „swój” odmieniają się jak przymiotniki. „Jego, jej, ich” nigdy się nie zmieniają. Gdy rzecz należy do podmiotu, mówimy „swój”: Kluska je ze swojej miski.
-
-*Mój, twój, nasz, wasz and swój change like adjectives. Jego, jej and ich never change. When the thing belongs to the subject of the sentence, use swój.*
-
-Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
-
-| Kto? | ten / ta / to | Kilka: osoby / inne |
-|---|---|---|
-| ja | mój / moja / moje | moi / moje |
-| ty | twój / twoja / twoje | twoi / twoje |
-| my | nasz / nasza / nasze | nasi / nasze |
-| wy | wasz / wasza / wasze | wasi / wasze |
-| on, ona, oni | jego, jej, ich | zawsze tak samo |
-
-- Czyja to miska? Kluski.
-- Kluska śpi na swoim kocu.
-- Lubię Kluskę i jej ogon.
-
-### Kiedy tego używamy?
-
-- **Gdy masz gości** (When you have guests): „Czyja to kurtka?” „Czyj”, „czyja” i „czyje” pasują do rzeczy, nie do właściciela. / Whose: it matches the thing, not the owner.
-- **Gdy mówisz o rodzinie** (Talking about family): „Moi rodzice i moja siostra mieszkają w Gdańsku.” Dla grupy z mężczyzną: moi, twoi, nasi. / Groups with a man in them take moi, twoi, nasi.
-- **Gdy opowiadasz o kimś** (Telling a story about someone): „Tomek spotkał swoją żonę w pracy.” „Jego żonę” znaczyłoby żonę innego mężczyzny! / “Jego żonę” would mean another man’s wife!
-- **Gdy czegoś szukasz** (Looking for something): „Nie mogę znaleźć swoich kluczy.” Klucze są twoje, więc „swoich”. / They’re your own keys, so swoich.
-
-### English guide
-
-**Mój, twój, nasz, wasz.** My, your, our and your (plural) match the thing that’s owned, not the owner. A man says moja kotka and a woman says mój kot.
-
-- mój kot, moja kotka, moje łóżko = my cat, my female cat, my bed
-- nasz dom, nasza kuchnia, nasze mieszkanie = our house, our kitchen, our flat
-
-**Jego, jej, ich.** His, her and their never change. That makes them the easiest ones to use.
-
-- jego kot, jego siostra = his cat, his sister
-- Rozmawiam z jej bratem. = I’m talking with her brother.
-- To jest ich samochód. = This is their car.
-
-**Swój: one’s own.** Use swój when the thing belongs to whoever is doing the action. It works for I, you, he, she, we and they. English often can’t show this difference, but in Polish it changes the meaning.
-
-- Kluska je ze swojej miski. = Kluska is eating from her own bowl.
-- Kluska je z jej miski. = Kluska is eating from her bowl. (another cat’s)
-- Lubię swoją pracę. = I like my job.
-
-**Where swój can’t go.** Swój points back to the subject, so it can’t describe the subject itself. If the owned thing is the one doing the action, use mój, jego and so on.
-
-- Moja siostra mieszka w Poznaniu. = My sister lives in Poznań.
-- Odwiedzam swoją siostrę. = I’m visiting my sister.
-
-**They change case too.** Mój, twój, nasz, wasz and swój take adjective endings to match the noun. Work out the noun’s case first.
-
-- Nie widzę mojej torby. = I can’t see my bag. (genitive)
-- Idę z moim bratem. = I’m going with my brother. (instrumental)
-- w naszym domu = in our house (locative)
-
-**Whose, and groups of people.** Whose is czyj, czyja or czyje, again matching the thing. In the plural, groups of people that include a man get a special form: moi, nasi, wasi. Everything else is moje, nasze, wasze.
-
-- Czyja jest ta miska? = Whose bowl is this?
-- Nasi rodzice lubią koty. = Our parents like cats.
-- Nasze koty lubią ryby. = Our cats like fish.
-
-
-### Wybierz formę
-
-- `pos-01` [O zwierzakach] **Czyja** jest ta miska? ✗ Czyj, Czyje
-  - czyj + rodzaj: Ta miska, więc „czyja”. Pytanie pasuje do rzeczy, nie do właściciela. / It matches the thing, not the owner.
-- `pos-02` [Na spacerze] **Czyj** jest ten kot? ✗ Czyja, Czyje
-  - czyj + rodzaj: Ten kot, więc „czyj”. / Kot is masculine, so czyj.
-- `pos-03` [Gdy masz gości] **Czyje** jest to krzesło? ✗ Czyj, Czyja
-  - czyj + rodzaj: To krzesło, więc „czyje”. / Krzesło is neuter, so czyje.
-- `pos-04` [O zwierzakach] To jest **moja** kotka. (ja) ✗ mój, moje
-  - mój + rodzaj: Ta kotka, więc „moja”. / Kotka is feminine, so moja.
-- `pos-05` [O zwierzakach] Kluska je ze **swojej** miski. (swój) {To miska Kluski.} ✗ swoją, swoja, swoim
-  - swój + przypadek: Miska jest jej własna, a po „z” (skąd?) jest dopełniacz: ze swojej. / Her own bowl, and z meaning “from” takes the genitive.
-- `pos-06` [O zwierzakach] Mruczek ma własną miskę i je tylko **ze swojej** miski. ✗ z jego, z niego, ze swoją
-  - swój czy jego?: Własna miska to „swoja”. „Z jego miski” znaczyłoby: z miski innego kota. / “Z jego miski” is correct only if the bowl belongs to another cat.
-- `pos-07` [O zwierzakach] To jest Mruczek, a to **jego** kocyk. (on) ✗ swój, jej, ich
-  - swój czy jego?: Kocyk jest tu podmiotem, a „swój” nie opisuje podmiotu. Mówimy „jego kocyk”. / Swój can’t describe the subject itself.
-- `pos-08` [O zwierzakach] To jest Kluska, a to **jej** zabawki. (ona) ✗ swoje, jego, ją
-  - jego, jej, ich: Zabawki Kluski to „jej zabawki”. „Jej” nigdy się nie zmienia. / Jej never changes, even with a plural.
-- `pos-09` [O rodzinie] To są moi rodzice, a to **ich** dom. (oni) ✗ im, swój, nich
-  - jego, jej, ich: Dom rodziców to „ich dom”. / Their = ich.
-- `pos-10` [Gdy masz gości] Dzieci, gdzie są **wasze** buty? (wy) ✗ wasi, wasz, swoje
-  - nasi czy nasze?: Buty to rzeczy, więc „wasze”. „Wasi” jest dla osób, np. wasi koledzy. / Wasi is only for groups of people that include a man.
-- `pos-11` [O pracy] Lubię **swoją** pracę. (swój) ✗ swoja, swój, swojej
-  - swój + przypadek: Lubię co? Swoją pracę. „Moją pracę” też jest poprawne. / With “I”, both swoją and moją are fine.
-- `pos-12` [O zwierzakach] **Nasze** koty śpią cały dzień. (my) ✗ Nasi, Nasz, Swoje
-  - nasi czy nasze?: Koty to nie osoby, więc „nasze”. / Cats aren’t people, grammatically at least, so nasze.
-- `pos-13` [O rodzinie] **Nasi** rodzice mieszkają w Gdańsku. (my) ✗ Nasze, Nasz, Swoi
-  - nasi czy nasze?: Rodzice to osoby, a wśród nich jest mężczyzna, więc „nasi”. / A group of people with a man in it takes nasi.
-- `pos-14` [Gdy czegoś szukasz] Nie widzę **mojej** torby. (moja) ✗ moją, moja, mój
-  - mój + przypadek: Po „nie” jest dopełniacz: nie widzę mojej torby. / Negation needs the genitive, and mój changes with it.
-- `pos-15` [O rodzinie] Idę do kina z **moim** bratem. (mój) ✗ mój, mojego, mojemu
-  - mój + przypadek: Z kim? Z moim bratem. To narzędnik. / With whom? Instrumental: moim.
-- `pos-16` [Gdy masz gości] Przepraszam, czy to **twoja** kurtka? (ty) ✗ twój, twoje, ciebie
-  - mój + rodzaj: Ta kurtka, więc „twoja”. / Kurtka is feminine, so twoja.
-- `pos-17` [O rodzinie] Znasz Kluskę? To pokój **jej** siostry. (ona) ✗ swojej, ją, jego
-  - jego, jej, ich: Siostra Kluski to „jej siostra”. „Jej” zostaje takie samo w każdym przypadku. / Jej stays the same in every case.
-
-### Dopisz końcówkę
-
-- `pos-18` [O zwierzakach] Kluska czeka na swoj**ą** panią. (swój)
-  - swój + przypadek: Czeka na kogo? Na swoją panią. To biernik. / Waiting for her own human: accusative.
-- `pos-19` [Gdy masz gości] To jest nasz**e** mieszkanie. (nasz)
-  - mój + rodzaj: To mieszkanie, więc „nasze”. / Mieszkanie is neuter, so nasze.
-- `pos-20` [Gdy czegoś szukasz] Czyj**a** jest ta książka? (czyj)
-  - czyj + rodzaj: Ta książka, więc „czyja”. / Książka is feminine, so czyja.
-- `pos-21` [O zwierzakach] Opowiadam o mo**im** kocie. (mój)
-  - mój + przypadek: O kim? O moim kocie. To miejscownik. / About whom? Locative: moim.
-- `pos-22` [O rodzinie] Jeszcze nie znam twoj**ego** brata. (twój)
-  - mój + przypadek: Nie znam kogo? Twojego brata. / Masculine genitive: -ego.
-- `pos-23` [Na spacerze] Idę na spacer z nasz**ym** psem. (nasz)
-  - mój + przypadek: Z kim? Z naszym psem. Po „sz” piszemy -ym. / Instrumental. After sz it’s -ym, not -im.
-- `pos-24` [Gdy masz gości] Jaka ładna jest wasz**a** kuchnia! (wasz)
-  - mój + rodzaj: Ta kuchnia, więc „wasza”. / Kuchnia is feminine, so wasza.
-
-### Znajdź błąd
-
-- `pos-25` [O zwierzakach] ✗ Mruczek ma własne łóżko i śpi tylko w jego łóżku. → jego → **swoim**
-  - swój czy jego?: Łóżko jest Mruczka, więc „w swoim”. „W jego łóżku” znaczy: w łóżku kogoś innego. / His own bed is swoim. “Jego” would be another cat’s bed.
-- `pos-26` [O zwierzakach] ✗ To jest mój kotka. → mój → **moja**
-  - mój + rodzaj: Ta kotka, więc „moja kotka”. Nieważne, kto mówi. / It follows the cat’s gender, not the speaker’s.
-- `pos-27` [Na mieście] ✗ To jest ichni samochód. → ichni → **ich**
-  - jego, jej, ich: „Ichni” słychać czasem w domu, ale w starannej polszczyźnie mówimy „ich”. / You may have heard “ichni” at home, but the standard form is ich.
-- `pos-28` [O zwierzakach] ✗ Kluska myje jej łapki przed snem. {Kluska myje własne łapki.} → jej → **swoje**
-  - swój czy jego?: Myje własne łapki, więc „swoje”. „Jej łapki” to łapki innej kotki. / Her own paws: swoje. “Jej” points to another cat.
-- `pos-29` [O rodzinie] ✗ Nasze rodzice lubią koty. → Nasze → **Nasi**
-  - nasi czy nasze?: Rodzice to osoby, a wśród nich jest mężczyzna: nasi rodzice. / People including a man: nasi, moi, twoi, wasi.
-- `pos-30` [O rodzinie] ✗ Swoja siostra mieszka w Poznaniu. {Mówisz o własnej siostrze.} → Swoja → **Moja**
-  - swój nie opisuje podmiotu: Siostra jest tu podmiotem, a „swój” nie może opisywać podmiotu. / Swój can’t go with the subject, so say moja.
-- `pos-31` [Ze znajomymi] ✗ Idę na koncert z mój kolegą. → mój → **moim**
-  - mój + przypadek: „Mój” też się odmienia: z moim kolegą. / The possessive takes the instrumental too.
-
-### Dlaczego tak?
-
-- `pos-32` Łatka lubi Kluskę i jej miskę. Czyja to miska? **Kluski, bo o własnej misce Łatki powiemy „swoją”.** ✗ Łatki, bo Łatka jest podmiotem. ✗ Obu kotek, bo „jej” to liczba mnoga.
-  - swój czy jego?: Łatka lubi swoją miskę = własną. Łatka lubi jej miskę = miskę Kluski. / Swoją would mean Łatka’s own bowl.
-- `pos-33` [O rodzinie] Rozmawiam z jego siostrą. Dlaczego „jego” się nie zmienia? **„Jego”, „jej” i „ich” nigdy się nie odmieniają.** ✗ „Siostra” jest rodzaju męskiego. ✗ Po „z” nic się nie odmienia.
-  - jego, jej, ich: Jego siostra, jego siostrę, z jego siostrą. Zawsze „jego”. / It’s the same in every case.
-
-### Posortuj
-
-- `pos-34` [Gdy czegoś szukasz] Czyj, czyja czy czyje? **czyj**: kot, pokój, szalik; **czyja**: miska, torba, mysz; **czyje**: dziecko, łóżko, imię
-  - czyj + rodzaj: Czyj kot, czyja miska, czyje dziecko. Uwaga: czyja mysz. / It follows gender. Watch out for mysz: feminine.
-- `pos-35` Które słowa się odmieniają? **odmienia się**: mój, nasz, swój, twój; **nigdy**: jego, jej, ich
-  - jego, jej, ich: O moim, o naszym, o swoim, ale zawsze: jego, jej, ich. / Only jego, jej and ich stay the same.
-
-### Historia
-
-- `pos-36` [O zwierzakach] **Miska Kluski**: Kluska je tylko ze **swojej** miski. Mruczek jest łakomy. Zjadł już **swój** obiad i patrzy na jedzenie Kluski. „To **moja** miska!”, krzyczy Kluska. „A gdzie jest **twoja**?” Mruczek pokazuje łapą. No tak, **jego** miska jest pusta.
-  - swojej ✗ swoją, swoja: Skąd je? Ze swojej miski. To dopełniacz. / From her own bowl: genitive.
-  - swój ✗ swojego, swoim: Zjadł co? Swój obiad. Obiad to rzecz, więc bez zmian. / Accusative, and a thing doesn’t change.
-  - moja ✗ mój, moje: Ta miska, więc „moja”. / Miska is feminine.
-  - twoja ✗ twój, twoje: Nadal chodzi o miskę: twoja. / Still about the bowl, so feminine.
-  - jego ✗ swoja, jej: Miska jest podmiotem, więc nie „swoja”, tylko „jego”. / Swój can’t describe the subject.
-  - swój czy jego?: „Swój” wskazuje na podmiot zdania, ale nigdy go nie opisuje. / Swój points back to the subject but never describes it.
-- `pos-37` [Gdy czegoś szukasz] **Zgubiony szalik**: Kluska znalazła szalik. „**Czyj** jest ten szalik?”, pyta. „Może Łatki? Nie, **jej** szalik jest czerwony.” „To szalik **naszych** sąsiadów!”, mówi Puszek. Sąsiedzi bardzo się cieszą, bo lubią **swój** szalik. Dają Klusce rybę za **jej** pomoc.
-  - Czyj ✗ Czyja, Czyje: Ten szalik, więc „czyj”. / Szalik is masculine.
-  - jej ✗ swój, ją: Szalik Łatki to „jej szalik”. / Łatka’s scarf: jej.
-  - naszych ✗ nasi, naszymi: Szalik kogo? Naszych sąsiadów. To dopełniacz. / Genitive plural: naszych.
-  - swój ✗ swoim, swojego: Lubią co? Swój szalik. To rzecz, więc bez zmian. / Accusative, and a thing doesn’t change.
-  - jej ✗ swoją, ją: Pomaga Kluska, a podmiotem są sąsiedzi, więc „jej”. / The neighbours are the subject, but the help is Kluska’s.
-  - czyj?: Zawsze pytaj: kto jest podmiotem i do kogo należy ta rzecz? / Ask who the subject is, and who owns the thing.
 
 ## Który przypadek? · Which case? (Szarlotka, 48)
 
@@ -1248,6 +349,887 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
   - Mamo ✗ Mamę, Mamy: Mówi prosto do mamy. To wołacz. / Speaking to mum: vocative.
   - wszystkie przypadki: A Szarlotka, która to wszystko robi, jest w mianowniku. / And Szarlotka, who does it all, is nominative. That’s all seven cases.
 
+## Biernik · Accusative (Łatka, 37)
+
+Mówisz „mam kota”, ale „mam dom”. W bierniku słowa na -a dostają -ę. Męskie żywe istoty dostają -a, a męskie rzeczy i słowa nijakie zostają bez zmian.
+
+*You say “mam kota” but “mam dom”. Words in -a change to -ę. Living masculine nouns add -a. Masculine things and neuter words don’t change.*
+
+Imię: Łatka, Łatki, Łatce, Łatkę, Łatką, Łatce, Łatko!
+
+| Słowo | Biernik | Przykład |
+|---|---|---|
+| żeńskie na -a | -ę | ryba → rybę |
+| męskie żywotne | -a | kot → kota, pies → psa |
+| męskie rzeczy | bez zmian | dom → dom |
+| nijakie | bez zmian | mleko → mleko |
+| przymiotnik | -ą / -ego / bez zmian | nową, czarnego, świeży, małe |
+
+- Łatka je rybę.
+- Mam czarnego kota.
+- Widzę Łatkę na drzewie.
+
+### Kiedy tego używamy?
+
+- **W kawiarni** (At a café): „Poproszę kawę i ciasto.” Po „poproszę” mówisz, co zamawiasz. / After “poproszę”, what you order is accusative.
+- **W sklepie** (At the shop): „Biorę tę czerwoną kurtkę.” Kupujesz, bierzesz albo wybierasz coś. / Buying, taking or choosing something.
+- **Gdy mówisz, co masz** (Saying what you have): „Mam brata, siostrę i psa.” Tak opowiadasz o rodzinie i zwierzakach. / Handy for talking about family and pets.
+- **Gdy mówisz, co lubisz** (Saying what you like): „Lubię zieloną herbatę.” Po „lubię”, „kocham” i „wolę” jest biernik. / Lubić, kochać and woleć all take the accusative.
+- **Gdy na kogoś czekasz** (Waiting for someone): „Czekam na siostrę.” „Czekać na” i „prosić o” też łączą się z biernikiem. / Czekać na and prosić o take it too.
+
+### English guide
+
+**What it’s for.** The accusative marks what the action lands on: the thing you see, have, want, eat, buy or like. English shows this with word order (“the cat sees the dog”). Polish shows it with the ending, so you can move the words around without changing who does what.
+
+- Kot widzi psa. = The cat sees the dog.
+- Psa widzi kot. = It’s the cat that sees the dog.
+
+**Three endings to know.** Words in -a change to -ę. Living masculine words (people and animals) add -a. Everything else stays as it is: masculine objects and neuter words.
+
+- kawa → Piję kawę. = I’m drinking coffee.
+- kot → Mam kota. = I have a cat.
+- chleb, mleko → Kupuję chleb i mleko. = I’m buying bread and milk.
+
+**Adjectives and “my”.** They change with the noun. Feminine: -ą on the adjective, -ę on the noun. Living masculine: -ego on the adjective, -a on the noun.
+
+- Lubię twoją siostrę. = I like your sister.
+- Widzę czarnego kota. = I see a black cat.
+- Kupuję świeży chleb. = I’m buying fresh bread.
+
+**Him, her, it.** Pronouns have their own forms: go for “him”, ją for “her”. After a preposition they start with n: niego, nią.
+
+- Widzę go. Widzę ją. = I see him. I see her.
+- Czekam na niego. = I’m waiting for him.
+
+**Small words that ask for it.** Some verbs come with a preposition plus the accusative. It’s easiest to learn each as a whole phrase.
+
+- Czekam na siostrę. = I’m waiting for my sister.
+- Proszę o rachunek. = I’d like the bill, please.
+- Dziękuję za kolację. = Thank you for dinner.
+
+**Two things that switch it off.** With “nie”, the accusative becomes the genitive. And from 5 up, the number takes over and asks for the genitive as well. 2, 3 and 4 keep the ordinary plural.
+
+- Mam kota. Nie mam kota. = I have a cat. I don’t have a cat.
+- Piję kawę. Nie piję kawy. = I drink coffee. I don’t drink coffee.
+- Mam dwa koty. Mam pięć kotów. = I have two cats. I have five cats.
+
+
+### Wybierz formę
+
+- `bie-01` [O zwierzakach] Kot je **rybę**. (ryba) ✗ ryba, rybą, rybie
+  - biernik: -a → -ę: Kot je co? Rybę. Słowa na -a dostają w bierniku -ę. / What does he eat? Words in -a take -ę.
+- `bie-02` [O zwierzakach] Mam **kota**. (kot) ✗ kot, kotem, kotu
+  - biernik: męskie żywotne: Kot żyje, więc jako męski żywotny dostaje -a: mam kota. / Living masculine nouns add -a.
+- `bie-03` [O zwierzakach] Mój brat ma **psa**. (pies) ✗ pies, piesa, psem
+  - biernik: męskie żywotne: „Pies” gubi „ie”, kiedy się odmienia: psa, psem, psy. / The “ie” in pies drops out in other forms.
+- `bie-04` [Gdy czegoś szukasz] Widzę **Łatkę** na drzewie. (Łatka) ✗ Łatka, Łatką, Łatce
+  - biernik: -a → -ę: Imiona też się odmieniają: Łatka, ale widzę Łatkę. / Names change too.
+- `bie-05` [W kawiarni] Poproszę **kawę** z mlekiem. (kawa) ✗ kawa, kawą, kawie
+  - biernik: -a → -ę: Prosisz o co? O kawę. Po „poproszę” to, co zamawiasz, stoi w bierniku. / What you order goes in the accusative.
+- `bie-06` [O zwierzakach] Łatka pije **mleko**. (mleko) ✗ mlekę, mlekiem, mleku
+  - biernik: nijakie bez zmian: Słowa nijakie nie zmieniają się w bierniku: pije mleko. / Neuter words stay the same.
+- `bie-07` [Na spacerze] Widzę **czarnego** kota. (czarny) ✗ czarny, czarną, czarnym
+  - biernik: przymiotnik: Przy męskim żywotnym słowie przymiotnik ma -ego: czarnego kota. / With a living masculine noun the adjective ends in -ego.
+- `bie-08` [W sklepie] Kupuję **świeży** chleb. (świeży) ✗ świeżego, świeżą, świeżym
+  - biernik: rzecz bez zmian: Chleb to rzecz, więc nic się nie zmienia: świeży chleb. / Bread isn’t alive, so nothing changes.
+- `bie-09` [O zwierzakach] Łatka ma **nową** obrożę. (nowy) ✗ nowa, nowe, nowego
+  - biernik: przymiotnik: Rzeczownik ma -ę, ale przymiotnik ma -ą: nową obrożę. / Noun in -ę, adjective in -ą. Obroża = a collar.
+- `bie-10` [W domu] Czytam **tę** książkę o kotach. (ta) ✗ ta, te, to
+  - biernik: tę: W piśmie: tę książkę. W rozmowie często słychać też „tą książkę”. / Write “tę”. You’ll often hear “tą” in speech.
+- `bie-11` [W kawiarni] Chciałbym prosić o **rachunek**. (rachunek) ✗ rachunku, rachunkiem, rachunka
+  - prosić o + biernik: „Prosić o” łączy się z biernikiem, a rachunek to rzecz, więc bez zmian. / Prosić o takes the accusative; things don’t change.
+- `bie-12` [Na mieście] Znam **sąsiada** z parteru. (sąsiad) ✗ sąsiad, sąsiadem, sąsiadowi
+  - biernik: męskie żywotne: Sąsiad to osoba, więc dostaje -a. Parter to najniższe piętro. / A person, so -a. Parter = the ground floor.
+- `bie-13` [W domu] Łatka czeka na **kolację**. (kolacja) ✗ kolacja, kolacji, kolacją
+  - czekać na + biernik: „Czekać na” łączy się z biernikiem: na kolację. / Czekać na takes the accusative.
+- `bie-14` [Gdy czegoś szukasz] Gdzie jest Mruczek? Nie wiem, ale słyszę **go**. (on) ✗ mu, nim, on
+  - biernik: on → go: Słyszę kogo? Go. „Mu” znaczy „jemu” i pasuje do „daję mu”. / Accusative of on is go; mu is for giving to him.
+- `bie-15` [Gdy czegoś szukasz] Gdzie jest Łatka? Widzę **ją** pod łóżkiem. (ona) ✗ jej, ona, nią
+  - biernik: ona → ją: Widzę ją, ale nie widzę jej. „Jej” pojawia się dopiero po „nie”. / Widzę ją, but nie widzę jej.
+- `bie-16` [O rodzinie] W niedzielę odwiedzam **tatę**. (tata) ✗ tata, tatą, taty
+  - biernik: -a → -ę: „Tata” jest męski, ale odmienia się jak słowa na -a: tatę. / Tata is masculine but declines like other -a words.
+- `bie-17` [U lekarza] Kot musi wziąć **lekarstwo**. (lekarstwo) ✗ lekarstwę, lekarstwem, lekarstwu
+  - biernik: nijakie bez zmian: „Lekarstwo” jest nijakie, więc się nie zmienia. / Neuter, so no change.
+- `bie-18` [O zwierzakach] Łatka goni jedną **muchę**. (mucha) ✗ mucha, muchą, muchy
+  - biernik: -a → -ę: Goni kogo? Muchę. „Gonić” to biec za kimś. / Gonić = to chase. Words in -a take -ę.
+- `bie-19` [W kawiarni] Poproszę jedną **herbatę**. (herbata) ✗ herbatą, herbata, herbaty
+  - biernik: -a → -ę: Zamawiasz co? Herbatę. / What you order takes -ę if it ends in -a.
+- `bie-20` [O zwierzakach] Sąsiedzi mają małego **psa**. (pies) ✗ pies, piesa, psem
+  - biernik: męskie żywotne: Pies żyje, więc dostaje -a: psa. / Living masculine noun: -a.
+- `bie-21` [O rodzinie] Bardzo lubię **twoją** siostrę. (twoja) ✗ twoja, twoję, twojej
+  - biernik: przymiotnik: Słowa opisujące mają -ą, a rzeczownik ma -ę: twoją siostrę. / Describing word in -ą, noun in -ę.
+- `bie-22` [U lekarza] Znam tego **lekarza**. (lekarz) ✗ lekarz, lekarzem, lekarzowi
+  - biernik: męskie żywotne: Lekarz to osoba, więc dostaje -a: lekarza. / A person, so -a.
+- `bie-23` [W sklepie] Kupiłam drapak i **białą** miskę. (biały) ✗ biała, białę, białej
+  - biernik: przymiotnik: Białą miskę: przymiotnik -ą, rzeczownik -ę. Drapak jest do drapania. / Drapak = a scratching post.
+- `bie-24` [Na spacerze] Widzę jakiegoś **mężczyznę** z kotem. (mężczyzna) ✗ mężczyzna, mężczyzny, mężczyzną
+  - biernik: -a → -ę: „Mężczyzna” kończy się na -a, więc dostaje -ę, ale mówimy „jakiegoś”. / The noun takes -ę, while the describing word stays masculine.
+
+### Znajdź błąd
+
+- `bie-25` [O zwierzakach] ✗ Mam czarnego kot. → kot → **kota**
+  - biernik: męskie żywotne: Oba słowa się zmieniają: czarnego kota. / Both words have to change.
+- `bie-26` [W kawiarni] ✗ Poproszę kawa i ciasto. → kawa → **kawę**
+  - biernik: -a → -ę: Prosisz o kawę. „Ciasto” jest nijakie, więc zostaje bez zmian. / Kawa changes; ciasto is neuter and doesn’t.
+- `bie-27` [O pracy] ✗ Widzę jej codziennie w pracy. → jej → **ją**
+  - biernik: ona → ją: Widzę ją, ale: nie widzę jej. / Jej only appears here after “nie”.
+- `bie-28` [O rodzinie] ✗ Lubię twoja siostrę. → twoja → **twoją**
+  - biernik: przymiotnik: „Twoja” też się odmienia: twoją siostrę. / The possessive has to change as well.
+- `bie-29` [Na mieście] ✗ Znam ten sąsiada od dawna. → ten → **tego**
+  - biernik: ten → tego: Przy osobie „ten” zmienia się w „tego”: znam tego sąsiada. / With a living masculine noun, ten becomes tego.
+- `bie-30` [W kuchni] ✗ Łatka je mięsę z miski. → mięsę → **mięso**
+  - biernik: nijakie bez zmian: -ę dostają słowa na -a. „Mięso” kończy się na -o, więc się nie zmienia. / Only -a words take -ę.
+
+### Dlaczego tak?
+
+- `bie-31` Mam kota i mam dom. Dlaczego „kota”, ale „dom”? **Kot żyje, a dom to rzecz.** ✗ „Dom” jest rodzaju nijakiego. ✗ „Kota” to liczba mnoga.
+  - żywotne i nieżywotne: W bierniku męskie żywe istoty dostają -a, a nazwy rzeczy zwykle się nie zmieniają. / Living masculine nouns add -a; things usually don’t change.
+- `bie-32` Łatka czeka na kolację. Dlaczego „kolację”? **„Czekać na” łączy się z biernikiem.** ✗ „Na” nigdy nie zmienia słowa. ✗ „Kolację” to liczba mnoga.
+  - czekać na + biernik: Czekać na kogo? na co? Na mamę, na autobus, na kolację. / Learn the verb and its preposition together.
+
+### Posortuj
+
+- `bie-35` Powiedz „Mam…”. Jak zmieni się słowo? **-ę**: kawa, ryba, miska; **-a**: kot, pies, brat; **bez zmian**: dom, mleko, okno
+  - biernik: końcówki: Mam kawę, mam kota, mam dom. / Say each one after “mam” and listen.
+
+### Ile kotów?
+
+- `bie-33` [O zwierzakach] Mam 22 **koty**. (kot) ✗ kotów, kota
+  - 22, 23, 24 → jak 2: Liczy się końcówka liczby: 22 kończy się na 2, więc koty, tak jak dwa koty. / 22 ends in 2, so it works like 2.
+  - Mam jednego kota.
+  - Mam dwa koty.
+  - Mam trzy koty.
+  - Mam cztery koty.
+  - Mam pięć kotów.
+  - Mam sześć kotów.
+  - Mam siedem kotów.
+  - Mam osiem kotów.
+  - Mam dziewięć kotów.
+- `bie-34` [Na spacerze] Widzę 14 **kotów**. (kot) ✗ koty, kota
+  - 12, 13, 14 → jak 5: 12, 13 i 14 to wyjątki: czternaście kotów, choć 24 koty. / 12, 13 and 14 work like 5, not like 2-4.
+  - Widzę jednego kota.
+  - Widzę dwa koty.
+  - Widzę trzy koty.
+  - Widzę cztery koty.
+  - Widzę pięć kotów.
+  - Widzę sześć kotów.
+  - Widzę siedem kotów.
+  - Widzę osiem kotów.
+  - Widzę dziewięć kotów.
+
+### Historia
+
+- `bie-36` [W kuchni] **Obiad Łatki**: Łatka jest głodna. Otwiera **lodówkę** i widzi **rybę**. Obok stoi mleko. Nagle do kuchni wchodzi pies. Łatka patrzy na **psa** i szybko zjada **całą** rybę. Na koniec wypija **mleko** i idzie spać.
+  - lodówkę ✗ lodówka, lodówką: Otwiera co? Lodówkę. / Opens what? Accusative.
+  - rybę ✗ ryba, rybą: Widzi co? Rybę. / Sees what? Accusative.
+  - psa ✗ pies, psem: „Patrzeć na” łączy się z biernikiem. / Patrzeć na takes the accusative.
+  - całą ✗ cała, cały: Przymiotnik ma -ą: całą rybę. / The adjective takes -ą.
+  - mleko ✗ mlekę, mlekiem: Słowa nijakie się nie zmieniają. / Neuter words don’t change.
+  - biernik: Kto? Łatka. Co je, widzi i otwiera? To stoi w bierniku. / What she eats, sees and opens is accusative.
+- `bie-37` [W kawiarni] **Łatka w kawiarni**: Łatka ma **wolną** sobotę. Idzie do kawiarni i zamawia **herbatę**. Kelner przynosi też **ciasto** z kremem. Przy oknie siedzi Mruczek. Łatka dobrze **go** zna, więc macha łapą. Na koniec prosi o **rachunek**.
+  - wolną ✗ wolna, wolny: Ma jaką sobotę? Wolną. Przymiotnik ma -ą. / The adjective takes -ą.
+  - herbatę ✗ herbata, herbatą: Zamawia co? Herbatę. / Orders what? Accusative.
+  - ciasto ✗ ciastę, ciastem: Słowa nijakie się nie zmieniają. / Neuter words don’t change.
+  - go ✗ mu, nim: Zna kogo? Go. / Knows whom? Go.
+  - rachunek ✗ rachunku, rachunkiem: „Prosić o” łączy się z biernikiem, a rzecz się nie zmienia. / Accusative, but things don’t change.
+  - biernik: Zamawianie, kupowanie i proszenie o coś to prawie zawsze biernik. / Ordering, buying and asking for things is nearly always accusative.
+
+## Dopełniacz · Genitive (Filemon, 40)
+
+Mówisz „mam rybę”, ale „nie mam ryby”. Dopełniacz pojawia się po „nie”, po słowach takich jak „dużo” i „kawałek”, po przyimkach do, od, bez, dla, u, z (skąd?) oraz gdy mówisz, czyje coś jest.
+
+*You say “mam rybę” but “nie mam ryby”. Use the genitive after “nie”, after amounts, after do, od, bez, dla, u, z (from), and to say whose something is.*
+
+Imię: Filemon, Filemona, Filemonowi, Filemona, Filemonem, Filemonie, Filemonie!
+
+| Słowo | Końcówka | Przykład |
+|---|---|---|
+| męskie żywotne | -a | kot → kota |
+| męskie rzeczy | -u albo -a | cukier → cukru, ser → sera |
+| żeńskie | -y, -i | ryba → ryby, Łatka → Łatki |
+| nijakie | -a | mleko → mleka |
+| liczba mnoga | -ów albo nic | kotów, ryb, jabłek |
+
+- Nie ma Filemona w domu.
+- To jest miska Filemona.
+- Filemon zjadł kawałek sera.
+
+### Kiedy tego używamy?
+
+- **Gdy czegoś brakuje** (When something is missing): „Nie ma już mleka.” W sklepie i w domu: nie ma, brakuje, nie mam. / At the shop or at home: there isn’t any, we’ve run out.
+- **Na zakupach** (Shopping): „Poproszę kilogram jabłek.” Po kilogramie, butelce, kawałku i „dużo”. / After a kilo, a bottle, a piece, or “a lot”.
+- **Gdy dokądś idziesz** (Going somewhere): „Idę do lekarza, a potem do babci.” „Do” działa z miejscami i z ludźmi. / “Do” works with places and with people.
+- **Życzenia** (Good wishes): „Miłego dnia! Smacznego!” To skrót od „życzę ci miłego dnia”. / Short for “I wish you…”, which takes the genitive.
+- **Gdy mówisz, czyje to jest** (Saying whose it is): „To jest samochód mojego brata.” Po polsku nie ma „’s”. Wystarczy dopełniacz. / Where English uses ’s, Polish uses the genitive.
+
+### English guide
+
+**What it’s for.** The genitive is the “of” and “none” case, and the one you’ll use most after the dictionary form. Think of three ideas: something is missing, something belongs to someone, or you’re giving an amount.
+
+- Nie ma mleka. = There’s no milk.
+- dom Mruczka = Mruczek’s house
+- szklanka wody = a glass of water
+
+**After “nie”.** If a verb normally takes the accusative, adding “nie” switches it to the genitive. Verbs that take another case stay the same.
+
+- Lubię wodę. Nie lubię wody. = I like water. I don’t like water.
+- Mam czas. Nie mam czasu. = I have time. I don’t have time.
+- Nie pomagam bratu. = I’m not helping my brother. (still dative)
+
+**After these prepositions.** Do (to), z (from), bez (without), dla (for), od (from, since) and u (at someone’s place) take the genitive. Z meaning “with” is different: it takes the instrumental.
+
+- Idę do lekarza. = I’m going to the doctor.
+- herbata bez cukru = tea without sugar
+- prezent dla mamy = a present for Mum
+- Mieszkam u babci. = I’m staying at Grandma’s.
+
+**Amounts and numbers.** Use it after measures, after words like dużo (a lot), mało (little) and kilka (a few), and after numbers from 5 up. Watch the last word of a big number: 22, 23 and 24 go back to the ordinary plural, but 12, 13 and 14 don’t.
+
+- kilogram jabłek = a kilo of apples
+- pięć kotów, dwanaście kotów = five cats, twelve cats
+- dwadzieścia dwa koty = twenty-two cats
+
+**The endings.** Words in -a take -y or -i. Neuter words take -a. Living masculine words take -a, and masculine objects take -a or -u. There’s no perfect rule for that last group, so trust your ear. In the plural, many masculine words take -ów and words in -a often just lose the -a.
+
+- woda → wody, babcia → babci = water, grandma
+- kot → kota, chleb → chleba, cukier → cukru = cat, bread, sugar
+- psy → psów, ryby → ryb = dogs, fish
+
+**Verbs and wishes that use it.** A few verbs always take the genitive: szukać (look for), bać się (be afraid of), słuchać (listen to), potrzebować (need). So do good wishes, because życzę (I wish) is understood.
+
+- Szukam kluczy. = I’m looking for my keys.
+- Boję się psa. = I’m afraid of the dog.
+- Miłego dnia! = Have a nice day!
+
+
+### Wybierz formę
+
+- `dop-01` [O zwierzakach] Nie mam **kota**. (kot) ✗ kot, kotem, kocie
+  - przeczenie → dopełniacz: Po „nie mam” jest dopełniacz: nie mam kota. / “Nie” turns what you’d have into the genitive.
+- `dop-02` [W kuchni] W lodówce nie ma **ryby**. (ryba) ✗ rybę, ryba, rybą
+  - przeczenie → dopełniacz: Jest ryba, ale nie ma ryby. Po „nie ma” zawsze jest dopełniacz. / “Nie ma” always takes the genitive.
+- `dop-03` [O zwierzakach] To jest miska mojego **kota**. (kot) ✗ kot, kotu, kotem
+  - czyje? → dopełniacz: Czyja miska? Kota. Właściciel stoi w dopełniaczu. / The owner goes in the genitive.
+- `dop-04` [O zwierzakach] To jest zabawka **Filemona**. (Filemon) ✗ Filemon, Filemonu, Filemonem
+  - czyje? → dopełniacz: Czyja zabawka? Filemona. Imiona męskie dostają -a. / Men’s and tomcats’ names add -a.
+- `dop-05` [Na spacerze] Na dachu śpi dużo **kotów**. (kot) ✗ koty, kotami, kot
+  - ilość → dopełniacz: Po „dużo” jest dopełniacz liczby mnogiej: dużo kotów. / “A lot of” takes the genitive plural.
+- `dop-06` [W sklepie] Poproszę kawałek **sera**. (ser) ✗ ser, seru, serem
+  - ilość → dopełniacz: Kawałek czego? Sera. Tak samo: kawałek chleba. / A piece of what? Ser and chleb take -a.
+- `dop-07` [U lekarza] Jutro idę do **lekarza**. (lekarz) ✗ lekarz, lekarzowi, lekarzem
+  - do + dopełniacz: „Do” zawsze łączy się z dopełniaczem: do lekarza. / “Do” always takes the genitive.
+- `dop-08` [O pracy] Wracam z **pracy** o piątej. (praca) ✗ pracę, pracu, praca
+  - z (skąd?) + dopełniacz: Skąd wracasz? Z pracy. „Z” w znaczeniu „skąd” to dopełniacz. / Z meaning “from” takes the genitive.
+- `dop-09` [W kawiarni] Poproszę herbatę bez **cukru**. (cukier) ✗ cukier, cukra, cukrem
+  - bez + dopełniacz: „Bez” łączy się z dopełniaczem. „Cukier” dostaje -u: cukru. / Bez takes the genitive; cukier becomes cukru.
+- `dop-10` [O rodzinie] To prezent dla **mamy**. (mama) ✗ mamie, mamę, mamą
+  - dla + dopełniacz: Dajesz mamie, ale prezent jest dla mamy. Po „dla” jest dopełniacz. / You give it mamie, but it’s a gift dla mamy.
+- `dop-11` [O zwierzakach] Filemon nie lubi **wody**. (woda) ✗ wodę, woda, wodą
+  - przeczenie → dopełniacz: Lubi wodę, ale nie lubi wody. „Nie” zmienia biernik na dopełniacz. / Negation switches the accusative to the genitive.
+- `dop-12` [Gdy czegoś szukasz] Nie widzę **twojego** samochodu. (twój) ✗ twój, twojemu, twoim
+  - przeczenie → dopełniacz: „Twój” też się odmienia: nie widzę twojego samochodu. / The describing word changes too.
+- `dop-13` [Gdy czegoś szukasz] Szukam **Łatki**. (Łatka) ✗ Łatkę, Łatką, Łatka
+  - szukać + dopełniacz: „Szukać” łączy się z dopełniaczem, nawet bez „nie”: szukam Łatki. / Szukać always takes the genitive.
+- `dop-14` [W sklepie] Poproszę kilogram **jabłek**. (jabłka) ✗ jabłków, jabłkami, jabłko
+  - ilość → dopełniacz: Słowa nijakie zwykle tracą końcówkę w liczbie mnogiej: jabłka → jabłek. / Neuter plurals usually drop the ending.
+- `dop-15` [W sklepie] Kupiłem pięć **ryb**. (ryba) ✗ ryby, rybów, rybę
+  - 5 i więcej → dopełniacz: Dwie ryby, ale pięć ryb. Słowa żeńskie tracą -a. / From 5 up use the genitive plural. Feminine words just drop -a.
+- `dop-16` [O rodzinie] W wakacje mieszkam u **babci**. (babcia) ✗ babcię, babcią, babcia
+  - u + dopełniacz: „U” znaczy „w czyimś domu” i łączy się z dopełniaczem: u babci. / “U” means “at someone’s place”.
+- `dop-17` [Życzenia] Miłego **dnia**! (dzień) ✗ dzień, dniu, dniem
+  - życzyć + dopełniacz: To skrót od „życzę ci miłego dnia”. „Życzyć” łączy się z dopełniaczem. / Short for “I wish you a nice day”.
+- `dop-18` [O zwierzakach] Filemon boi się **psa**. (pies) ✗ pies, psem, psu
+  - bać się + dopełniacz: Bać się kogo? czego? Psa, burzy, dentysty. / Bać się always takes the genitive.
+- `dop-19` [Przez telefon] Teraz nie mam **czasu**. (czas) ✗ czas, czasa, czasem
+  - przeczenie → dopełniacz: „Czas” dostaje w dopełniaczu -u: nie mam czasu. / Many abstract masculine nouns take -u.
+- `dop-20` [W sklepie] Przepraszam, nie ma już **mleka**. (mleko) ✗ mleko, mleku, mlekiem
+  - przeczenie → dopełniacz: Słowa nijakie dostają -a: nie ma mleka. / Neuter nouns take -a.
+- `dop-21` To jest dom **Mruczka**. (Mruczek) ✗ Mruczek, Mruczeka, Mruczkowi
+  - czyje? → dopełniacz: Czyj dom? Mruczka. „E” wypada: Mruczek → Mruczka. / The “e” drops out: Mruczek → Mruczka.
+- `dop-22` [W kawiarni] Poproszę szklankę **wody**. (woda) ✗ wodę, woda, wodą
+  - ilość → dopełniacz: Szklankę czego? Wody. / A glass of what? Genitive.
+- `dop-23` [W sklepie] Idę do **sklepu** po chleb. (sklep) ✗ sklep, sklepa, sklepie
+  - do + dopełniacz: Nazwy miejsc często mają -u: do sklepu, do domu, do parku. / Many places take -u after do.
+- `dop-24` [O rodzinie] To kocyk mojej **siostry**. (siostra) ✗ siostrze, siostrę, siostra
+  - czyje? → dopełniacz: Czyj kocyk? Mojej siostry. Kocyk to mały koc. / Kocyk = a small blanket.
+- `dop-25` [Na spacerze] W parku jest wiele **psów**. (pies) ✗ psy, piesów, psuw
+  - ilość → dopełniacz: Po „wiele” jest dopełniacz liczby mnogiej: psów, z „ó”. / The plural ending -ów is always spelled with ó.
+- `dop-26` [W domu] Filemon wyszedł z **kuchni**. (kuchnia) ✗ kuchnii, kuchnię, kuchnia
+  - z (skąd?) + dopełniacz: Skąd wyszedł? Z kuchni. Tu piszemy jedno „i”. / From where? Kuchnia → kuchni, with a single i.
+
+### Znajdź błąd
+
+- `dop-27` [Przez telefon] ✗ Nie mam czas na kawę. → czas → **czasu**
+  - przeczenie → dopełniacz: Mam czas, ale nie mam czasu. / Negation needs the genitive.
+- `dop-28` [Gdy masz gości] ✗ Dziękuję, nie piję kawę. → kawę → **kawy**
+  - przeczenie → dopełniacz: Piję kawę, ale nie piję kawy. / Accusative becomes genitive after “nie”.
+- `dop-29` [W kuchni] ✗ W domu nie ma mleko. → mleko → **mleka**
+  - przeczenie → dopełniacz: Jest mleko, ale nie ma mleka. / “Nie ma” always takes the genitive.
+- `dop-30` [O rodzinie] ✗ Idę do babcię na obiad. → babcię → **babci**
+  - do + dopełniacz: Odwiedzam babcię, ale idę do babci. / “Do” takes the genitive.
+- `dop-31` [O rodzinie] ✗ Kupiłam kwiaty dla mamie. → mamie → **mamy**
+  - dla + dopełniacz: Kupiłam mamie kwiaty albo kupiłam kwiaty dla mamy. / Either “mamie” without dla, or “dla mamy”.
+- `dop-32` [O zwierzakach] ✗ Moja ciocia ma pięć koty. → koty → **kotów**
+  - 5 i więcej → dopełniacz: Cztery koty, ale pięć kotów. / 2-4 koty, 5 and up kotów.
+
+### Dlaczego tak?
+
+- `dop-33` [Gdy masz gości] Nie jem ryby. Dlaczego „ryby”, a nie „rybę”? **Jest przeczenie, więc biernik zmienia się w dopełniacz.** ✗ „Jeść” zawsze łączy się z dopełniaczem. ✗ Chodzi o kilka ryb.
+  - przeczenie → dopełniacz: Jem rybę, ale nie jem ryby. / It’s the “nie” that changes the case.
+- `dop-34` [Gdy masz gości] Do Filemona przyszło sześć kotów. Dlaczego „kotów”? **Po „sześć” jest dopełniacz liczby mnogiej.** ✗ „Kotów” zależy od „do”. ✗ W zdaniu jest przeczenie.
+  - 5 i więcej → dopełniacz: „Do” łączy się z „Filemona”, a „kotów” zależy od liczby sześć. / Do goes with Filemona; the number decides kotów.
+
+### Posortuj
+
+- `dop-37` Powiedz „Nie ma…”. Jaka będzie końcówka? **-a**: chleb, ser, kot; **-u**: cukier, czas, dom; **-y / -i**: woda, babcia, sól
+  - dopełniacz: końcówki: Chleba, sera, kota; cukru, czasu, domu; wody, babci, soli. / Masculine things split between -a and -u, so learn them by ear.
+- `dop-38` Które przyimki łączą się z dopełniaczem? **dopełniacz**: do, bez, dla, u; **inny przypadek**: przy, nad, pod, o
+  - przyimki: Do domu, bez cukru, dla mamy, u babci, a także: od brata. / Do, bez, dla, u and od always take the genitive.
+
+### Ile kotów?
+
+- `dop-35` [Na spacerze] Na dachu siedzi 25 **kotów**. (kot) ✗ koty, kota
+  - 5 i więcej → dopełniacz: 25 kończy się na 5, więc kotów. Czasownik też się zmienia: siedzą dwa, siedzi pięć. / From 5 up, the verb is singular too: siedzi pięć kotów.
+  - Na dachu siedzi jeden kot.
+  - Na dachu siedzą dwa koty.
+  - Na dachu siedzą trzy koty.
+  - Na dachu siedzą cztery koty.
+  - Na dachu siedzi pięć kotów.
+  - Na dachu siedzi sześć kotów.
+  - Na dachu siedzi siedem kotów.
+  - Na dachu siedzi osiem kotów.
+  - Na dachu siedzi dziewięć kotów.
+- `dop-36` [Na spacerze] Za Filemonem idzie 12 **kotów**. (kot) ✗ koty, kota
+  - 12, 13, 14 → jak 5: 12, 13 i 14 działają jak 5: dwanaście kotów, choć 22 koty. / 12-14 are the exception: they work like 5.
+  - Za Filemonem idzie jeden kot.
+  - Za Filemonem idą dwa koty.
+  - Za Filemonem idą trzy koty.
+  - Za Filemonem idą cztery koty.
+  - Za Filemonem idzie pięć kotów.
+  - Za Filemonem idzie sześć kotów.
+  - Za Filemonem idzie siedem kotów.
+  - Za Filemonem idzie osiem kotów.
+  - Za Filemonem idzie dziewięć kotów.
+
+### Historia
+
+- `dop-39` [W sklepie] **Zakupy Filemona**: Filemon idzie do **sklepu**. W domu nie ma już **mleka**. Kupuje też duży kawałek **sera**. Nie bierze **wody**, bo jej nie lubi. Wraca do **domu** i robi kolację dla **Łatki**.
+  - sklepu ✗ sklep, sklepa: „Do” łączy się z dopełniaczem. / Do takes the genitive.
+  - mleka ✗ mleko, mlekiem: Po „nie ma” jest dopełniacz. / Genitive after “nie ma”.
+  - sera ✗ ser, seru: Kawałek czego? Sera. / A piece of what?
+  - wody ✗ wodę, woda: Po „nie” biernik zmienia się w dopełniacz. / Negation needs the genitive.
+  - domu ✗ dom, doma: Do domu: „dom” dostaje -u. / Dom takes -u.
+  - Łatki ✗ Łatce, Łatkę: „Dla” łączy się z dopełniaczem. / Dla takes the genitive.
+  - dopełniacz: Szukaj wskazówek: do, nie ma, kawałek, nie, dla. / Look for the clues: do, nie ma, kawałek, nie, dla.
+- `dop-40` [Życzenia] **Urodziny babci**: Dziś są urodziny **babci**. Filemon jedzie do niej bez **prezentu**! Po drodze kupuje bukiet **kwiatów**. Babcia ma pięć **kotów**, więc w domu jest głośno. „Wszystkiego **najlepszego**!”, woła Filemon.
+  - babci ✗ babcię, babcią: Czyje urodziny? Babci. / Whose birthday? Genitive.
+  - prezentu ✗ prezent, prezentem: „Bez” łączy się z dopełniaczem. / Bez takes the genitive.
+  - kwiatów ✗ kwiaty, kwiatami: Bukiet czego? Kwiatów. / A bunch of what?
+  - kotów ✗ koty, kota: Od pięciu w górę: kotów. / From 5 up: kotów.
+  - najlepszego ✗ najlepsze, najlepszym: Życzę ci czego? Wszystkiego najlepszego. / Wishes take the genitive.
+  - dopełniacz: Dopełniacz jest wszędzie tam, gdzie po angielsku byłoby „of”, „’s” albo „without”. / It often matches English “of”, “’s” and “without”.
+
+## Miejscownik · Locative (Śnieżka, 38)
+
+Mówisz „kot śpi na kanapie” i „myślę o kocie”. Miejscownik stoi zawsze po przyimku: w, na, przy, po albo o. Przed końcówką -e spółgłoska często się zmienia: kot → kocie, noga → nodze, ręka → ręce.
+
+*You say “na kanapie” and “o kocie”. The locative always follows w, na, przy, po or o. Before the ending -e the consonant often changes.*
+
+Imię: Śnieżka, Śnieżki, Śnieżce, Śnieżkę, Śnieżką, Śnieżce, Śnieżko!
+
+| Słowo | Końcówka | Przykład |
+|---|---|---|
+| większość słów | -e ze zmianą | kot → kocie, stół → stole |
+| męskie i nijakie na k, g, ch | -u | dach → dachu, pudełko → pudełku |
+| żeńskie na -ka, -ga | -ce, -dze | ręka → ręce, noga → nodze |
+| żeńskie miękkie | -i, -y | kuchnia → kuchni, praca → pracy |
+| liczba mnoga | -ach | góry → górach |
+
+- Śnieżka śpi w pudełku.
+- Śnieżka siedzi na oknie.
+- Wszyscy mówią o Śnieżce.
+
+### Kiedy tego używamy?
+
+- **Przez telefon** (On the phone): „Jestem w pracy, a potem będę w domu.” Mówisz, gdzie jesteś. / Saying where you are.
+- **Gdy czegoś szukasz** (Looking for something): „Klucze leżą na stole w kuchni.” Mówisz, gdzie coś leży, stoi albo wisi. / Saying where something is lying, standing or hanging.
+- **Gdy kogoś poznajesz** (Meeting someone): „Mieszkam w Krakowie, pracuję w szkole.” Miasto i miejsce pracy stoją w miejscowniku. / Where you live and work.
+- **W rozmowie** (In conversation): „Myślę o wakacjach.” Mówić, myśleć, marzyć i czytać „o” czymś. / Talking, thinking, dreaming or reading about something.
+- **Gdy się umawiasz** (Making plans): „Spotkajmy się po obiedzie.” „Po” w znaczeniu „później niż”. / “Po” meaning “after”.
+
+### English guide
+
+**What it’s for.** The locative says where something is or what you’re talking about. It’s the only case that never appears without a preposition, so the small word in front is your signal.
+
+- Mieszkam w Krakowie. = I live in Kraków.
+- Rozmawiamy o pracy. = We’re talking about work.
+
+**The prepositions.** W (in), na (on, at), o (about), po (after) and przy (by, next to). Learn them as the locative set.
+
+- Klucze są na stole. = The keys are on the table.
+- Spotkajmy się po obiedzie. = Let’s meet after lunch.
+- Stoję przy drzwiach. = I’m standing by the door.
+
+**Being there or going there.** W and na also work with the accusative when something moves to a place. Ask yourself whether you’re saying where it is (gdzie?) or where it’s going (dokąd?).
+
+- Kot śpi na stole. = The cat is sleeping on the table. (locative)
+- Kot wskoczył na stół. = The cat jumped onto the table. (accusative)
+
+**Three endings.** Most words take -e. Masculine and neuter words after k, g, ch or a soft sound take -u. Feminine words after c or a soft sound take -y or -i. In the plural, almost everything takes -ach.
+
+- w szkole, w oknie = at school, in the window
+- na dachu, w pudełku, w pokoju = on the roof, in the box, in the room
+- w pracy, w kuchni = at work, in the kitchen
+- w górach = in the mountains
+
+**Why the middle of the word changes.** The ending -e softens the consonant before it, in fixed pairs. This looks like a lot on paper, but you probably say most of these already.
+
+- t → ci: kot → o kocie = about the cat
+- d → dzi: woda → w wodzie = in the water
+- k → c: ręka → w ręce = in the hand
+- g → dz: noga → na nodze = on the leg
+- ł → l: szkoła → w szkole = at school
+
+**Words around the noun.** With masculine and neuter nouns, adjectives and “my” end in -ym or -im. With feminine nouns they end in -ej. In the plural it’s -ych or -ich.
+
+- w moim pokoju = in my room
+- w naszej lodówce = in our fridge
+- w moich butach = in my shoes
+
+
+### Wybierz formę
+
+- `mie-01` [O zwierzakach] Kot śpi w **pudełku**. (pudełko) ✗ pudełko, pudełkiem, pudełce
+  - miejscownik: -u po k: Słowa nijakie na -ko dostają -u: w pudełku. / Neuter words in -ko take -u.
+- `mie-02` [W domu] Śnieżka leży na **kanapie**. (kanapa) ✗ kanapę, kanapa, kanapą
+  - gdzie? na + miejscownik: Leży gdzie? Na kanapie. Wskakuje dokąd? Na kanapę. / Where = na kanapie. Where to = na kanapę.
+- `mie-03` [O zwierzakach] Opowiem ci o moim **kocie**. (kot) ✗ kotu, kota, kotem
+  - t → ci: Przed -e „t” zmienia się w „ci”: kot → o kocie. / T softens to ci before -e.
+- `mie-04` [U lekarza] Mam siniaka na **nodze**. (noga) ✗ nogie, nogę, nogą
+  - g → dz: „G” zmienia się w „dz”: noga → na nodze. / G becomes dz. Siniak = a bruise.
+- `mie-05` [Na spacerze] Trzymam smycz w **ręce**. (ręka) ✗ ręki, rękę, ręką
+  - k → c: „K” zmienia się w „c”: ręka → w ręce. / K becomes c. Smycz = a lead.
+- `mie-06` [Gdy kogoś poznajesz] Mieszkam w **Krakowie**. (Kraków) ✗ Krakowu, Kraków, Krakowem
+  - miejscownik: -ie: Kraków → w Krakowie. „Ó” zmienia się w „o”. / The ó turns into o when an ending is added.
+- `mie-07` [Przez telefon] Jestem jeszcze w **pracy**. (praca) ✗ pracę, pracą, pracie
+  - żeńskie na -ca → -y: Słowa żeńskie na -ca dostają -y: w pracy. / Feminine words in -ca take -y.
+- `mie-08` [W domu] Buty stoją przy **drzwiach**. (drzwi) ✗ drzwi, drzwiom, drzwiami
+  - liczba mnoga: -ach: „Drzwi” są zawsze w liczbie mnogiej, więc przy drzwiach. / Drzwi is always plural, so it takes -ach.
+- `mie-09` [Gdy czegoś szukasz] Klucze leżą na **stole**. (stół) ✗ stołu, stół, stołem
+  - ł → l: „Ł” zmienia się w „l”, a „ó” w „o”: stół → na stole. / Two changes: ł → l and ó → o.
+- `mie-10` [O zwierzakach] Rozmawiamy o **Śnieżce**. (Śnieżka) ✗ Śnieżkę, Śnieżki, Śnieżką
+  - k → c: Imiona na -ka też zmieniają „k” w „c”: o Śnieżce. / Names in -ka change too.
+- `mie-11` [O rodzinie] Dzieci są teraz w **szkole**. (szkoła) ✗ szkołę, szkoły, szkołą
+  - ł → l: „Ł” zmienia się w „l”: szkoła → w szkole. / Ł becomes l before -e.
+- `mie-12` [W podróży] W **górach** leży śnieg. (góry) ✗ góry, górami, górom
+  - liczba mnoga: -ach: W liczbie mnogiej miejscownik ma prawie zawsze -ach: w górach. / Locative plurals nearly always end in -ach.
+- `mie-13` [Na spacerze] Kot siedzi na **dachu**. (dach) ✗ dachie, dach, dachem
+  - miejscownik: -u po ch: Po „ch” jest -u: na dachu. / Masculine words in -ch take -u.
+- `mie-14` [Przez telefon] Jestem w **aptece**, kupuję syrop. (apteka) ✗ aptekę, apteki, apteką
+  - k → c: Jak „ręka” i „ręce”: apteka → w aptece. / Same change as ręka → ręce.
+- `mie-15` [O rodzinie] Opowiedz mi o swoim **bracie**. (brat) ✗ bratu, brata, bratem
+  - t → ci: Jak „kot” i „kocie”: brat → o bracie. / Works just like kot → kocie.
+- `mie-16` [Ze znajomymi] Spotkajmy się po **obiedzie**. (obiad) ✗ obiadu, obiadzie, obiad
+  - d → dzi, a → e: Tu zmieniają się dwie rzeczy: obiad → po obiedzie. / Both the d and the vowel change.
+- `mie-17` [Przez telefon] Często myślę o **tobie**. (ty) ✗ ciebie, cię, tobą
+  - o + miejscownik: Myślę o kim? O tobie. „Ciebie” pasuje do „nie widzę ciebie”. / After “o” you say tobie, not ciebie.
+- `mie-18` [Gdy masz gości] Możesz spać w **moim** pokoju. (mój) ✗ mój, mojego, mojemu
+  - miejscownik: moim: Słowo opisujące też się odmienia: w moim pokoju. / The describing word changes too.
+- `mie-19` [W domu] Śnieżka siedzi w **oknie**. (okno) ✗ okne, oknu, okno
+  - miejscownik: -ie: Okno → w oknie. „N” mięknie, dlatego piszemy „i”. / The n softens, so you write -ie.
+- `mie-20` [W kuchni] Zupa jest w dużym **garnku**. (garnek) ✗ garnkiem, garnkie, garneku
+  - miejscownik: -u po k: Po „k” jest -u: garnek → w garnku. / Masculine words in -k take -u.
+- `mie-21` [W domu] Zabawki leżą na **podłodze**. (podłoga) ✗ podłogę, podłogie, podłodzie
+  - g → dz: Jak „noga” i „nodze”: podłoga → na podłodze. / Same change as noga → nodze.
+- `mie-22` [W domu] Mucha siedzi na **suficie**. (sufit) ✗ sufitie, sufitu, sufit
+  - t → ci: „T” zmienia się w „ci”: sufit → na suficie. / Sufit = ceiling. T becomes ci.
+- `mie-23` [Gdy kogoś poznajesz] Moja siostra mieszka w **Warszawie**. (Warszawa) ✗ Warszawy, Warszawę, Warszawe
+  - miejscownik: -ie: Warszawa → w Warszawie. / Most feminine words take -e or -ie.
+- `mie-24` [Przez telefon] Znowu rozmawiamy o **pogodzie**. (pogoda) ✗ pogodę, pogody, pogodze
+  - d → dzi: „D” zmienia się w „dzi”: pogoda → o pogodzie. / D becomes dzi before -e.
+- `mie-25` [W kuchni] Mleko stoi w naszej **lodówce**. (lodówka) ✗ lodówki, lodówkie, lodówkę
+  - k → c: „K” zmienia się w „c”: lodówka → w lodówce. / K becomes c before -e.
+- `mie-26` [W podróży] Jestem już na **lotnisku**. (lotnisko) ✗ lotnisko, lotniskie, lotniska
+  - miejscownik: -u po k: Jestem gdzie? Na lotnisku. Słowa na -ko dostają -u. / Where are you? Words in -ko take -u.
+
+### Znajdź błąd
+
+- `mie-27` [W domu] ✗ Kot śpi na kanapę. → kanapę → **kanapie**
+  - gdzie? czy dokąd?: Śpi gdzie? Na kanapie. „Na kanapę” można wskoczyć. / Na kanapę is where he jumps, not where he sleeps.
+- `mie-28` [O zwierzakach] ✗ Mówimy o kotu sąsiadki. → kotu → **kocie**
+  - t → ci: Daję kotu, ale mówię o kocie. / Kotu is for giving; after “o” say kocie.
+- `mie-29` [U lekarza] ✗ Mam ranę na nogie. → nogie → **nodze**
+  - g → dz: „G” zawsze zmienia się tu w „dz”: na nodze. / G has to become dz here.
+- `mie-30` [Przez telefon] ✗ Jestem w pracę do piątej. → pracę → **pracy**
+  - gdzie? w + miejscownik: Jestem gdzie? W pracy. „Pracę” się ma albo zmienia. / Where are you? W pracy.
+- `mie-31` [W kuchni] ✗ Śnieżka siedzi na stołu. → stołu → **stole**
+  - ł → l: Nie ma stołu, ale kot siedzi na stole. / Stołu is the genitive; the locative is stole.
+- `mie-32` [Na mieście] ✗ Wczoraj byłam w kino. → kino → **kinie**
+  - miejscownik: -ie: Byłam gdzie? W kinie. „Kino” też się odmienia. / Kino changes like okno → oknie.
+
+### Dlaczego tak?
+
+- `mie-33` Kot wskoczył na stół i leży na stole. Dlaczego raz „stół”, a raz „stole”? **„Wskoczył” mówi dokąd, a „leży” mówi gdzie.** ✗ „Na” można łączyć z każdym przypadkiem. ✗ „Stole” to liczba mnoga.
+  - gdzie? czy dokąd?: Dokąd? Na stół (biernik). Gdzie? Na stole (miejscownik). / Movement to a place: accusative. Being there: locative.
+- `mie-34` Śnieżka ma wstążkę na nodze. Skąd się wzięło „dz” w „nodze”? **Przed końcówką -e „g” zmienia się w „dz”.** ✗ „Nodze” to zdrobnienie od „noga”. ✗ „Noga” jest rodzaju męskiego.
+  - g → dz: Tak samo: podłoga → podłodze, droga → drodze. / The same happens in podłoga and droga.
+
+### Posortuj
+
+- `mie-35` Powiedz „Myślę o…”. Jaka będzie końcówka? **-e**: kot, stół, kanapa; **-u**: dach, pudełko, pokój; **-i / -y**: praca, noc, kuchnia
+  - miejscownik: końcówki: O kocie, stole, kanapie; o dachu, pudełku, pokoju; o pracy, nocy, kuchni. / Say each one after “myślę o” and listen.
+- `mie-36` Co się stanie ze spółgłoską? **k → c**: ręka, apteka, lodówka; **g → dz**: noga, podłoga, droga; **t → ci**: kot, brat, sufit
+  - zmiany spółgłosek: Ręce, aptece, lodówce; nodze, podłodze, drodze; kocie, bracie, suficie. / These three changes cover a huge number of words.
+
+### Historia
+
+- `mie-37` [Gdy czegoś szukasz] **Gdzie jest Śnieżka?**: Śnieżki nie ma na **kanapie**. Nie ma jej też w **kuchni**. Może siedzi na **parapecie**? Nie, tam stoi tylko kwiat. Nagle słychać mruczenie w **szafie**. Śnieżka śpi na moim nowym **swetrze**!
+  - kanapie ✗ kanapę, kanapy: Gdzie? Na kanapie. / Where? Locative.
+  - kuchni ✗ kuchnię, kuchnie: Gdzie? W kuchni. / Where? Locative.
+  - parapecie ✗ parapetu, parapet: „T” zmienia się w „ci”. / Parapet = windowsill. T → ci.
+  - szafie ✗ szafę, szafy: Gdzie? W szafie. / Where? Locative.
+  - swetrze ✗ swetru, sweter: „R” zmienia się w „rz”: sweter → na swetrze. / R becomes rz before -e.
+  - miejscownik: Na pytanie „gdzie?” odpowiada miejscownik po „w” i „na”. / Where something is: w or na plus the locative.
+- `mie-38` [W podróży] **Wakacje Śnieżki**: Śnieżka jest na **wakacjach**. Mieszka w małym **hotelu** przy **plaży**. Rano spaceruje po **piasku**, a wieczorem siedzi w **restauracji** i marzy o **rybie**.
+  - wakacjach ✗ wakacje, wakacjami: Liczba mnoga ma -ach. / Plural: -ach.
+  - hotelu ✗ hotel, hotelem: Po „l” jest -u: w hotelu. / After l the ending is -u.
+  - plaży ✗ plażę, plażą: Po „ż” jest -y: przy plaży. / After ż the ending is -y.
+  - piasku ✗ piasek, piaskiem: Po „k” jest -u: po piasku. / After k the ending is -u.
+  - restauracji ✗ restaurację, restauracją: Słowa na -cja mają -cji. / Words in -cja end in -cji.
+  - rybie ✗ rybę, ryby: Marzy o czym? O rybie. / Dreams about what? Locative.
+  - miejscownik: Każde słowo stoi tu po przyimku: na, w, przy, po, o. / Each blank follows na, w, przy, po or o.
+
+## Narzędnik · Instrumental (Puszek, 37)
+
+Mówisz „bawię się z kotem” i „jestem nauczycielem”. Narzędnik mówi: z kim, czym, kim ktoś jest oraz gdzie coś jest, gdy użyjesz pod, nad, za, przed lub między.
+
+*You say “z kotem” and “jestem nauczycielem”. Use it for who you’re with, what you use, what someone is, and position with pod, nad, za, przed, między.*
+
+Imię: Puszek, Puszka, Puszkowi, Puszka, Puszkiem, Puszku, Puszku!
+
+| Słowo | Końcówka | Przykład |
+|---|---|---|
+| męskie i nijakie | -em | kot → kotem, okno → oknem |
+| po k i g | -iem | Puszek → Puszkiem, pociąg → pociągiem |
+| żeńskie i słowa na -a | -ą | mama → mamą, kolega → kolegą |
+| liczba mnoga | -ami | koty → kotami |
+| wyjątki | -mi | dzieci → dziećmi, przyjaciele → przyjaciółmi |
+
+- Bawię się z Puszkiem.
+- Puszek śpi pod łóżkiem.
+- Puszek jest kotem domowym.
+
+### Kiedy tego używamy?
+
+- **Gdy mówisz o pracy** (Talking about work): „Jestem nauczycielką, a mój mąż jest kucharzem.” Po „jestem” zawód stoi w narzędniku. / After “jestem”, your job is instrumental.
+- **W kawiarni** (At a café): „Poproszę kawę z mlekiem.” „Z” w znaczeniu „razem z”. / “Z” meaning “with”.
+- **W podróży** (Travelling): „Jadę autobusem, a potem pociągiem.” Bez „z” i bez „w”. Sama końcówka wystarczy. / No word for “by”. The ending does the job.
+- **Ze znajomymi** (With friends): „Idę do kina z siostrą i kolegą.” Mówisz, z kim coś robisz. / Saying who you’re doing something with.
+- **Gdy czegoś szukasz** (Looking for something): „Kapcie są pod łóżkiem.” Pod, nad, za, przed i między mówią, gdzie coś jest. / Under, above, behind, in front of, between.
+
+### English guide
+
+**What it’s for.** The instrumental has four main jobs: who or what you’re with, what you use, what someone is, and certain positions such as “under” and “behind”.
+
+- Bawię się z kotem. = I’m playing with the cat.
+- Piszę długopisem. = I’m writing with a pen.
+- Jestem lekarką. = I’m a doctor. (a woman speaking)
+- Kot śpi pod łóżkiem. = The cat is sleeping under the bed.
+
+**The endings.** This is one of the easiest cases. Masculine and neuter words take -em, spelled -iem after k and g. Every word in -a takes -ą, including men such as kolega. In the plural it’s nearly always -ami.
+
+- brat → bratem, pociąg → pociągiem = brother, train
+- mama → mamą, kolega → kolegą = mum, colleague
+- koty → kotami, dzieci → dziećmi = cats, children (an exception)
+
+**With: use z.** When you mean “together with” or “containing”, use z plus the instrumental. Careful: z can also mean “from”, and then it takes the genitive.
+
+- kawa z mlekiem = coffee with milk
+- Wracam z kolegą. = I’m coming back with a friend.
+- Wracam z pracy. = I’m coming back from work. (genitive)
+
+**By and with a tool: no z.** For transport, tools and payment, the ending does the whole job. Don’t add a preposition.
+
+- Jadę autobusem. = I’m going by bus.
+- Jem łyżką. = I’m eating with a spoon.
+- Płacę kartą. = I’m paying by card.
+
+**Saying what someone is.** After “to be” and “to become”, a job or role goes in the instrumental. If you start with to jest, use the dictionary form. Adjectives on their own don’t change.
+
+- Mój brat jest kucharzem. = My brother is a cook.
+- To jest kucharz. = This is a cook.
+- Jestem zmęczony. = I’m tired. (a man speaking)
+
+**Under, above, in front, behind, between.** Pod, nad, przed, za and między take the instrumental for position. When something moves there, pod, nad, przed and za take the accusative.
+
+- Samochód stoi przed domem. = The car is in front of the house.
+- Puszek śpi za lodówką. = Puszek is sleeping behind the fridge.
+- Kot wchodzi pod łóżko. = The cat is going under the bed. (accusative)
+
+
+### Wybierz formę
+
+- `nar-01` [O zwierzakach] Bawię się z **kotem**. (kot) ✗ kota, kotu, kot
+  - z (z kim?) + narzędnik: Z kim się bawisz? Z kotem. / Z meaning “with” takes the instrumental.
+- `nar-02` [O pracy] Jestem **nauczycielem**. (nauczyciel) ✗ nauczyciel, nauczyciela, nauczycielowi
+  - być + narzędnik: Kim jesteś? Nauczycielem. Po „być” rzeczownik jest w narzędniku. / What you are goes in the instrumental.
+- `nar-03` [W domu] Kot siedzi pod **stołem**. (stół) ✗ stół, stole, stołu
+  - gdzie? pod + narzędnik: Siedzi gdzie? Pod stołem. Wchodzi dokąd? Pod stół. / Where it is: pod stołem. Where it goes: pod stół.
+- `nar-04` [O pracy] Moja siostra jest **lekarką**. (lekarka) ✗ lekarka, lekarkę, lekarce
+  - być + narzędnik: Kim jest? Lekarką. Słowa na -a dostają -ą. / Words in -a take -ą.
+- `nar-05` [W podróży] Jadę do pracy **autobusem**. (autobus) ✗ z autobusem, autobusie, autobus
+  - czym? narzędnik bez „z”: Czym jedziesz? Autobusem. Bez żadnego przyimka. / For transport, no preposition at all.
+- `nar-06` [W kawiarni] Poproszę kawę z **mlekiem**. (mleko) ✗ mlekem, mleku, mleko
+  - po k: -iem: Po „k” piszemy -iem: z mlekiem. / After k you need the i: -iem.
+- `nar-07` [O pracy] Zwykle piszę **długopisem**. (długopis) ✗ z długopisem, długopisie, długopisowi
+  - czym? narzędnik bez „z”: Czym piszesz? Długopisem. „Z” mówi o towarzystwie, nie o narzędziu. / Tools go without “z”. Z is for company.
+- `nar-08` [Gdy kogoś poznajesz] Interesuję się **historią**. (historia) ✗ historię, historii, historia
+  - interesować się + narzędnik: Interesować się kim? czym? Historią, muzyką, kotami. / Interesować się always takes the instrumental.
+- `nar-09` [O zwierzakach] Puszek opiekuje się **małym** kotkiem. (mały) ✗ mały, małego, małemu
+  - narzędnik: przymiotnik: Opiekować się kim? Małym kotkiem. Przymiotnik ma -ym albo -im. / Opiekować się = to look after. Adjectives take -ym or -im.
+- `nar-10` [O zwierzakach] Rozmawiam z **Puszkiem**. (Puszek) ✗ Puszkem, Puszka, Puszkowi
+  - po k: -iem: Puszek → z Puszkiem. „E” wypada, a po „k” jest -iem. / The e drops out, and after k the ending is -iem.
+- `nar-11` [Przez telefon] Samochód stoi przed **domem**. (dom) ✗ domu, dom, domie
+  - gdzie? przed + narzędnik: Stoi gdzie? Przed domem. / Position with przed takes the instrumental.
+- `nar-12` [Na spacerze] Idę na spacer z **mamą**. (mama) ✗ mamę, mamie, mama
+  - z (z kim?) + narzędnik: Z kim idziesz? Z mamą. Pisz -ą, nie -om. / It sounds like “-om”, but it’s spelled -ą.
+- `nar-13` [W kawiarni] Poproszę kanapkę z **serem**. (ser) ✗ seru, ser, serze
+  - z (z czym?) + narzędnik: Z czym? Z serem. Ale bez sera. / Z serem (with), but bez sera (without).
+- `nar-14` [Ze znajomymi] Pójdziesz ze **mną** do weterynarza? (ja) ✗ mnie, mi, ja
+  - z (z kim?) + narzędnik: Z kim? Ze mną. „Ze” ułatwia wymowę. / Z becomes ze to make it easier to say.
+- `nar-15` [Gdy kogoś poznajesz] Kiedyś chcę zostać **weterynarzem**. (weterynarz) ✗ weterynarz, weterynarza, weterynarzowi
+  - zostać + narzędnik: „Zostać kimś” działa jak „być kimś”: weterynarzem. / Zostać (to become) works like być.
+- `nar-16` [O rodzinie] Puszek bawi się z **dziećmi**. (dzieci) ✗ dzieciami, dzieci, dzieciom
+  - wyjątek: -mi: To wyjątek: z dziećmi, z ludźmi, z przyjaciółmi. / A few words take -mi, not -ami.
+- `nar-17` [Gdy czegoś szukasz] Piłka jest między **szafą** a ścianą. (szafa) ✗ szafę, szafie, szafy
+  - gdzie? między + narzędnik: Gdzie? Między szafą a ścianą. Oba słowa mają -ą. / Both things you’re between take the instrumental.
+- `nar-18` [W kuchni] Jem zupę dużą **łyżką**. (łyżka) ✗ łyżkę, łyżki, łyżce
+  - czym? narzędnik bez „z”: Czym jem? Łyżką, nie „z łyżką”. / A tool, so no “z”.
+- `nar-19` [Gdy czegoś szukasz] Puszek śpi za **lodówką**. (lodówka) ✗ lodówkę, lodówki, lodówce
+  - gdzie? za + narzędnik: Śpi gdzie? Za lodówką. / Behind what? Instrumental.
+- `nar-20` [Gdy kogoś poznajesz] Dzień dobry, jestem pana **sąsiadem**. (sąsiad) ✗ sąsiad, sąsiada, sąsiadu
+  - być + narzędnik: Kim jestem? Sąsiadem. / What you are: instrumental.
+- `nar-21` [W podróży] Jadę do babci **pociągiem**. (pociąg) ✗ pociągem, pociągu, pociąg
+  - po g: -iem: Po „g” piszemy -iem: pociągiem. / After g you need the i: -iem.
+- `nar-22` [Przez telefon] Rozmawiam teraz z **bratem**. (brat) ✗ brata, bratu, bracie
+  - z (z kim?) + narzędnik: Z kim? Z bratem. / With whom? Instrumental.
+- `nar-23` [O zwierzakach] Kot bawi się małą **piłką**. (piłka) ✗ piłkę, piłka, piłce
+  - czym? narzędnik bez „z”: Bawi się czym? Piłką. Tutaj oba słowa mają -ą: małą piłką. / In this case both the adjective and noun end in -ą.
+- `nar-24` [Na spacerze] Nad naszym **domem** lata ptak. (dom) ✗ domu, domie, dom
+  - gdzie? nad + narzędnik: Gdzie lata? Nad domem. / Above what? Instrumental.
+- `nar-25` [W kuchni] Lubię chleb z **masłem**. (masło) ✗ masło, masłom, maśle
+  - z (z czym?) + narzędnik: Z czym? Z masłem. / With what? Neuter words take -em.
+
+### Znajdź błąd
+
+- `nar-26` [O pracy] ✗ Jestem nauczyciel w tej szkole. → nauczyciel → **nauczycielem**
+  - być + narzędnik: Kim jestem? Nauczycielem. Bardzo częsta pomyłka. / A very common slip: your job needs the instrumental.
+- `nar-27` [Gdy czegoś szukasz] ✗ Kot śpi pod łóżko. → łóżko → **łóżkiem**
+  - gdzie? pod + narzędnik: Śpi gdzie? Pod łóżkiem. „Pod łóżko” można wejść. / Pod łóżko is where he goes; pod łóżkiem is where he is.
+- `nar-28` [Ze znajomymi] ✗ Idę do kina z kolegem. → kolegem → **kolegą**
+  - słowa na -a → -ą: „Kolega” kończy się na -a, więc odmienia się tak: z kolegą. / Kolega is a man, but it declines like other -a words.
+- `nar-29` [O pracy] ✗ Moja mama jest lekarka. → lekarka → **lekarką**
+  - być + narzędnik: Kim jest mama? Lekarką. Ale: „To jest lekarka”. / Mama jest lekarką, but “To jest lekarka”.
+- `nar-30` [Przez telefon] ✗ Rozmawiam z moja siostrą. → moja → **moją**
+  - narzędnik: przymiotnik: „Moja” też się odmienia: z moją siostrą. / The possessive takes -ą as well.
+- `nar-31` [Gdy kogoś poznajesz] ✗ Od dziecka interesuję się muzykę. → muzykę → **muzyką**
+  - interesować się + narzędnik: Lubię muzykę, ale interesuję się muzyką. / Lubić takes the accusative, interesować się the instrumental.
+
+### Dlaczego tak?
+
+- `nar-32` Puszek jest kotem. To jest kot. Dlaczego raz „kotem”, a raz „kot”? **Po „ktoś jest” jest narzędnik, a po „to jest” mianownik.** ✗ „Kotem” to biernik. ✗ Drugie zdanie jest błędne.
+  - być czy to jest?: Jestem Polakiem, ale: to jest Polak. / “To jest…” keeps the dictionary form.
+- `nar-33` [O pracy] Wracam z pracy z kolegą. Dlaczego „z pracy”, ale „z kolegą”? **Pierwsze „z” znaczy „skąd”, a drugie „z kim”.** ✗ Po „z” można wybrać dowolny przypadek. ✗ „Z kolegą” to dopełniacz.
+  - dwa znaczenia „z”: Z = skąd? Dopełniacz. Z = z kim? Narzędnik. / Z = from takes the genitive; z = with takes the instrumental.
+
+### Posortuj
+
+- `nar-34` Powiedz „Idę z…”. Jaka będzie końcówka? **-em**: kot, brat, syn; **-iem**: Puszek, wujek, Mruczek; **-ą**: mama, kolega, Łatka
+  - narzędnik: końcówki: Po „k” i „g” jest -iem, a każde słowo na -a dostaje -ą, także „kolega”. / K and g take -iem; anything in -a takes -ą.
+- `nar-35` Co znaczy „z”? **razem z**: z kotem, z mlekiem, z bratem; **skąd?**: z pracy, z Krakowa, ze szkoły
+  - dwa znaczenia „z”: Razem z kimś: narzędnik. Skąd: dopełniacz. / With: instrumental. From: genitive.
+
+### Historia
+
+- `nar-36` [O pracy] **Puszek w pracy**: Puszek jest **kelnerem**. Codziennie jeździ do pracy **tramwajem**. Najczęściej podaje kawę z **mlekiem**. Kiedy nikt nie patrzy, śpi pod **stołem**. Po pracy spotyka się z **Łatką**.
+  - kelnerem ✗ kelner, kelnera: Kim jest? Kelnerem. / What he is: instrumental.
+  - tramwajem ✗ z tramwajem, tramwaju: Czym jeździ? Tramwajem, bez „z”. / Transport goes without “z”.
+  - mlekiem ✗ mleku, mlekem: Z czym? Z mlekiem. / With what? After k: -iem.
+  - stołem ✗ stół, stole: Śpi gdzie? Pod stołem. / Where? Under the table.
+  - Łatką ✗ Łatkę, Łatki: Z kim? Z Łatką. / With whom? Instrumental.
+  - narzędnik: Kim? Czym? Z kim? Pod czym? Na te pytania odpowiada narzędnik. / What he is, how he travels, who he’s with: all instrumental.
+- `nar-37` [Ze znajomymi] **Piknik**: Puszek idzie na piknik z **przyjaciółmi**. Siadają pod **drzewem**. Łatka kroi chleb **nożem**. Jedzą kanapki z **serem**. Nad **nimi** lata motyl. Puszek jest bardzo **szczęśliwy**.
+  - przyjaciółmi ✗ przyjacielami, przyjaciół: To wyjątek: z przyjaciółmi. / An exception with -mi.
+  - drzewem ✗ drzewie, drzewa: Pod czym? Pod drzewem. / Under what? Instrumental.
+  - nożem ✗ z nożem, nożu: Czym kroi? Nożem. „Ó” zmienia się w „o”. / A tool, so no “z”. The ó becomes o.
+  - serem ✗ seru, serze: Z czym? Z serem. / With what? Instrumental.
+  - nimi ✗ nich, im: Nad kim? Nad nimi. / Above whom? Nimi.
+  - szczęśliwy ✗ szczęśliwym, szczęśliwego: Sam przymiotnik po „jest” zostaje w mianowniku. / An adjective alone after jest keeps its basic form.
+  - narzędnik: Jest kelnerem, ale jest szczęśliwy: odmienia się rzeczownik, nie sam przymiotnik. / After być, nouns change but a lone adjective doesn’t.
+
+## Posiadanie · Possession (Kluska, 37)
+
+„Mój, twój, nasz, wasz” i „swój” odmieniają się jak przymiotniki. „Jego, jej, ich” nigdy się nie zmieniają. Gdy rzecz należy do podmiotu, mówimy „swój”: Kluska je ze swojej miski.
+
+*Mój, twój, nasz, wasz and swój change like adjectives. Jego, jej and ich never change. When the thing belongs to the subject of the sentence, use swój.*
+
+Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
+
+| Kto? | ten / ta / to | Kilka: osoby / inne |
+|---|---|---|
+| ja | mój / moja / moje | moi / moje |
+| ty | twój / twoja / twoje | twoi / twoje |
+| my | nasz / nasza / nasze | nasi / nasze |
+| wy | wasz / wasza / wasze | wasi / wasze |
+| on, ona, oni | jego, jej, ich | zawsze tak samo |
+
+- Czyja to miska? Kluski.
+- Kluska śpi na swoim kocu.
+- Lubię Kluskę i jej ogon.
+
+### Kiedy tego używamy?
+
+- **Gdy masz gości** (When you have guests): „Czyja to kurtka?” „Czyj”, „czyja” i „czyje” pasują do rzeczy, nie do właściciela. / Whose: it matches the thing, not the owner.
+- **Gdy mówisz o rodzinie** (Talking about family): „Moi rodzice i moja siostra mieszkają w Gdańsku.” Dla grupy z mężczyzną: moi, twoi, nasi. / Groups with a man in them take moi, twoi, nasi.
+- **Gdy opowiadasz o kimś** (Telling a story about someone): „Tomek spotkał swoją żonę w pracy.” „Jego żonę” znaczyłoby żonę innego mężczyzny! / “Jego żonę” would mean another man’s wife!
+- **Gdy czegoś szukasz** (Looking for something): „Nie mogę znaleźć swoich kluczy.” Klucze są twoje, więc „swoich”. / They’re your own keys, so swoich.
+
+### English guide
+
+**Mój, twój, nasz, wasz.** My, your, our and your (plural) match the thing that’s owned, not the owner. A man says moja kotka and a woman says mój kot.
+
+- mój kot, moja kotka, moje łóżko = my cat, my female cat, my bed
+- nasz dom, nasza kuchnia, nasze mieszkanie = our house, our kitchen, our flat
+
+**Jego, jej, ich.** His, her and their never change. That makes them the easiest ones to use.
+
+- jego kot, jego siostra = his cat, his sister
+- Rozmawiam z jej bratem. = I’m talking with her brother.
+- To jest ich samochód. = This is their car.
+
+**Swój: one’s own.** Use swój when the thing belongs to whoever is doing the action. It works for I, you, he, she, we and they. English often can’t show this difference, but in Polish it changes the meaning.
+
+- Kluska je ze swojej miski. = Kluska is eating from her own bowl.
+- Kluska je z jej miski. = Kluska is eating from her bowl. (another cat’s)
+- Lubię swoją pracę. = I like my job.
+
+**Where swój can’t go.** Swój points back to the subject, so it can’t describe the subject itself. If the owned thing is the one doing the action, use mój, jego and so on.
+
+- Moja siostra mieszka w Poznaniu. = My sister lives in Poznań.
+- Odwiedzam swoją siostrę. = I’m visiting my sister.
+
+**They change case too.** Mój, twój, nasz, wasz and swój take adjective endings to match the noun. Work out the noun’s case first.
+
+- Nie widzę mojej torby. = I can’t see my bag. (genitive)
+- Idę z moim bratem. = I’m going with my brother. (instrumental)
+- w naszym domu = in our house (locative)
+
+**Whose, and groups of people.** Whose is czyj, czyja or czyje, again matching the thing. In the plural, groups of people that include a man get a special form: moi, nasi, wasi. Everything else is moje, nasze, wasze.
+
+- Czyja jest ta miska? = Whose bowl is this?
+- Nasi rodzice lubią koty. = Our parents like cats.
+- Nasze koty lubią ryby. = Our cats like fish.
+
+
+### Wybierz formę
+
+- `pos-01` [O zwierzakach] **Czyja** jest ta miska? ✗ Czyj, Czyje
+  - czyj + rodzaj: Ta miska, więc „czyja”. Pytanie pasuje do rzeczy, nie do właściciela. / It matches the thing, not the owner.
+- `pos-02` [Na spacerze] **Czyj** jest ten kot? ✗ Czyja, Czyje
+  - czyj + rodzaj: Ten kot, więc „czyj”. / Kot is masculine, so czyj.
+- `pos-03` [Gdy masz gości] **Czyje** jest to krzesło? ✗ Czyj, Czyja
+  - czyj + rodzaj: To krzesło, więc „czyje”. / Krzesło is neuter, so czyje.
+- `pos-04` [O zwierzakach] To jest **moja** kotka. (ja) ✗ mój, moje
+  - mój + rodzaj: Ta kotka, więc „moja”. / Kotka is feminine, so moja.
+- `pos-05` [O zwierzakach] Kluska je ze **swojej** miski. (swój) {To miska Kluski.} ✗ swoją, swoja, swoim
+  - swój + przypadek: Miska jest jej własna, a po „z” (skąd?) jest dopełniacz: ze swojej. / Her own bowl, and z meaning “from” takes the genitive.
+- `pos-06` [O zwierzakach] Mruczek ma własną miskę i je tylko **ze swojej** miski. ✗ z jego, z niego, ze swoją
+  - swój czy jego?: Własna miska to „swoja”. „Z jego miski” znaczyłoby: z miski innego kota. / “Z jego miski” is correct only if the bowl belongs to another cat.
+- `pos-07` [O zwierzakach] To jest Mruczek, a to **jego** kocyk. (on) ✗ swój, jej, ich
+  - swój czy jego?: Kocyk jest tu podmiotem, a „swój” nie opisuje podmiotu. Mówimy „jego kocyk”. / Swój can’t describe the subject itself.
+- `pos-08` [O zwierzakach] To jest Kluska, a to **jej** zabawki. (ona) ✗ swoje, jego, ją
+  - jego, jej, ich: Zabawki Kluski to „jej zabawki”. „Jej” nigdy się nie zmienia. / Jej never changes, even with a plural.
+- `pos-09` [O rodzinie] To są moi rodzice, a to **ich** dom. (oni) ✗ im, swój, nich
+  - jego, jej, ich: Dom rodziców to „ich dom”. / Their = ich.
+- `pos-10` [Gdy masz gości] Dzieci, gdzie są **wasze** buty? (wy) ✗ wasi, wasz, swoje
+  - nasi czy nasze?: Buty to rzeczy, więc „wasze”. „Wasi” jest dla osób, np. wasi koledzy. / Wasi is only for groups of people that include a man.
+- `pos-11` [O pracy] Lubię **swoją** pracę. (swój) ✗ swoja, swój, swojej
+  - swój + przypadek: Lubię co? Swoją pracę. „Moją pracę” też jest poprawne. / With “I”, both swoją and moją are fine.
+- `pos-12` [O zwierzakach] **Nasze** koty śpią cały dzień. (my) ✗ Nasi, Nasz, Swoje
+  - nasi czy nasze?: Koty to nie osoby, więc „nasze”. / Cats aren’t people, grammatically at least, so nasze.
+- `pos-13` [O rodzinie] **Nasi** rodzice mieszkają w Gdańsku. (my) ✗ Nasze, Nasz, Swoi
+  - nasi czy nasze?: Rodzice to osoby, a wśród nich jest mężczyzna, więc „nasi”. / A group of people with a man in it takes nasi.
+- `pos-14` [Gdy czegoś szukasz] Nie widzę **mojej** torby. (moja) ✗ moją, moja, mój
+  - mój + przypadek: Po „nie” jest dopełniacz: nie widzę mojej torby. / Negation needs the genitive, and mój changes with it.
+- `pos-15` [O rodzinie] Idę do kina z **moim** bratem. (mój) ✗ mój, mojego, mojemu
+  - mój + przypadek: Z kim? Z moim bratem. To narzędnik. / With whom? Instrumental: moim.
+- `pos-16` [Gdy masz gości] Przepraszam, czy to **twoja** kurtka? (ty) ✗ twój, twoje, ciebie
+  - mój + rodzaj: Ta kurtka, więc „twoja”. / Kurtka is feminine, so twoja.
+- `pos-17` [O rodzinie] Znasz Kluskę? To pokój **jej** siostry. (ona) ✗ swojej, ją, jego
+  - jego, jej, ich: Siostra Kluski to „jej siostra”. „Jej” zostaje takie samo w każdym przypadku. / Jej stays the same in every case.
+- `pos-18` [O zwierzakach] Kluska czeka na **swoją** panią. (swój) ✗ swoja, swojej, swoję
+  - swój + przypadek: Czeka na kogo? Na swoją panią. To biernik. / Waiting for her own human: accusative.
+- `pos-19` [Gdy masz gości] To jest **nasze** mieszkanie. (nasz) ✗ nasz, nasza, naszego
+  - mój + rodzaj: To mieszkanie, więc „nasze”. / Mieszkanie is neuter, so nasze.
+- `pos-20` [Gdy czegoś szukasz] **Czyja** jest ta książka? (czyj) ✗ Czyj, Czyje, Czyją
+  - czyj + rodzaj: Ta książka, więc „czyja”. / Książka is feminine, so czyja.
+- `pos-21` [O zwierzakach] Opowiadam o **moim** kocie. (mój) ✗ mojim, mojego, mojemu
+  - mój + przypadek: O kim? O moim kocie. To miejscownik. / About whom? Locative: moim.
+- `pos-22` [O rodzinie] Jeszcze nie znam **twojego** brata. (twój) ✗ twój, twojemu, twoim
+  - mój + przypadek: Nie znam kogo? Twojego brata. / Masculine genitive: -ego.
+- `pos-23` [Na spacerze] Idę na spacer z **naszym** psem. (nasz) ✗ naszim, naszem, naszego
+  - mój + przypadek: Z kim? Z naszym psem. Po „sz” piszemy -ym. / Instrumental. After sz it’s -ym, not -im.
+- `pos-24` [Gdy masz gości] Jaka ładna jest **wasza** kuchnia! (wasz) ✗ wasz, wasze, waszą
+  - mój + rodzaj: Ta kuchnia, więc „wasza”. / Kuchnia is feminine, so wasza.
+
+### Znajdź błąd
+
+- `pos-25` [O zwierzakach] ✗ Mruczek ma własne łóżko i śpi tylko w jego łóżku. → jego → **swoim**
+  - swój czy jego?: Łóżko jest Mruczka, więc „w swoim”. „W jego łóżku” znaczy: w łóżku kogoś innego. / His own bed is swoim. “Jego” would be another cat’s bed.
+- `pos-26` [O zwierzakach] ✗ To jest mój kotka. → mój → **moja**
+  - mój + rodzaj: Ta kotka, więc „moja kotka”. Nieważne, kto mówi. / It follows the cat’s gender, not the speaker’s.
+- `pos-27` [Na mieście] ✗ To jest ichni samochód. → ichni → **ich**
+  - jego, jej, ich: „Ichni” słychać czasem w domu, ale w starannej polszczyźnie mówimy „ich”. / You may have heard “ichni” at home, but the standard form is ich.
+- `pos-28` [O zwierzakach] ✗ Kluska myje jej łapki przed snem. {Kluska myje własne łapki.} → jej → **swoje**
+  - swój czy jego?: Myje własne łapki, więc „swoje”. „Jej łapki” to łapki innej kotki. / Her own paws: swoje. “Jej” points to another cat.
+- `pos-29` [O rodzinie] ✗ Nasze rodzice lubią koty. → Nasze → **Nasi**
+  - nasi czy nasze?: Rodzice to osoby, a wśród nich jest mężczyzna: nasi rodzice. / People including a man: nasi, moi, twoi, wasi.
+- `pos-30` [O rodzinie] ✗ Swoja siostra mieszka w Poznaniu. {Mówisz o własnej siostrze.} → Swoja → **Moja**
+  - swój nie opisuje podmiotu: Siostra jest tu podmiotem, a „swój” nie może opisywać podmiotu. / Swój can’t go with the subject, so say moja.
+- `pos-31` [Ze znajomymi] ✗ Idę na koncert z mój kolegą. → mój → **moim**
+  - mój + przypadek: „Mój” też się odmienia: z moim kolegą. / The possessive takes the instrumental too.
+
+### Dlaczego tak?
+
+- `pos-32` Łatka lubi Kluskę i jej miskę. Czyja to miska? **Kluski, bo o własnej misce Łatki powiemy „swoją”.** ✗ Łatki, bo Łatka jest podmiotem. ✗ Obu kotek, bo „jej” to liczba mnoga.
+  - swój czy jego?: Łatka lubi swoją miskę = własną. Łatka lubi jej miskę = miskę Kluski. / Swoją would mean Łatka’s own bowl.
+- `pos-33` [O rodzinie] Rozmawiam z jego siostrą. Dlaczego „jego” się nie zmienia? **„Jego”, „jej” i „ich” nigdy się nie odmieniają.** ✗ „Siostra” jest rodzaju męskiego. ✗ Po „z” nic się nie odmienia.
+  - jego, jej, ich: Jego siostra, jego siostrę, z jego siostrą. Zawsze „jego”. / It’s the same in every case.
+
+### Posortuj
+
+- `pos-34` [Gdy czegoś szukasz] Czyj, czyja czy czyje? **czyj**: kot, pokój, szalik; **czyja**: miska, torba, mysz; **czyje**: dziecko, łóżko, imię
+  - czyj + rodzaj: Czyj kot, czyja miska, czyje dziecko. Uwaga: czyja mysz. / It follows gender. Watch out for mysz: feminine.
+- `pos-35` Które słowa się odmieniają? **odmienia się**: mój, nasz, swój, twój; **nigdy**: jego, jej, ich
+  - jego, jej, ich: O moim, o naszym, o swoim, ale zawsze: jego, jej, ich. / Only jego, jej and ich stay the same.
+
+### Historia
+
+- `pos-36` [O zwierzakach] **Miska Kluski**: Kluska je tylko ze **swojej** miski. Mruczek jest łakomy. Zjadł już **swój** obiad i patrzy na jedzenie Kluski. „To **moja** miska!”, krzyczy Kluska. „A gdzie jest **twoja**?” Mruczek pokazuje łapą. No tak, **jego** miska jest pusta.
+  - swojej ✗ swoją, swoja: Skąd je? Ze swojej miski. To dopełniacz. / From her own bowl: genitive.
+  - swój ✗ swojego, swoim: Zjadł co? Swój obiad. Obiad to rzecz, więc bez zmian. / Accusative, and a thing doesn’t change.
+  - moja ✗ mój, moje: Ta miska, więc „moja”. / Miska is feminine.
+  - twoja ✗ twój, twoje: Nadal chodzi o miskę: twoja. / Still about the bowl, so feminine.
+  - jego ✗ swoja, jej: Miska jest podmiotem, więc nie „swoja”, tylko „jego”. / Swój can’t describe the subject.
+  - swój czy jego?: „Swój” wskazuje na podmiot zdania, ale nigdy go nie opisuje. / Swój points back to the subject but never describes it.
+- `pos-37` [Gdy czegoś szukasz] **Zgubiony szalik**: Kluska znalazła szalik. „**Czyj** jest ten szalik?”, pyta. „Może Łatki? Nie, **jej** szalik jest czerwony.” „To szalik **naszych** sąsiadów!”, mówi Puszek. Sąsiedzi bardzo się cieszą, bo lubią **swój** szalik. Dają Klusce rybę za **jej** pomoc.
+  - Czyj ✗ Czyja, Czyje: Ten szalik, więc „czyj”. / Szalik is masculine.
+  - jej ✗ swój, ją: Szalik Łatki to „jej szalik”. / Łatka’s scarf: jej.
+  - naszych ✗ nasi, naszymi: Szalik kogo? Naszych sąsiadów. To dopełniacz. / Genitive plural: naszych.
+  - swój ✗ swoim, swojego: Lubią co? Swój szalik. To rzecz, więc bez zmian. / Accusative, and a thing doesn’t change.
+  - jej ✗ swoją, ją: Pomaga Kluska, a podmiotem są sąsiedzi, więc „jej”. / The neighbours are the subject, but the help is Kluska’s.
+  - czyj?: Zawsze pytaj: kto jest podmiotem i do kogo należy ta rzecz? / Ask who the subject is, and who owns the thing.
+
 ## Slang · Slang (Ziomek, 37)
 
 Slang to język kolegów. Słowa są luźne, ale gramatyka zostaje ta sama: nie mam kasy, gadam z ziomkiem, mówię bez ściemy.
@@ -1373,16 +1355,13 @@ Imię: Ziomek, Ziomka, Ziomkowi, Ziomka, Ziomkiem, Ziomku, Ziomku!
   - slang + narzędnik: Z kim? Z ziomkiem. „Ziomek” to dobry kolega. / Ziomek = mate. After k the ending is -iem.
 - `sla-25` [Oficjalnie] Wchodzisz do urzędu. Mówisz: **Dzień dobry!** ✗ Siema!, Elo!, Siemka!
   - kiedy nie używać: Do obcych dorosłych mówimy „dzień dobry”. „Siema” brzmiałoby niegrzecznie. / With adults you don’t know, slang sounds rude.
-
-### Dopisz końcówkę
-
-- `sla-26` [Ze znajomymi] Zupełnie nie ogarni**am** tej gry. (ogarniać, ja)
+- `sla-26` [Ze znajomymi] Zupełnie nie **ogarniam** tej gry. (ogarniać, ja) ✗ ogarnię, ogarniem, ogarnia
   - slang: czasowniki: Ja ogarniam, ty ogarniasz, on ogarnia. Zwykła odmiana. / Regular verb: ogarniam, ogarniasz, ogarnia.
-- `sla-27` [Na czacie] Nie kum**am** tego żartu. (kumać, ja)
+- `sla-27` [Na czacie] Nie **kumam** tego żartu. (kumać, ja) ✗ kumię, kumem, kuma
   - slang: czasowniki: „Kumać” to rozumieć: kumam, kumasz, kuma. / Kumać = to get it: kumam, kumasz, kuma.
-- `sla-28` [Ze znajomymi] Zostało mi mało hajs**u**. (hajs)
+- `sla-28` [Ze znajomymi] Zostało mi mało **hajsu**. (hajs) ✗ hajs, hajsa, hajsem
   - slang + dopełniacz: Po „mało” jest dopełniacz: mało hajsu. / Mało is an amount, so it takes the genitive.
-- `sla-29` [Ze znajomymi] Bawiliśmy się na maks**a**! (maks)
+- `sla-29` [Ze znajomymi] Bawiliśmy się na **maksa**! (maks) ✗ maksu, maksem, maksy
   - stałe zwroty: „Na maksa” znaczy „bardzo, najmocniej, jak się da”. / To the max. A fixed phrase.
 
 ### Znajdź błąd
@@ -1524,22 +1503,19 @@ Imię: Pączek, Pączka, Pączkowi, Pączka, Pączkiem, Pączku, Pączku!
   - ilość → dopełniacz: Bochenek czego? Chleba. Bochenek to cały chleb. / Bochenek = a loaf. A loaf of what? Genitive.
 - `del-18` [W sklepie] Poproszę trzy **bułki**. (bułka) ✗ bułek, bułkę, bułka
   - 2, 3, 4 → liczba mnoga: Trzy bułki, ale pięć bułek. / 2-4 take the ordinary plural. Bułka = a bread roll.
-
-### Dopisz końcówkę
-
-- `del-19` [Przy ladzie] Poproszę piętnaście deka boczk**u**. (boczek)
+- `del-19` [Przy ladzie] Poproszę piętnaście deka **boczku**. (boczek) ✗ boczek, boczka, boczeku
   - waga → dopełniacz: „Boczek” dostaje -u: boczku. Tak jak cukru. / Boczek = bacon. It takes -u.
-- `del-20` [W sklepie] Poproszę pięć buł**ek**. (bułka)
+- `del-20` [W sklepie] Poproszę pięć świeżych **bułek**. (bułka) ✗ bułki, bułków, bułk
   - 5 i więcej → dopełniacz: Pojawia się „e”, żeby łatwiej było wymówić: bułek, parówek. / An e slips in to make it easier to say: bułka → bułek.
-- `del-21` [Przy ladzie] Poproszę pół kilo twarog**u**. (twaróg)
+- `del-21` [Przy ladzie] Poproszę jeszcze pół kilo **twarogu**. (twaróg) ✗ twaróg, twarógu, twarogiem
   - waga → dopełniacz: Twaróg → twarogu. „Ó” zmienia się w „o”. / Twaróg = farmer’s cheese. The ó becomes o.
-- `del-22` [Przy ladzie] Poproszę sześć kabanos**ów**. (kabanos)
+- `del-22` [Przy ladzie] Poproszę sześć **kabanosów**. (kabanos) ✗ kabanosy, kabanosuw, kabanosa
   - 5 i więcej → dopełniacz: Sześć kabanosów. Końcówkę -ów piszemy zawsze przez „ó”. / The ending -ów is always spelled with ó.
-- `del-23` [Przy ladzie] Poproszę dwie kiełbas**y**. (kiełbasa)
+- `del-23` [Przy ladzie] Poproszę dwie **kiełbasy**. (kiełbasa) ✗ kiełbas, kiełbasa, kiełbasę
   - 2, 3, 4 → liczba mnoga: Dwie, trzy, cztery kiełbasy. / The ordinary plural for 2, 3 and 4.
-- `del-24` [Przy ladzie] Poproszę jedną kaszank**ę**. (kaszanka)
+- `del-24` [Przy ladzie] Poproszę też jedną **kaszankę**. (kaszanka) ✗ kaszanką, kaszanka, kaszanki
   - poproszę + biernik: Jedna rzecz po „poproszę” stoi w bierniku: kaszankę. / Kaszanka = blood sausage with buckwheat. One item: accusative.
-- `del-25` [Przy ladzie] Poproszę kilogram kapust**y** kiszonej. (kapusta)
+- `del-25` [Przy ladzie] Poproszę kilogram **kapusty** kiszonej. (kapusta) ✗ kapustę, kapuście, kapusta
   - waga → dopełniacz: Kilogram czego? Kapusty kiszonej. Oba słowa są w dopełniaczu. / A kilo of sauerkraut. Both words are genitive.
 
 ### Znajdź błąd
@@ -1736,22 +1712,19 @@ Imię: Tygrys, Tygrysa, Tygrysowi, Tygrysa, Tygrysem, Tygrysie, Tygrysie!
   - ilość → dopełniacz: Kilka czego? Pytań. „Kilka” działa jak pięć. / I’ll ask you a few questions. Kilka works like 5.
 - `wyw-19` [W gabinecie] „Na co się pani leczy?” To pytanie o **choroby przewlekłe** ✗ ulubionego lekarza, cenę leków, termin wizyty
   - zwroty: wywiad: Tak naturalnie pytamy o choroby, które ktoś ma od dawna. / What are you being treated for? It asks about chronic conditions.
-
-### Dopisz końcówkę
-
-- `wyw-20` [W gabinecie] Czy ma pan gorączk**ę**? (gorączka)
+- `wyw-20` [W gabinecie] Czy ma pan **gorączkę**? (gorączka) ✗ gorączka, gorączki, gorączką
   - mieć + biernik: Ma co? Gorączkę. / Do you have a fever?
-- `wyw-21` [W gabinecie] Od kiedy ma pani tę wysypk**ę**? (wysypka)
+- `wyw-21` [W gabinecie] Od kiedy ma pani tę **wysypkę**? (wysypka) ✗ wysypką, wysypki, wysypka
   - mieć + biernik: Ma co? Tę wysypkę. / How long have you had this rash?
-- `wyw-22` [W gabinecie] Czy choruje pani na cukrzyc**ę**? (cukrzyca)
+- `wyw-22` [W gabinecie] Czy choruje pani na **cukrzycę**? (cukrzyca) ✗ cukrzyca, cukrzycy, cukrzycą
   - chorować na + biernik: Na co? Na cukrzycę. Starsi pacjenci mówią czasem „na cukier”. / Do you have diabetes? Older patients may call it “cukier”.
-- `wyw-23` [W gabinecie] Czy miał pan kiedyś zawał serc**a**? (serce)
+- `wyw-23` [W gabinecie] Czy miał pan kiedyś zawał **serca**? (serce) ✗ serce, sercu, sercem
   - dopełniacz: Zawał czego? Serca. A udar dotyczy mózgu. / Have you ever had a heart attack? Udar = a stroke.
-- `wyw-24` [W gabinecie] Czy boli pan**a** głowa?
+- `wyw-24` [W gabinecie] Czy boli **pana** głowa? {Pytasz mężczyznę.} ✗ pan, panu, panem
   - boli kogo?: Boli kogo? Pana. / Does your head hurt? Accusative: pana.
-- `wyw-25` [W gabinecie] Czy ma pani problemy ze sn**em**? (sen)
+- `wyw-25` [W gabinecie] Czy ma pani problemy ze **snem**? (sen) ✗ sen, snu, senem
   - z (z czym?) + narzędnik: Problemy z czym? Ze snem. „E” wypada: sen, snem. / Do you have trouble sleeping?
-- `wyw-26` [W gabinecie] Czy ma pan trudności z oddychani**em**? (oddychanie)
+- `wyw-26` [W gabinecie] Czy ma pan trudności z **oddychaniem**? (oddychanie) ✗ oddychanie, oddychania, oddychaniu
   - z (z czym?) + narzędnik: Trudności z czym? Z oddychaniem. / Do you have trouble breathing?
 
 ### Znajdź błąd
@@ -1912,22 +1885,19 @@ Imię: Figa, Figi, Fidze, Figę, Figą, Fidze, Figo!
   - patrzeć na + biernik: Patrzeć na co? Na palec, bez zmian. / Follow my finger with your eyes.
 - `bad-18` [W gabinecie] Ciśnienie 130/80 to „sto trzydzieści **na** osiemdziesiąt”. ✗ do, z, od
   - jak czytać wyniki: Ciśnienie czytamy z „na”: sto trzydzieści na osiemdziesiąt. / 130 over 80: “over” is na.
-
-### Dopisz końcówkę
-
-- `bad-19` [W gabinecie] Proszę się położyć na lewym bok**u**. (bok)
+- `bad-19` [W gabinecie] Proszę się położyć na lewym **boku**. (bok) ✗ bokiem, bok, bokie
   - miejscownik: -u po k: Na czym? Na lewym boku. / Lie on your left side, please.
-- `bad-20` [W gabinecie] Proszę oddychać ust**ami**. (usta)
+- `bad-20` [W gabinecie] Proszę oddychać **ustami**. (usta) ✗ usta, ustach, ustom
   - czym? narzędnik bez „z”: Oddychać czym? Ustami albo nosem. / Breathe through your mouth. No preposition needed.
-- `bad-21` [W gabinecie] Czy mogę pan**a** zbadać?
+- `bad-21` [W gabinecie] Czy mogę **pana** zbadać? {Badasz mężczyznę.} ✗ pan, panu, panem
   - zbadać kogo?: Zbadać kogo? Pana. / May I examine you? Accusative: pana.
-- `bad-22` [W gabinecie] Proszę zacisnąć prawą pięś**ć**. (pięść)
+- `bad-22` [W gabinecie] Proszę zacisnąć prawą **pięść**. (pięść) ✗ pięścią, pięści, pięścę
   - biernik: -ść bez zmian: Zacisnąć co? Pięść, bez zmian. / Make a fist with your right hand.
-- `bad-23` [W gabinecie] Proszę dotknąć palcem nos**a**. (nos)
+- `bad-23` [W gabinecie] Proszę dotknąć palcem **nosa**. (nos) ✗ nos, nosu, nosem
   - dotknąć + dopełniacz: „Dotknąć” łączy się z dopełniaczem: nosa. / Touch your nose with your finger. Dotknąć takes the genitive.
-- `bad-24` [W gabinecie] Zrobimy pani badanie krw**i**. (krew)
+- `bad-24` [W gabinecie] Zrobimy pani badanie **krwi**. (krew) ✗ krew, krewi, krwią
   - dopełniacz: Badanie czego? Krwi. „E” wypada: krew, krwi. / We’ll do a blood test. The e drops out.
-- `bad-25` [W gabinecie] Proszę przez chwilę nie oddych**ać**. (oddychać)
+- `bad-25` [W gabinecie] Proszę przez chwilę nie **oddychać**. (oddychać) ✗ oddychaj, oddycha, oddychanie
   - proszę + bezokolicznik: Także po „proszę nie” jest forma podstawowa. / Please don’t breathe for a moment.
 
 ### Znajdź błąd
@@ -2085,20 +2055,17 @@ Imię: Mięta, Mięty, Mięcie, Miętę, Miętą, Mięcie, Mięto!
   - 2, 3, 4 → liczba mnoga: Trzy szwy, ale pięć szwów. „E” wypada: szew, szwy. / I’ll put in three stitches.
 - `lec-18` [W gabinecie] „Zwolnienie” dla pacjenta to dokument do **pracy**. ✗ apteki, szpitala, banku
   - słownictwo: dokumenty: Pacjent zapyta: „Czy dostanę zwolnienie?”, a w Polsce też: „L4”. / A sick note for work. In Poland patients may call it “L4”.
-
-### Dopisz końcówkę
-
-- `lec-19` [W gabinecie] Proszę brać jedną tabletk**ę** rano. (tabletka)
+- `lec-19` [W gabinecie] Proszę brać jedną **tabletkę** rano. (tabletka) ✗ tabletką, tabletka, tabletki
   - biernik: -a → -ę: Brać co? Tabletkę. / One tablet in the morning.
-- `lec-20` [W gabinecie] Proszę pić dużo wod**y**. (woda)
+- `lec-20` [W gabinecie] Proszę pić dużo **wody**. (woda) ✗ wodę, woda, wodą
   - ilość → dopełniacz: Dużo czego? Wody. / Drink plenty of water.
-- `lec-21` [W gabinecie] Ten lek bierze się przed jedzeni**em**. (jedzenie)
+- `lec-21` [W gabinecie] Ten lek bierze się przed **jedzeniem**. (jedzenie) ✗ jedzenie, jedzenia, jedzeniu
   - przed + narzędnik: Przed czym? Przed jedzeniem. / Before food: przed + instrumental.
-- `lec-22` [W gabinecie] Zapraszam panią na następną kontrol**ę**. (kontrola)
+- `lec-22` [W gabinecie] Zapraszam panią na następną **kontrolę**. (kontrola) ✗ kontrolą, kontroli, kontrola
   - na + biernik: Na co? Na kontrolę, czyli wizytę sprawdzającą. / Kontrola = a follow-up visit.
-- `lec-23` [W gabinecie] Zalecam dietę bez sol**i**. (sól)
+- `lec-23` [W gabinecie] Zalecam dietę bez **soli**. (sól) ✗ sól, sóli, solą
   - bez + dopełniacz: Bez czego? Bez soli. „Ó” zmienia się w „o”. / I recommend a salt-free diet.
-- `lec-24` [W gabinecie] Ma pani za wysoki poziom cukr**u**. (cukier)
+- `lec-24` [W gabinecie] Ma pani za wysoki poziom **cukru**. (cukier) ✗ cukier, cukra, cukrem
   - dopełniacz: Poziom czego? Cukru. / Your blood sugar is too high.
 
 ### Znajdź błąd
@@ -2276,20 +2243,17 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
   - boli czy bolą?: „Plecy” są zawsze w liczbie mnogiej, więc „bolą”. / Plecy is plural-only, so bolą.
 - `pac-19` [Raport dla zespołu] Pacjent nie ma **gorączki**. (gorączka) ✗ gorączkę, gorączka, gorączką
   - przeczenie → dopełniacz: Ma gorączkę, ale nie ma gorączki. / No fever: genitive after nie ma.
-
-### Dopisz końcówkę
-
-- `pac-20` [Raport dla zespołu] Pacjentka ma wysypkę na plec**ach**. (plecy)
+- `pac-20` [Raport dla zespołu] Pacjentka ma wysypkę na **plecach**. (plecy) ✗ plecy, plecami, pleców
   - na + miejscownik: Gdzie? Na plecach. / A rash on her back.
-- `pac-21` [Raport dla zespołu] Pacjent kaszle od tygodni**a**. (tydzień)
+- `pac-21` [Raport dla zespołu] Pacjent kaszle od **tygodnia**. (tydzień) ✗ tydzień, tygodniu, tydzienia
   - od + dopełniacz: Od kiedy? Od tygodnia. / He’s been coughing for a week.
-- `pac-22` [Raport dla zespołu] Pacjentka jest uczulona na penicylin**ę**. (penicylina)
+- `pac-22` [Raport dla zespołu] Pacjentka jest uczulona na **penicylinę**. (penicylina) ✗ penicyliną, penicylinie, penicyliny
   - uczulony na + biernik: Na co? Na penicylinę. / She’s allergic to penicillin.
-- `pac-23` [Raport dla zespołu] Pacjent ma zawroty głow**y**. (głowa)
+- `pac-23` [Raport dla zespołu] Pacjent ma zawroty **głowy**. (głowa) ✗ głowa, głowie, głową
   - dopełniacz: Pacjent powie „kręci mi się w głowie”, a ty zapiszesz: zawroty głowy. / He says kręci mi się w głowie; you write zawroty głowy.
-- `pac-24` [Nagły przypadek] Pacjent ma ból w klatce piersiow**ej**. (klatka piersiowa)
+- `pac-24` [Nagły przypadek] Pacjent ma ból w klatce **piersiowej**. (piersiowa) ✗ piersiowa, piersiowe, piersiową
   - w + miejscownik: Gdzie? W klatce piersiowej. / Chest pain.
-- `pac-25` [Raport dla zespołu] Pacjentka źle się czuj**e**. (czuć się)
+- `pac-25` [Raport dla zespołu] Pacjentka źle się **czuje**. (czuć się) ✗ czuję, czujesz, czują
   - czasownik: on, ona: Ja czuję się, ona czuje się. / The patient feels unwell. Ona czuje, ja czuję.
 
 ### Znajdź błąd
