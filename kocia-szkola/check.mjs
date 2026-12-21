@@ -32,7 +32,7 @@ const has = x => typeof x === 'string' && x.trim() !== '';
 const L = '[\\p{L}\\p{N}]';
 const count = (text, word) => [...text.matchAll(new RegExp(`(?<!${L})${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!${L})`, 'gu'))].length;
 const ids = new Set(), prompts = new Set();
-const NEEDS = { pick: ['prompt', 'answer'], case: ['prompt', 'answer', 'base', 'form', 'trigger'], mistake: ['prompt', 'bad', 'answer', 'trigger'], why: ['prompt', 'question', 'questionEn', 'answer', 'trigger'], sort: ['prompt'], count: ['prompt', 'answer', 'trigger'], story: ['title', 'text'] };
+const NEEDS = { pick: ['prompt', 'answer'], ask: ['prompt', 'answer', 'trigger', 'case'], case: ['prompt', 'answer', 'base', 'form', 'trigger'], mistake: ['prompt', 'bad', 'answer', 'trigger'], why: ['prompt', 'question', 'questionEn', 'answer', 'trigger'], sort: ['prompt'], count: ['prompt', 'answer', 'trigger'], story: ['title', 'text'] };
 
 const played = read('game.js').match(/const TYPES = \[([^\]]*)\]/)[1];
 for (const t of Object.keys(NEEDS)) if (!played.includes(`'${t}'`)) bad('game.js', `TYPES is missing ${t}, so those items are never shown`);
@@ -71,9 +71,10 @@ for (const u of UNITS) {
     if (i.hint && !has(i.hintEn)) bad(at, 'hint has no English');
     const key = i.prompt && i.type !== 'why' ? i.prompt : i.id; if (prompts.has(key)) bad(at, 'repeated prompt'); else prompts.add(key);
     if (i.trigger && !count(i.prompt, i.trigger)) bad(at, `trigger "${i.trigger}" is not in the prompt`);
-    if (['pick', 'case', 'why', 'count'].includes(i.type)) options(at, i);
+    if (['pick', 'ask', 'case', 'why', 'count'].includes(i.type)) options(at, i);
     if (i.type === 'case') for (const k of [i.answer, ...i.wrong]) if (!CASES[k]) bad(at, `unknown case ${k}`);
-    if (['pick', 'case', 'count'].includes(i.type) && i.prompt.split('___').length !== 2) bad(at, 'prompt needs exactly one ___');
+    if (['pick', 'ask', 'case', 'count'].includes(i.type) && i.prompt.split('___').length !== 2) bad(at, 'prompt needs exactly one ___');
+    if (i.type === 'ask' && !count(CASES[i.case]?.[2] || '', i.answer.toLowerCase())) bad(at, `"${i.answer}" is not a question of case ${i.case}`);
     if (i.type === 'mistake' && (count(i.prompt, i.bad) !== 1 || i.bad.includes(' '))) bad(at, `"${i.bad}" must be one word that appears once`);
     if (i.type === 'mistake' && i.bad === i.answer) bad(at, 'the fix is the same as the mistake');
     if (i.type === 'sort') {
@@ -96,7 +97,7 @@ const ruleNames = [...read('content/rules.js').matchAll(/^  \[\[(.*?)\], '/gm)].
 for (const [n, r] of ruleNames.entries()) if (ruleNames.indexOf(r) !== n) bad('rules.js', `"${r}" is explained twice`);
 
 /* ---------- CONTENT.md ---------- */
-const TITLES = { case: 'Który to przypadek?', pick: 'Wybierz formę', mistake: 'Znajdź błąd', why: 'Dlaczego tak?', sort: 'Posortuj', count: 'Ile kotów?', story: 'Historia' };
+const TITLES = { ask: 'Wybierz pytanie', case: 'Który to przypadek?', pick: 'Wybierz formę', mistake: 'Znajdź błąd', why: 'Dlaczego tak?', sort: 'Posortuj', count: 'Ile kotów?', story: 'Historia' };
 const out = ['# Kocia Szkoła: wszystkie zdania', '', 'Made from the files in `content/` by `node kocia-szkola/check.mjs --write`. Fix mistakes there, not here.', ''];
 const extra = i => `  - ${i.rule}: ${i.why} / ${i.whyEn}`;
 for (const u of UNITS) {
@@ -111,7 +112,7 @@ for (const u of UNITS) {
     out.push('', `### ${TITLES[type]}`, '');
     for (const i of list) {
       const scene = i.when ? ` [${SCENES[i.when][0]}]` : '', given = i.base ? ` (${i.base})` : '', hint = i.hint ? ` {${i.hint}}` : '';
-      if (type === 'pick' || type === 'count') out.push(`- \`${i.id}\`${scene} ${i.prompt.replace('___', `**${i.answer}**`)}${given}${hint} ✗ ${i.wrong.join(', ')}`, extra(i));
+      if (['pick', 'ask', 'count'].includes(type)) out.push(`- \`${i.id}\`${scene} ${i.prompt.replace('___', `**${i.answer}**`)}${given}${hint}${i.case ? ` → ${CASES[i.case][0]}` : ''} ✗ ${i.wrong.join(', ')}`, extra(i));
       if (type === 'case') out.push(`- \`${i.id}\`${scene} ${i.prompt.replace('___', `**${i.form}**`)}${given}${hint} → **${CASES[i.answer][0]}** ✗ ${i.wrong.map(k => CASES[k][0]).join(', ')}`, extra(i));
       if (type === 'mistake') out.push(`- \`${i.id}\`${scene} ✗ ${i.prompt}${hint} → ${i.bad} → **${i.answer}**`, extra(i));
       if (type === 'why') out.push(`- \`${i.id}\`${scene} ${i.prompt} ${i.question} **${i.answer}** ✗ ${i.wrong.join(' ✗ ')}`, extra(i));

@@ -11,6 +11,7 @@
    base (dictionary form, shown in brackets), hint + hintEn (extra context).
 
    type 'pick'     prompt with ___, answer, wrong: []
+   type 'ask'      prompt with ___ where a question word goes, answer = that word, wrong: [], case = the key of CASES it leads to
    type 'case'     prompt with ___, base, answer = a key of CASES, form = the word in that case, wrong: [keys]
    type 'mistake'  prompt = a sentence with one wrong word, bad = that word, answer = the fix
    type 'why'      prompt = a sentence, question + questionEn, answer, wrong: []

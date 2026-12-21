@@ -29,7 +29,7 @@ for (const [id, p] of Object.entries(loadObject('progress')))
   if (isObject(p)) progress[id] = { box: Math.min(5, whole(p.box)), due: whole(p.due), seen: whole(p.seen), missed: whole(p.missed) };
 
 /* ================= Content lookups ================= */
-const TYPES = ['pick', 'case', 'mistake', 'why', 'sort', 'count', 'story'];
+const TYPES = ['pick', 'ask', 'case', 'mistake', 'why', 'sort', 'count', 'story'];
 const ALL = [];
 // An item of a type this version doesn't know is skipped, in case an old page meets a newer unit file.
 for (const unit of UNITS) for (const item of unit.items) if (TYPES.includes(item.type)) { item.unit = unit; ALL.push(item); }
@@ -71,7 +71,7 @@ function record(item, right, again) {
 }
 const known = unit => unit.items.reduce((sum, i) => sum + Math.min(boxOf(i), 3) / 3, 0) / unit.items.length;
 
-const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, case: 6 };
+const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, ask: 4, case: 6 };
 function chooseItems(unit) {
   const old = shuffle(unit.items.filter(isDue)), fresh = shuffle(unit.items.filter(i => i.unit && !isSeen(i)));
   const rest = unit.items.filter(i => isSeen(i) && !isDue(i)).sort((a, b) => boxOf(a) - boxOf(b));
@@ -215,7 +215,7 @@ $('#closeBtn').onclick = toHome;
 $('#helpBtn').onclick = () => { if (task) openCheat(task.item.unit); };
 
 const ASK = {
-  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], case: ['Jaki to przypadek?', 'Which case does the gap need?'],
+  pick: ['Wybierz dobrą formę.', 'Pick the right form.'], ask: ['O co tu pytasz? Wybierz pytanie.', 'Which question word fits?'], case: ['Jaki to przypadek?', 'Which case does the gap need?'],
   mistake: ['Znajdź błąd i dotknij go.', 'Tap the word that’s wrong.'], why: ['Dlaczego właśnie tak?', 'Why is it like this?'],
   sort: ['Przeciągnij słowa albo dotknij słowa, a potem pola.', 'Drag, or tap a word and then a box.'],
   count: ['Dodawaj i patrz, co się zmienia.', 'Add more and watch the sentence change.'],
@@ -261,6 +261,7 @@ const DRAW = {
   pick(box, item) {
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div>${optionList([item.answer, ...item.wrong])}`;
   },
+  ask(box, item) { DRAW.pick(box, item); },
   case(box, item) {
     const keys = Object.keys(CASES).filter(k => k === item.answer || item.wrong.includes(k));   // always in the same order, so the names sink in
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div><div class="options cases">${keys.map(k => `<button class="option" type="button" data-option="${k}"><span>${CASES[k][0]}${en(CASES[k][1], 'small')}</span><i>${CASES[k][2]}</i></button>`).join('')}</div>`;
@@ -425,10 +426,10 @@ function settle(right) {
   say(right ? pick(['Mrrr…', 'Rybka dla ciebie!', 'Tak trzymaj!']) : 'To zdanie jeszcze wróci.', right ? '' : 'You’ll see this one again.', right ? 'good' : 'bad');
   const f = $('#feedback'); f.className = 'feedback' + (right ? '' : ' bad');
   const fixed = right ? '' : item.type === 'mistake' ? `Błąd: „${item.bad}”. Poprawnie: „${item.answer}”.` : item.type === 'sort' ? Object.entries(item.piles).map(([p, words]) => `${p}: ${words.join(', ')}`).join('; ')
-    : ['pick', 'count', 'why'].includes(item.type) ? `Poprawnie: ${item.answer}` : '';
+    : ['pick', 'ask', 'count', 'why'].includes(item.type) ? `Poprawnie: ${item.answer}` : '';
   const slips = item.type === 'story' ? task.errors.map(b => `<p><b>${esc(b.answer)}</b>: ${explain(b.why)}</p>${en(b.whyEn)}`).join('') : '';
   f.innerHTML = `<h2>${word}${right ? ' +1 🐟' : ''}</h2><span class="rule-tag">${esc(item.rule)}</span>
-    ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
+    ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${item.type === 'ask' ? `<p><b>${esc(CASES[item.case][2])} → ${esc(CASES[item.case][0])}</b>${en(` · ${CASES[item.case][1]}`, 'span')}</p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
     ${typeof RULES !== 'undefined' && RULES.has(item.rule) ? `<div class="more en" lang="en"><b>In more detail</b><p>${esc(RULES.get(item.rule))}</p></div>` : ''}
     <div class="row"><button class="btn report" type="button" id="reportBtn"></button><button class="btn main" type="button" id="nextBtn">Dalej</button></div>`;
   f.hidden = false; f.scrollTop = 0;
@@ -463,7 +464,7 @@ function confetti() {
 
 /* ================= My mistakes ================= */
 function solution(item) {
-  if (item.type === 'pick' || item.type === 'count') return item.prompt.replace('___', item.answer);
+  if (['pick', 'ask', 'count'].includes(item.type)) return item.prompt.replace('___', item.answer);
   if (item.type === 'case') return `${item.prompt.replace('___', item.form)} (${CASES[item.answer][0]})`;
   if (item.type === 'mistake') return item.prompt.replace(wordRe(item.bad), item.answer);
   return item.title || item.prompt;

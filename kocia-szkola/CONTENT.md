@@ -162,7 +162,7 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
   - twój ✗ twoja, twoje: „Tata” jest męski: twój tata. / Tata is masculine.
   - ten, ta, to: „Ten”, „ta” i „to” mówią, jaki rodzaj ma słowo. / Ten, ta and to tell you the gender.
 
-## Który przypadek? · Which case? (Szarlotka, 48)
+## Który przypadek? · Which case? (Szarlotka, 84)
 
 Polskie słowa mają siedem form, czyli przypadków. Żeby znaleźć właściwy, zadaj pytanie: „Nie mam… czego? Czasu”. Pytanie „czego?” należy do dopełniacza.
 
@@ -206,6 +206,15 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
 - Pomagam… komu? Babci. = I’m helping… whom? Grandma. (dative)
 - Interesuję się… czym? Muzyką. = I’m interested in… what? Music. (instrumental)
 
+**The question words.** These are just “who” and “what” changing their form. Decide first whether you’re asking about a person or a thing. Then try the forms after the verb and listen for the one that fits.
+
+- kto? co? = who? what? (nominative: does it)
+- kogo? czego? = whom? what? (genitive: none of, from, without)
+- komu? czemu? = to whom? to what? (dative: receives it)
+- kogo? co? = whom? what? (accusative: you see it, have it)
+- kim? czym? = with whom? with what? (instrumental)
+- o kim? o czym? = about whom? about what? (locative)
+
 **Nominative and accusative.** Nominative (mianownik) is the dictionary form, for whoever does the action. Accusative (biernik) is for what the action lands on. These two make up most simple sentences.
 
 - Mama pije kawę. = Mum (nominative) is drinking coffee (accusative).
@@ -231,6 +240,71 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
 - Widzę kota. Widzę kawę. = I see the cat / the coffee. (accusative)
 - Nie ma kota. Nie ma kawy. = There’s no cat / no coffee. (genitive)
 
+
+### Wybierz pytanie
+
+- `prz-49` [O rodzinie] W sobotę pomagam **komu**? (babcia) → celownik ✗ kogo, kim, czemu
+  - pytania: komu? czemu?: Pomagam komu? Babci. Babcia to osoba, więc „komu”, a nie „czemu”. / You give help to someone. For a person that’s komu; czemu is for things.
+- `prz-50` [Gdy czegoś szukasz] Szukam **czego**? (klucze) → dopełniacz ✗ co, kogo, czemu
+  - pytania: kogo? czego?: Szukam czego? Kluczy. Klucze to rzeczy, więc nie „kogo”. / English asks “what”, but szukać wants czego, not co.
+- `prz-51` [O pracy] Dziś nie mam **czego**? (czas) → dopełniacz ✗ co, czym, czemu
+  - pytania: kogo? czego?: Mam co? Czas. Ale nie mam czego? Czasu. / “Nie” turns co into czego.
+- `prz-52` [W kawiarni] Rano piję **co**? (kawa) → biernik ✗ czego, czym, kogo
+  - pytania: kogo? co?: Piję co? Kawę. / Co is the plain “what” for the thing you drink, eat, buy or see.
+- `prz-53` [Na spacerze] Z okna widzę **kogo**? (sąsiadka) → biernik ✗ co, komu, kto
+  - pytania: kogo? co?: Widzę kogo? Sąsiadkę. O osobę pytasz „kogo”, a o rzecz „co”. / You see whom? Kogo for a person, co for a thing.
+- `prz-54` [Gdy kogoś poznajesz] Interesuję się **czym**? (sztuka) → narzędnik ✗ co, czego, czemu
+  - pytania: kim? czym?: Interesuję się czym? Sztuką. / “Interested in what?” is czym, with no preposition.
+- `prz-55` [Ze znajomymi] Idę na koncert z **kim**? (kolega) → narzędnik ✗ kogo, kto, czym
+  - pytania: kim? czym?: Z kim? Z kolegą. „Z” w znaczeniu „razem” pyta: kim? czym? / Together with whom? Z kim. For a thing it would be z czym.
+- `prz-56` [Ze znajomymi] Rozmawiamy o **czym**? (praca) → miejscownik ✗ czego, co, kim
+  - pytania: o kim? o czym?: O czym? O pracy. Praca to nie osoba, więc nie „o kim”. / After o (about), “what” is czym.
+- `prz-57` [O rodzinie] Dziękuję **komu**? (tata) → celownik ✗ kogo, kto, czemu
+  - pytania: komu? czemu?: Dziękuję komu? Tacie. / English thanks someone directly. Polish says thanks “to” them: komu.
+- `prz-58` [W domu] Moja córka boi się **czego**? (burza) → dopełniacz ✗ co, czym, czemu
+  - pytania: kogo? czego?: Boi się czego? Burzy. / Bać się asks kogo? or czego?, never co.
+- `prz-59` [U lekarza] Ufam **komu**? (lekarka) → celownik ✗ kogo, kim, kto
+  - pytania: komu? czemu?: Ufam komu? Lekarce. / You give trust to someone, so komu.
+- `prz-60` [Na mieście] Czekam na **co**? (autobus) → biernik ✗ czym, czego, kogo
+  - pytania: kogo? co?: Czekam na co? Na autobus. Tutaj „na” nie mówi, gdzie coś jest. / Waiting for what? Na co. Na czym would ask what something is standing or lying on.
+- `prz-61` [Na mieście] Od godziny czekam na **kogo**? (siostra) → biernik ✗ kim, komu, co
+  - pytania: kogo? co?: Czekam na kogo? Na siostrę. / Waiting for whom? Na kogo.
+- `prz-62` [Przez telefon] Jutro idę do **kogo**? (dentysta) → dopełniacz ✗ komu, kim, czego
+  - pytania: kogo? czego?: Do kogo? Do dentysty. Po „do” pytasz: kogo? czego? / English says “to”, which feels like komu, but do always asks kogo or czego.
+- `prz-63` [O pracy] Moja siostra jest **kim**? (lekarka) → narzędnik ✗ kto, kogo, czym
+  - pytania: kim? czym?: Moja siostra jest kim? Lekarką. / Asking what someone is or does: kim, not kto.
+- `prz-64` [Życzenia] Kupuję prezent dla **kogo**? (mama) → dopełniacz ✗ komu, kim, kto
+  - pytania: kogo? czego?: Dla kogo? Dla mamy. Bez „dla” byłoby: kupuję komu? Mamie. / Dla asks kogo. Without dla it would be komu.
+- `prz-65` [O rodzinie] Często myślę o **kim**? (brat) → miejscownik ✗ kogo, komu, czym
+  - pytania: o kim? o czym?: Myślę o kim? O bracie. / Thinking about whom? O kim.
+- `prz-66` [O pracy] Piszę list **czym**? (długopis) → narzędnik ✗ co, czego, kim
+  - pytania: kim? czym?: Piszę czym? Długopisem. Długopis to narzędzie. / The pen is the tool you use, so czym.
+- `prz-67` [Na mieście] W muzeum przyglądam się **czemu**? (obraz) → celownik ✗ co, czego, komu
+  - pytania: komu? czemu?: Przyglądam się czemu? Obrazowi. „Czemu” znaczy też „dlaczego”, ale tu to pytanie celownika. / Przyglądać się (to look closely) takes the dative. Czemu can also mean “why”, but not here.
+- `prz-68` [W kuchni] „**Co** stoi na stole?” „Herbata.” → mianownik ✗ Kto, Czego, Czym
+  - pytania: kto? co?: Co stoi? Herbata. Herbata to rzecz, więc „co”. / What is doing the standing? The subject answers kto or co.
+- `prz-69` [Przez telefon] „**Kto** dzwonił?” „Babcia.” → mianownik ✗ Co, Komu, Kogo
+  - pytania: kto? co?: Kto dzwonił? Babcia. O osobę, która coś robi, pytasz „kto”. / Who called? The person doing it answers kto.
+- `prz-70` [Życzenia] „**Komu** dajesz ten prezent?” „Mamie.” → celownik ✗ Kogo, Kto, Kim
+  - pytania: komu? czemu?: Komu dajesz? Mamie. / To whom are you giving it? Komu.
+- `prz-71` [W kuchni] „**Czego** brakuje w tej zupie?” „Soli.” → dopełniacz ✗ Co, Czemu, Czym
+  - pytania: kogo? czego?: Czego brakuje? Soli. „Brakuje” zawsze pyta: kogo? czego? / English asks “what’s missing”, but brakuje needs czego, not co.
+- `prz-72` [O pracy] „**Czym** jedziesz do pracy?” „Tramwajem.” → narzędnik ✗ Co, Czego, Kim
+  - pytania: kim? czym?: Czym jedziesz? Tramwajem. / By what means? Czym.
+- `prz-73` [Gdy kogoś poznajesz] „Z **kim** mieszkasz?” „Z bratem.” → narzędnik ✗ kogo, kto, czym
+  - pytania: kim? czym?: Z kim? Z bratem. / With whom? Z kim.
+- `prz-74` [W domu] „**Komu** jest zimno?” „Dziecku.” → celownik ✗ Kto, Kogo, Kim
+  - pytania: komu? czemu?: Komu jest zimno? Dziecku. Po polsku jest zimno „komuś”. / English asks “who is cold?”. Polish asks to whom it is cold: komu.
+- `prz-75` [W kawiarni] „Bez **czego** pijesz kawę?” „Bez mleka.” → dopełniacz ✗ co, czym, czemu
+  - pytania: kogo? czego?: Bez czego? Bez mleka. / Without what? Bez always asks kogo or czego.
+- `prz-76` [W gabinecie] „**Kogo** boli głowa?” „Tatę.” → biernik ✗ Komu, Kto, Kim
+  - pytania: kogo? co?: Kogo boli głowa? Tatę. Głowa jest podmiotem, a tata jest w bierniku. / The head does the hurting, and the person it hurts is kogo.
+- `prz-77` [Gdy czegoś szukasz] „Na **czym** leży moja książka?” „Na stole.” → miejscownik ✗ co, czego, kim
+  - pytania: o kim? o czym?: Na czym leży? Na stole. Nic się nie rusza. / Lying on what? Na czym. Na co would need movement, as in “kładę na co?”.
+- `prz-78` [Gdy masz gości] „Na **co** masz ochotę?” „Na pizzę.” → biernik ✗ czym, czego, kogo
+  - pytania: kogo? co?: Na co masz ochotę? Na pizzę. / “What do you feel like?” is a fixed pattern: mieć ochotę na co?
+- `prz-79` [Na czacie] „Od **kogo** jest ta wiadomość?” „Od cioci.” → dopełniacz ✗ kim, komu, czego
+  - pytania: kogo? czego?: Od kogo? Od cioci. / From whom? Od always asks kogo or czego.
 
 ### Który to przypadek?
 
@@ -319,6 +393,14 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
   - miejscownik: o kim? o czym?: Marzę o czym? O urlopie. / Dreaming of time off: o + locative.
 - `prz-41` [W domu] Użyj wołacza: dobranoc, **kotku**! (kotek) {Mówisz prosto do niego.} ✗ kotka, kotkiem, kotkowi
   - wołacz: hej!: Mówisz do kotka: kotku. / Kotku is also a common pet name for someone you love.
+- `prz-80` „Komu? Czemu?” to pytania **celownika**. ✗ dopełniacza, biernika, miejscownika
+  - pytania przypadków: Pomagam komu? Babci. To celownik. / Komu? czemu? = to whom? to what? That’s the dative.
+- `prz-81` „Kogo? Czego?” to pytania **dopełniacza**. ✗ biernika, celownika, mianownika
+  - pytania przypadków: Nie ma kogo? czego? Mamy, kawy. „Czego” odróżnia dopełniacz od biernika. / Kogo appears in two cases. Paired with czego, it’s the genitive.
+- `prz-82` „Kogo? Co?” to pytania **biernika**. ✗ dopełniacza, mianownika, celownika
+  - pytania przypadków: Widzę kogo? co? Mamę, kawę. Mianownik pyta: kto? co? / Kogo with co is the accusative. The nominative pair is kto? co?
+- `prz-83` „Z kim? Czym?” to pytania **narzędnika**. ✗ miejscownika, celownika, dopełniacza
+  - pytania przypadków: Idę z kim? Jadę czym? To narzędnik. Miejscownik pyta: o kim? o czym? / With whom? With what? Instrumental. The locative uses the same words after o, w or na.
 
 ### Dlaczego tak?
 
@@ -337,6 +419,8 @@ Imię: Szarlotka, Szarlotki, Szarlotce, Szarlotkę, Szarlotką, Szarlotce, Szarl
   - pytania przypadków: Bez cukru, do mamy; pomagam bratu; z kolegą, autobusem. / If you can ask the question, you’ve found the case.
 - `prz-44` Jedna kawa, jedna szkoła, jedna książka. Jaki to przypadek? **biernik**: kawę, szkołę, książkę; **narzędnik**: kawą, szkołą, książką; **dopełniacz**: kawy, szkoły, książki
   - końcówki słów na -a: Piję kawę, pachnie kawą, nie ma kawy. / For words in -a: -ę is accusative, -ą instrumental, -y or -i genitive.
+- `prz-84` Pytasz o osobę czy o rzecz? **osoba**: kto?, kogo?, komu?, kim?; **rzecz**: co?, czego?, czemu?, czym?
+  - osoba czy rzecz?: Pary: kto i co, kogo i czego, komu i czemu, kim i czym. W bierniku para to: kogo i co. / Osoba = a person, rzecz = a thing. Words for people start with k; words for things start with c.
 
 ### Historia
 
@@ -2433,6 +2517,13 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
 - **narzędnik: kim? czym?**: The instrumental answers kim? (with or by whom?) and czym? (with or by what?). Its Polish name comes from narzędzie, “tool”, because it marks what you use: jadę pociągiem, piszę długopisem. It’s also used after z meaning “with”, and to say what someone is.
 - **miejscownik: o kim? o czym?**: The locative answers o kim? and o czym? (about whom? about what?), as well as gdzie? (where?). Its name comes from miejsce, “place”. It’s the only case that never appears without a preposition, so look for o, w, na, po or przy just before the noun.
 - **słowa, które rządzą**: In Polish a verb or preposition “governs” a case, which means it decides the ending of the noun that follows. That’s why it pays to learn them as a pair: szukać czegoś, pomagać komuś, widzieć coś. Once you know what the word in front wants, you no longer have to work out the grammar.
+- **pytania: kto? co?**: Kto is “who” and co is “what”, for whoever or whatever does the action or simply is somewhere. They go with the nominative: kto dzwonił? Babcia. Co stoi na stole? Herbata. If you could swap in “he”, “she” or “it” in English, this is the pair you want.
+- **pytania: kogo? czego?**: Kogo is for people and czego for things, and together they mark the genitive. Use them after “nie” with a verb like have or see, after do, od, bez and dla, and with szukać, bać się and brakować. English often just says “what” here, so co is the tempting mistake: szukam czego?, not szukam co?
+- **pytania: komu? czemu?**: Komu means “to whom” and czemu “to what”, and they mark the dative. Use them for whoever receives something: dawać, pomagać, dziękować and ufać all ask komu? It also covers feelings: komu jest zimno? Czemu is rare in this sense, because in everyday speech it usually means “why”.
+- **pytania: kogo? co?**: Kogo is for people and co for things, and together they mark the accusative: widzę kogo?, piję co? Kogo is also the genitive word, so it can’t settle the case alone. Put a thing in its place: if you would ask co? it’s accusative, and if you would ask czego? it’s genitive.
+- **pytania: kim? czym?**: Kim is for people and czym for things, and they mark the instrumental: z kim? (together with whom), czym? (using what), kim jest? (what does she do). For “with”, keep the z. For a tool or a means of transport there is no preposition: jadę czym? Tramwajem.
+- **pytania: o kim? o czym?**: The locative uses the same words as the instrumental, kim and czym, but only after certain prepositions: o kim?, o czym?, na czym?, w czym? So look at the word in front. After o, w or na it’s the locative; with z, or with no preposition at all, it’s the instrumental.
+- **osoba czy rzecz?**: The question words come in pairs, one for people and one for things: kto and co, kogo and czego, komu and czemu, kim and czym. First decide whether you’re asking about a person or a thing, then pick the form. The accusative is the odd one out, pairing kogo with co. Animals usually count with people here.
 - **pytania przypadków**: Each case has its own question words, and they’re the quickest test you have. Take the word before the gap and ask the question that sounds natural: pomagam… komu? So it’s dative. Bez… czego? So it’s genitive. Your ear already knows which question fits, even if you’ve never learned the case names.
 - **końcówki słów na -a**: Words in -a have clear endings, so they’re perfect for testing a case. Accusative is -ę (kawę), instrumental is -ą (kawą), and genitive is -y or -i (kawy). If you’re unsure about a masculine word such as kota, swap in kawa in the same sentence and see which form appears.
 - **biernik czy dopełniacz?**: For men and male animals the accusative borrows the genitive form, so kota can be either one. The ending can’t tell you which, so look at the job it does. Seeing, having and liking take the accusative; missing, lacking and “of” take the genitive. Or swap in kawa: widzę kawę (accusative), nie ma kawy (genitive).
