@@ -101,22 +101,19 @@ Imię: Mruczek, Mruczka, Mruczkowi, Mruczka, Mruczkiem, Mruczku, Mruczku!
   - -o → to: „To” i „nowe” są nijakie, więc pasuje tylko „krzesło”. / Both “to” and “nowe” are neuter, so only krzesło fits.
 - `rod-17` Ta **powieść** ma czterysta stron. ✗ słownik, zeszyt, opowiadanie
   - wyjątek: ta + spółgłoska: „Powieść” to długa książka z fabułą. Słowa na -ść są zwykle żeńskie. / Powieść = a novel. Words in -ść are usually feminine.
-
-### Dopisz końcówkę
-
-- `rod-18` [Gdy coś opisujesz] Ogon Mruczka jest rud**y**. (rudy)
+- `rod-18` [Gdy coś opisujesz] Ogon Mruczka jest **rudy**. (rudy) ✗ ruda, rude, rudego
   - przymiotnik + rodzaj: „Ogon” jest męski, więc rudy. „Rudy” to pomarańczowobrązowy. / Ogon is masculine. Rudy = ginger.
-- `rod-19` Ta noc jest bardzo ciemn**a**. (ciemny)
+- `rod-19` Ta noc jest bardzo **ciemna**. (ciemny) ✗ ciemny, ciemne, ciemną
   - wyjątek: ta + spółgłoska: „Noc” jest żeńska, więc przymiotnik ma -a: ciemna. / Noc is feminine, so the adjective ends in -a.
-- `rod-20` [Gdy coś opisujesz] To akwarium jest ogromn**e**. (ogromny)
+- `rod-20` [Gdy coś opisujesz] To akwarium jest **ogromne**. (ogromny) ✗ ogromny, ogromna, ogromnym
   - -um → to: „Akwarium” jest nijakie, więc ogromne. / Words in -um are neuter, so the adjective ends in -e.
-- `rod-21` [W kuchni] Śniadanie było pyszn**e**. (pyszny)
+- `rod-21` [W kuchni] Śniadanie było **pyszne**. (pyszny) ✗ pyszny, pyszna, pysznie
   - -e → to: „Śniadanie” kończy się na -e, więc jest nijakie: pyszne. / Śniadanie is neuter. Pyszny = delicious.
-- `rod-22` [W podróży] Ta podróż była bardzo dług**a**. (długi)
+- `rod-22` [W podróży] Ta podróż była bardzo **długa**. (długi) ✗ długi, długie, długą
   - wyjątek: ta + spółgłoska: „Podróż” jest żeńska: ta podróż, więc długa. / Podróż (journey) is feminine.
-- `rod-23` Ten poeta jest już star**y**. (stary)
+- `rod-23` Ten poeta jest już **stary**. (stary) ✗ stara, stare, starego
   - wyjątek: ten + -a: Poeta to on, mimo końcówki -a: stary poeta. / Poeta is masculine in spite of the -a.
-- `rod-24` [U lekarza] Moja twarz jest cała czerwon**a**. (czerwony)
+- `rod-24` [U lekarza] Moja twarz jest cała **czerwona**. (czerwony) ✗ czerwony, czerwone, czerwoną
   - wyjątek: ta + spółgłoska: „Twarz” jest żeńska: ta twarz, więc czerwona. / Twarz (face) is feminine.
 
 ### Znajdź błąd
@@ -266,22 +263,19 @@ Imię: Łatka, Łatki, Łatce, Łatkę, Łatką, Łatce, Łatko!
   - biernik: -a → -ę: „Tata” jest męski, ale odmienia się jak słowa na -a: tatę. / Tata is masculine but declines like other -a words.
 - `bie-17` [U lekarza] Kot musi wziąć **lekarstwo**. (lekarstwo) ✗ lekarstwę, lekarstwem, lekarstwu
   - biernik: nijakie bez zmian: „Lekarstwo” jest nijakie, więc się nie zmienia. / Neuter, so no change.
-
-### Dopisz końcówkę
-
-- `bie-18` [O zwierzakach] Łatka goni jedną much**ę**. (mucha)
+- `bie-18` [O zwierzakach] Łatka goni jedną **muchę**. (mucha) ✗ mucha, muchą, muchy
   - biernik: -a → -ę: Goni kogo? Muchę. „Gonić” to biec za kimś. / Gonić = to chase. Words in -a take -ę.
-- `bie-19` [W kawiarni] Poproszę jedną herbat**ę**. (herbata)
+- `bie-19` [W kawiarni] Poproszę jedną **herbatę**. (herbata) ✗ herbatą, herbata, herbaty
   - biernik: -a → -ę: Zamawiasz co? Herbatę. / What you order takes -ę if it ends in -a.
-- `bie-20` [O zwierzakach] Sąsiedzi mają małego ps**a**. (pies)
+- `bie-20` [O zwierzakach] Sąsiedzi mają małego **psa**. (pies) ✗ pies, piesa, psem
   - biernik: męskie żywotne: Pies żyje, więc dostaje -a: psa. / Living masculine noun: -a.
-- `bie-21` [O rodzinie] Bardzo lubię twoj**ą** siostrę. (twoja)
+- `bie-21` [O rodzinie] Bardzo lubię **twoją** siostrę. (twoja) ✗ twoja, twoję, twojej
   - biernik: przymiotnik: Słowa opisujące mają -ą, a rzeczownik ma -ę: twoją siostrę. / Describing word in -ą, noun in -ę.
-- `bie-22` [U lekarza] Znam tego lekarz**a**. (lekarz)
+- `bie-22` [U lekarza] Znam tego **lekarza**. (lekarz) ✗ lekarz, lekarzem, lekarzowi
   - biernik: męskie żywotne: Lekarz to osoba, więc dostaje -a: lekarza. / A person, so -a.
-- `bie-23` [W sklepie] Kupiłam drapak i biał**ą** miskę. (biały)
+- `bie-23` [W sklepie] Kupiłam drapak i **białą** miskę. (biały) ✗ biała, białę, białej
   - biernik: przymiotnik: Białą miskę: przymiotnik -ą, rzeczownik -ę. Drapak jest do drapania. / Drapak = a scratching post.
-- `bie-24` [Na spacerze] Widzę jakiegoś mężczyzn**ę** z kotem. (mężczyzna)
+- `bie-24` [Na spacerze] Widzę jakiegoś **mężczyznę** z kotem. (mężczyzna) ✗ mężczyzna, mężczyzny, mężczyzną
   - biernik: -a → -ę: „Mężczyzna” kończy się na -a, więc dostaje -ę, ale mówimy „jakiegoś”. / The noun takes -ę, while the describing word stays masculine.
 
 ### Znajdź błąd
@@ -459,24 +453,21 @@ Imię: Filemon, Filemona, Filemonowi, Filemona, Filemonem, Filemonie, Filemonie!
   - życzyć + dopełniacz: To skrót od „życzę ci miłego dnia”. „Życzyć” łączy się z dopełniaczem. / Short for “I wish you a nice day”.
 - `dop-18` [O zwierzakach] Filemon boi się **psa**. (pies) ✗ pies, psem, psu
   - bać się + dopełniacz: Bać się kogo? czego? Psa, burzy, dentysty. / Bać się always takes the genitive.
-
-### Dopisz końcówkę
-
-- `dop-19` [Przez telefon] Teraz nie mam czas**u**. (czas)
+- `dop-19` [Przez telefon] Teraz nie mam **czasu**. (czas) ✗ czas, czasa, czasem
   - przeczenie → dopełniacz: „Czas” dostaje w dopełniaczu -u: nie mam czasu. / Many abstract masculine nouns take -u.
-- `dop-20` [W sklepie] Przepraszam, nie ma już mlek**a**. (mleko)
+- `dop-20` [W sklepie] Przepraszam, nie ma już **mleka**. (mleko) ✗ mleko, mleku, mlekiem
   - przeczenie → dopełniacz: Słowa nijakie dostają -a: nie ma mleka. / Neuter nouns take -a.
-- `dop-21` To jest dom Mruczk**a**. (Mruczek)
+- `dop-21` To jest dom **Mruczka**. (Mruczek) ✗ Mruczek, Mruczeka, Mruczkowi
   - czyje? → dopełniacz: Czyj dom? Mruczka. „E” wypada: Mruczek → Mruczka. / The “e” drops out: Mruczek → Mruczka.
-- `dop-22` [W kawiarni] Poproszę szklankę wod**y**. (woda)
+- `dop-22` [W kawiarni] Poproszę szklankę **wody**. (woda) ✗ wodę, woda, wodą
   - ilość → dopełniacz: Szklankę czego? Wody. / A glass of what? Genitive.
-- `dop-23` [W sklepie] Idę do sklep**u** po chleb. (sklep)
+- `dop-23` [W sklepie] Idę do **sklepu** po chleb. (sklep) ✗ sklep, sklepa, sklepie
   - do + dopełniacz: Nazwy miejsc często mają -u: do sklepu, do domu, do parku. / Many places take -u after do.
-- `dop-24` [O rodzinie] To kocyk mojej siostr**y**. (siostra)
+- `dop-24` [O rodzinie] To kocyk mojej **siostry**. (siostra) ✗ siostrze, siostrę, siostra
   - czyje? → dopełniacz: Czyj kocyk? Mojej siostry. Kocyk to mały koc. / Kocyk = a small blanket.
-- `dop-25` [Na spacerze] W parku jest wiele ps**ów**. (pies)
+- `dop-25` [Na spacerze] W parku jest wiele **psów**. (pies) ✗ psy, piesów, psuw
   - ilość → dopełniacz: Po „wiele” jest dopełniacz liczby mnogiej: psów, z „ó”. / The plural ending -ów is always spelled with ó.
-- `dop-26` [W domu] Filemon wyszedł z kuchn**i**. (kuchnia)
+- `dop-26` [W domu] Filemon wyszedł z **kuchni**. (kuchnia) ✗ kuchnii, kuchnię, kuchnia
   - z (skąd?) + dopełniacz: Skąd wyszedł? Z kuchni. Tu piszemy jedno „i”. / From where? Kuchnia → kuchni, with a single i.
 
 ### Znajdź błąd
@@ -657,24 +648,21 @@ Imię: Śnieżka, Śnieżki, Śnieżce, Śnieżkę, Śnieżką, Śnieżce, Śnie
   - o + miejscownik: Myślę o kim? O tobie. „Ciebie” pasuje do „nie widzę ciebie”. / After “o” you say tobie, not ciebie.
 - `mie-18` [Gdy masz gości] Możesz spać w **moim** pokoju. (mój) ✗ mój, mojego, mojemu
   - miejscownik: moim: Słowo opisujące też się odmienia: w moim pokoju. / The describing word changes too.
-
-### Dopisz końcówkę
-
-- `mie-19` [W domu] Śnieżka siedzi w okn**ie**. (okno)
+- `mie-19` [W domu] Śnieżka siedzi w **oknie**. (okno) ✗ okne, oknu, okno
   - miejscownik: -ie: Okno → w oknie. „N” mięknie, dlatego piszemy „i”. / The n softens, so you write -ie.
-- `mie-20` [W kuchni] Zupa jest w dużym garnk**u**. (garnek)
+- `mie-20` [W kuchni] Zupa jest w dużym **garnku**. (garnek) ✗ garnkiem, garnkie, garneku
   - miejscownik: -u po k: Po „k” jest -u: garnek → w garnku. / Masculine words in -k take -u.
-- `mie-21` [W domu] Zabawki leżą na podło**dze**. (podłoga)
+- `mie-21` [W domu] Zabawki leżą na **podłodze**. (podłoga) ✗ podłogę, podłogie, podłodzie
   - g → dz: Jak „noga” i „nodze”: podłoga → na podłodze. / Same change as noga → nodze.
-- `mie-22` [W domu] Mucha siedzi na sufi**cie**. (sufit)
+- `mie-22` [W domu] Mucha siedzi na **suficie**. (sufit) ✗ sufitie, sufitu, sufit
   - t → ci: „T” zmienia się w „ci”: sufit → na suficie. / Sufit = ceiling. T becomes ci.
-- `mie-23` [Gdy kogoś poznajesz] Moja siostra mieszka w Warszaw**ie**. (Warszawa)
+- `mie-23` [Gdy kogoś poznajesz] Moja siostra mieszka w **Warszawie**. (Warszawa) ✗ Warszawy, Warszawę, Warszawe
   - miejscownik: -ie: Warszawa → w Warszawie. / Most feminine words take -e or -ie.
-- `mie-24` [Przez telefon] Rozmawiamy o pogo**dzie**. (pogoda)
+- `mie-24` [Przez telefon] Znowu rozmawiamy o **pogodzie**. (pogoda) ✗ pogodę, pogody, pogodze
   - d → dzi: „D” zmienia się w „dzi”: pogoda → o pogodzie. / D becomes dzi before -e.
-- `mie-25` [W kuchni] Mleko stoi w naszej lodów**ce**. (lodówka)
+- `mie-25` [W kuchni] Mleko stoi w naszej **lodówce**. (lodówka) ✗ lodówki, lodówkie, lodówkę
   - k → c: „K” zmienia się w „c”: lodówka → w lodówce. / K becomes c before -e.
-- `mie-26` [W podróży] Jestem już na lotnisk**u**. (lotnisko)
+- `mie-26` [W podróży] Jestem już na **lotnisku**. (lotnisko) ✗ lotnisko, lotniskie, lotniska
   - miejscownik: -u po k: Jestem gdzie? Na lotnisku. Słowa na -ko dostają -u. / Where are you? Words in -ko take -u.
 
 ### Znajdź błąd
@@ -828,24 +816,21 @@ Imię: Puszek, Puszka, Puszkowi, Puszka, Puszkiem, Puszku, Puszku!
   - wyjątek: -mi: To wyjątek: z dziećmi, z ludźmi, z przyjaciółmi. / A few words take -mi, not -ami.
 - `nar-17` [Gdy czegoś szukasz] Piłka jest między **szafą** a ścianą. (szafa) ✗ szafę, szafie, szafy
   - gdzie? między + narzędnik: Gdzie? Między szafą a ścianą. Oba słowa mają -ą. / Both things you’re between take the instrumental.
-
-### Dopisz końcówkę
-
-- `nar-18` [W kuchni] Jem zupę dużą łyżk**ą**. (łyżka)
+- `nar-18` [W kuchni] Jem zupę dużą **łyżką**. (łyżka) ✗ łyżkę, łyżki, łyżce
   - czym? narzędnik bez „z”: Czym jem? Łyżką, nie „z łyżką”. / A tool, so no “z”.
-- `nar-19` [Gdy czegoś szukasz] Puszek śpi za lodówk**ą**. (lodówka)
+- `nar-19` [Gdy czegoś szukasz] Puszek śpi za **lodówką**. (lodówka) ✗ lodówkę, lodówki, lodówce
   - gdzie? za + narzędnik: Śpi gdzie? Za lodówką. / Behind what? Instrumental.
-- `nar-20` [Gdy kogoś poznajesz] Dzień dobry, jestem pana sąsiad**em**. (sąsiad)
+- `nar-20` [Gdy kogoś poznajesz] Dzień dobry, jestem pana **sąsiadem**. (sąsiad) ✗ sąsiad, sąsiada, sąsiadu
   - być + narzędnik: Kim jestem? Sąsiadem. / What you are: instrumental.
-- `nar-21` [W podróży] Jadę do babci pociąg**iem**. (pociąg)
+- `nar-21` [W podróży] Jadę do babci **pociągiem**. (pociąg) ✗ pociągem, pociągu, pociąg
   - po g: -iem: Po „g” piszemy -iem: pociągiem. / After g you need the i: -iem.
-- `nar-22` [Przez telefon] Rozmawiam z brat**em**. (brat)
+- `nar-22` [Przez telefon] Rozmawiam teraz z **bratem**. (brat) ✗ brata, bratu, bracie
   - z (z kim?) + narzędnik: Z kim? Z bratem. / With whom? Instrumental.
-- `nar-23` [O zwierzakach] Kot bawi się małą piłk**ą**. (piłka)
+- `nar-23` [O zwierzakach] Kot bawi się małą **piłką**. (piłka) ✗ piłkę, piłka, piłce
   - czym? narzędnik bez „z”: Bawi się czym? Piłką. Tutaj oba słowa mają -ą: małą piłką. / In this case both the adjective and noun end in -ą.
-- `nar-24` [Na spacerze] Nad naszym dom**em** lata ptak. (dom)
+- `nar-24` [Na spacerze] Nad naszym **domem** lata ptak. (dom) ✗ domu, domie, dom
   - gdzie? nad + narzędnik: Gdzie lata? Nad domem. / Above what? Instrumental.
-- `nar-25` [W kuchni] Lubię chleb z masł**em**. (masło)
+- `nar-25` [W kuchni] Lubię chleb z **masłem**. (masło) ✗ masło, masłom, maśle
   - z (z czym?) + narzędnik: Z czym? Z masłem. / With what? Neuter words take -em.
 
 ### Znajdź błąd
@@ -995,22 +980,19 @@ Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
   - mój + rodzaj: Ta kurtka, więc „twoja”. / Kurtka is feminine, so twoja.
 - `pos-17` [O rodzinie] Znasz Kluskę? To pokój **jej** siostry. (ona) ✗ swojej, ją, jego
   - jego, jej, ich: Siostra Kluski to „jej siostra”. „Jej” zostaje takie samo w każdym przypadku. / Jej stays the same in every case.
-
-### Dopisz końcówkę
-
-- `pos-18` [O zwierzakach] Kluska czeka na swoj**ą** panią. (swój)
+- `pos-18` [O zwierzakach] Kluska czeka na **swoją** panią. (swój) ✗ swoja, swojej, swoję
   - swój + przypadek: Czeka na kogo? Na swoją panią. To biernik. / Waiting for her own human: accusative.
-- `pos-19` [Gdy masz gości] To jest nasz**e** mieszkanie. (nasz)
+- `pos-19` [Gdy masz gości] To jest **nasze** mieszkanie. (nasz) ✗ nasz, nasza, naszego
   - mój + rodzaj: To mieszkanie, więc „nasze”. / Mieszkanie is neuter, so nasze.
-- `pos-20` [Gdy czegoś szukasz] Czyj**a** jest ta książka? (czyj)
+- `pos-20` [Gdy czegoś szukasz] **Czyja** jest ta książka? (czyj) ✗ Czyj, Czyje, Czyją
   - czyj + rodzaj: Ta książka, więc „czyja”. / Książka is feminine, so czyja.
-- `pos-21` [O zwierzakach] Opowiadam o mo**im** kocie. (mój)
+- `pos-21` [O zwierzakach] Opowiadam o **moim** kocie. (mój) ✗ mojim, mojego, mojemu
   - mój + przypadek: O kim? O moim kocie. To miejscownik. / About whom? Locative: moim.
-- `pos-22` [O rodzinie] Jeszcze nie znam twoj**ego** brata. (twój)
+- `pos-22` [O rodzinie] Jeszcze nie znam **twojego** brata. (twój) ✗ twój, twojemu, twoim
   - mój + przypadek: Nie znam kogo? Twojego brata. / Masculine genitive: -ego.
-- `pos-23` [Na spacerze] Idę na spacer z nasz**ym** psem. (nasz)
+- `pos-23` [Na spacerze] Idę na spacer z **naszym** psem. (nasz) ✗ naszim, naszem, naszego
   - mój + przypadek: Z kim? Z naszym psem. Po „sz” piszemy -ym. / Instrumental. After sz it’s -ym, not -im.
-- `pos-24` [Gdy masz gości] Jaka ładna jest wasz**a** kuchnia! (wasz)
+- `pos-24` [Gdy masz gości] Jaka ładna jest **wasza** kuchnia! (wasz) ✗ wasz, wasze, waszą
   - mój + rodzaj: Ta kuchnia, więc „wasza”. / Kuchnia is feminine, so wasza.
 
 ### Znajdź błąd
@@ -1373,16 +1355,13 @@ Imię: Ziomek, Ziomka, Ziomkowi, Ziomka, Ziomkiem, Ziomku, Ziomku!
   - slang + narzędnik: Z kim? Z ziomkiem. „Ziomek” to dobry kolega. / Ziomek = mate. After k the ending is -iem.
 - `sla-25` [Oficjalnie] Wchodzisz do urzędu. Mówisz: **Dzień dobry!** ✗ Siema!, Elo!, Siemka!
   - kiedy nie używać: Do obcych dorosłych mówimy „dzień dobry”. „Siema” brzmiałoby niegrzecznie. / With adults you don’t know, slang sounds rude.
-
-### Dopisz końcówkę
-
-- `sla-26` [Ze znajomymi] Zupełnie nie ogarni**am** tej gry. (ogarniać, ja)
+- `sla-26` [Ze znajomymi] Zupełnie nie **ogarniam** tej gry. (ogarniać, ja) ✗ ogarnię, ogarniem, ogarnia
   - slang: czasowniki: Ja ogarniam, ty ogarniasz, on ogarnia. Zwykła odmiana. / Regular verb: ogarniam, ogarniasz, ogarnia.
-- `sla-27` [Na czacie] Nie kum**am** tego żartu. (kumać, ja)
+- `sla-27` [Na czacie] Nie **kumam** tego żartu. (kumać, ja) ✗ kumię, kumem, kuma
   - slang: czasowniki: „Kumać” to rozumieć: kumam, kumasz, kuma. / Kumać = to get it: kumam, kumasz, kuma.
-- `sla-28` [Ze znajomymi] Zostało mi mało hajs**u**. (hajs)
+- `sla-28` [Ze znajomymi] Zostało mi mało **hajsu**. (hajs) ✗ hajs, hajsa, hajsem
   - slang + dopełniacz: Po „mało” jest dopełniacz: mało hajsu. / Mało is an amount, so it takes the genitive.
-- `sla-29` [Ze znajomymi] Bawiliśmy się na maks**a**! (maks)
+- `sla-29` [Ze znajomymi] Bawiliśmy się na **maksa**! (maks) ✗ maksu, maksem, maksy
   - stałe zwroty: „Na maksa” znaczy „bardzo, najmocniej, jak się da”. / To the max. A fixed phrase.
 
 ### Znajdź błąd
@@ -1524,22 +1503,19 @@ Imię: Pączek, Pączka, Pączkowi, Pączka, Pączkiem, Pączku, Pączku!
   - ilość → dopełniacz: Bochenek czego? Chleba. Bochenek to cały chleb. / Bochenek = a loaf. A loaf of what? Genitive.
 - `del-18` [W sklepie] Poproszę trzy **bułki**. (bułka) ✗ bułek, bułkę, bułka
   - 2, 3, 4 → liczba mnoga: Trzy bułki, ale pięć bułek. / 2-4 take the ordinary plural. Bułka = a bread roll.
-
-### Dopisz końcówkę
-
-- `del-19` [Przy ladzie] Poproszę piętnaście deka boczk**u**. (boczek)
+- `del-19` [Przy ladzie] Poproszę piętnaście deka **boczku**. (boczek) ✗ boczek, boczka, boczeku
   - waga → dopełniacz: „Boczek” dostaje -u: boczku. Tak jak cukru. / Boczek = bacon. It takes -u.
-- `del-20` [W sklepie] Poproszę pięć buł**ek**. (bułka)
+- `del-20` [W sklepie] Poproszę pięć świeżych **bułek**. (bułka) ✗ bułki, bułków, bułk
   - 5 i więcej → dopełniacz: Pojawia się „e”, żeby łatwiej było wymówić: bułek, parówek. / An e slips in to make it easier to say: bułka → bułek.
-- `del-21` [Przy ladzie] Poproszę pół kilo twarog**u**. (twaróg)
+- `del-21` [Przy ladzie] Poproszę jeszcze pół kilo **twarogu**. (twaróg) ✗ twaróg, twarógu, twarogiem
   - waga → dopełniacz: Twaróg → twarogu. „Ó” zmienia się w „o”. / Twaróg = farmer’s cheese. The ó becomes o.
-- `del-22` [Przy ladzie] Poproszę sześć kabanos**ów**. (kabanos)
+- `del-22` [Przy ladzie] Poproszę sześć **kabanosów**. (kabanos) ✗ kabanosy, kabanosuw, kabanosa
   - 5 i więcej → dopełniacz: Sześć kabanosów. Końcówkę -ów piszemy zawsze przez „ó”. / The ending -ów is always spelled with ó.
-- `del-23` [Przy ladzie] Poproszę dwie kiełbas**y**. (kiełbasa)
+- `del-23` [Przy ladzie] Poproszę dwie **kiełbasy**. (kiełbasa) ✗ kiełbas, kiełbasa, kiełbasę
   - 2, 3, 4 → liczba mnoga: Dwie, trzy, cztery kiełbasy. / The ordinary plural for 2, 3 and 4.
-- `del-24` [Przy ladzie] Poproszę jedną kaszank**ę**. (kaszanka)
+- `del-24` [Przy ladzie] Poproszę też jedną **kaszankę**. (kaszanka) ✗ kaszanką, kaszanka, kaszanki
   - poproszę + biernik: Jedna rzecz po „poproszę” stoi w bierniku: kaszankę. / Kaszanka = blood sausage with buckwheat. One item: accusative.
-- `del-25` [Przy ladzie] Poproszę kilogram kapust**y** kiszonej. (kapusta)
+- `del-25` [Przy ladzie] Poproszę kilogram **kapusty** kiszonej. (kapusta) ✗ kapustę, kapuście, kapusta
   - waga → dopełniacz: Kilogram czego? Kapusty kiszonej. Oba słowa są w dopełniaczu. / A kilo of sauerkraut. Both words are genitive.
 
 ### Znajdź błąd
@@ -1736,22 +1712,19 @@ Imię: Tygrys, Tygrysa, Tygrysowi, Tygrysa, Tygrysem, Tygrysie, Tygrysie!
   - ilość → dopełniacz: Kilka czego? Pytań. „Kilka” działa jak pięć. / I’ll ask you a few questions. Kilka works like 5.
 - `wyw-19` [W gabinecie] „Na co się pani leczy?” To pytanie o **choroby przewlekłe** ✗ ulubionego lekarza, cenę leków, termin wizyty
   - zwroty: wywiad: Tak naturalnie pytamy o choroby, które ktoś ma od dawna. / What are you being treated for? It asks about chronic conditions.
-
-### Dopisz końcówkę
-
-- `wyw-20` [W gabinecie] Czy ma pan gorączk**ę**? (gorączka)
+- `wyw-20` [W gabinecie] Czy ma pan **gorączkę**? (gorączka) ✗ gorączka, gorączki, gorączką
   - mieć + biernik: Ma co? Gorączkę. / Do you have a fever?
-- `wyw-21` [W gabinecie] Od kiedy ma pani tę wysypk**ę**? (wysypka)
+- `wyw-21` [W gabinecie] Od kiedy ma pani tę **wysypkę**? (wysypka) ✗ wysypką, wysypki, wysypka
   - mieć + biernik: Ma co? Tę wysypkę. / How long have you had this rash?
-- `wyw-22` [W gabinecie] Czy choruje pani na cukrzyc**ę**? (cukrzyca)
+- `wyw-22` [W gabinecie] Czy choruje pani na **cukrzycę**? (cukrzyca) ✗ cukrzyca, cukrzycy, cukrzycą
   - chorować na + biernik: Na co? Na cukrzycę. Starsi pacjenci mówią czasem „na cukier”. / Do you have diabetes? Older patients may call it “cukier”.
-- `wyw-23` [W gabinecie] Czy miał pan kiedyś zawał serc**a**? (serce)
+- `wyw-23` [W gabinecie] Czy miał pan kiedyś zawał **serca**? (serce) ✗ serce, sercu, sercem
   - dopełniacz: Zawał czego? Serca. A udar dotyczy mózgu. / Have you ever had a heart attack? Udar = a stroke.
-- `wyw-24` [W gabinecie] Czy boli pan**a** głowa?
+- `wyw-24` [W gabinecie] Czy boli **pana** głowa? {Pytasz mężczyznę.} ✗ pan, panu, panem
   - boli kogo?: Boli kogo? Pana. / Does your head hurt? Accusative: pana.
-- `wyw-25` [W gabinecie] Czy ma pani problemy ze sn**em**? (sen)
+- `wyw-25` [W gabinecie] Czy ma pani problemy ze **snem**? (sen) ✗ sen, snu, senem
   - z (z czym?) + narzędnik: Problemy z czym? Ze snem. „E” wypada: sen, snem. / Do you have trouble sleeping?
-- `wyw-26` [W gabinecie] Czy ma pan trudności z oddychani**em**? (oddychanie)
+- `wyw-26` [W gabinecie] Czy ma pan trudności z **oddychaniem**? (oddychanie) ✗ oddychanie, oddychania, oddychaniu
   - z (z czym?) + narzędnik: Trudności z czym? Z oddychaniem. / Do you have trouble breathing?
 
 ### Znajdź błąd
@@ -1912,22 +1885,19 @@ Imię: Figa, Figi, Fidze, Figę, Figą, Fidze, Figo!
   - patrzeć na + biernik: Patrzeć na co? Na palec, bez zmian. / Follow my finger with your eyes.
 - `bad-18` [W gabinecie] Ciśnienie 130/80 to „sto trzydzieści **na** osiemdziesiąt”. ✗ do, z, od
   - jak czytać wyniki: Ciśnienie czytamy z „na”: sto trzydzieści na osiemdziesiąt. / 130 over 80: “over” is na.
-
-### Dopisz końcówkę
-
-- `bad-19` [W gabinecie] Proszę się położyć na lewym bok**u**. (bok)
+- `bad-19` [W gabinecie] Proszę się położyć na lewym **boku**. (bok) ✗ bokiem, bok, bokie
   - miejscownik: -u po k: Na czym? Na lewym boku. / Lie on your left side, please.
-- `bad-20` [W gabinecie] Proszę oddychać ust**ami**. (usta)
+- `bad-20` [W gabinecie] Proszę oddychać **ustami**. (usta) ✗ usta, ustach, ustom
   - czym? narzędnik bez „z”: Oddychać czym? Ustami albo nosem. / Breathe through your mouth. No preposition needed.
-- `bad-21` [W gabinecie] Czy mogę pan**a** zbadać?
+- `bad-21` [W gabinecie] Czy mogę **pana** zbadać? {Badasz mężczyznę.} ✗ pan, panu, panem
   - zbadać kogo?: Zbadać kogo? Pana. / May I examine you? Accusative: pana.
-- `bad-22` [W gabinecie] Proszę zacisnąć prawą pięś**ć**. (pięść)
+- `bad-22` [W gabinecie] Proszę zacisnąć prawą **pięść**. (pięść) ✗ pięścią, pięści, pięścę
   - biernik: -ść bez zmian: Zacisnąć co? Pięść, bez zmian. / Make a fist with your right hand.
-- `bad-23` [W gabinecie] Proszę dotknąć palcem nos**a**. (nos)
+- `bad-23` [W gabinecie] Proszę dotknąć palcem **nosa**. (nos) ✗ nos, nosu, nosem
   - dotknąć + dopełniacz: „Dotknąć” łączy się z dopełniaczem: nosa. / Touch your nose with your finger. Dotknąć takes the genitive.
-- `bad-24` [W gabinecie] Zrobimy pani badanie krw**i**. (krew)
+- `bad-24` [W gabinecie] Zrobimy pani badanie **krwi**. (krew) ✗ krew, krewi, krwią
   - dopełniacz: Badanie czego? Krwi. „E” wypada: krew, krwi. / We’ll do a blood test. The e drops out.
-- `bad-25` [W gabinecie] Proszę przez chwilę nie oddych**ać**. (oddychać)
+- `bad-25` [W gabinecie] Proszę przez chwilę nie **oddychać**. (oddychać) ✗ oddychaj, oddycha, oddychanie
   - proszę + bezokolicznik: Także po „proszę nie” jest forma podstawowa. / Please don’t breathe for a moment.
 
 ### Znajdź błąd
@@ -2085,20 +2055,17 @@ Imię: Mięta, Mięty, Mięcie, Miętę, Miętą, Mięcie, Mięto!
   - 2, 3, 4 → liczba mnoga: Trzy szwy, ale pięć szwów. „E” wypada: szew, szwy. / I’ll put in three stitches.
 - `lec-18` [W gabinecie] „Zwolnienie” dla pacjenta to dokument do **pracy**. ✗ apteki, szpitala, banku
   - słownictwo: dokumenty: Pacjent zapyta: „Czy dostanę zwolnienie?”, a w Polsce też: „L4”. / A sick note for work. In Poland patients may call it “L4”.
-
-### Dopisz końcówkę
-
-- `lec-19` [W gabinecie] Proszę brać jedną tabletk**ę** rano. (tabletka)
+- `lec-19` [W gabinecie] Proszę brać jedną **tabletkę** rano. (tabletka) ✗ tabletką, tabletka, tabletki
   - biernik: -a → -ę: Brać co? Tabletkę. / One tablet in the morning.
-- `lec-20` [W gabinecie] Proszę pić dużo wod**y**. (woda)
+- `lec-20` [W gabinecie] Proszę pić dużo **wody**. (woda) ✗ wodę, woda, wodą
   - ilość → dopełniacz: Dużo czego? Wody. / Drink plenty of water.
-- `lec-21` [W gabinecie] Ten lek bierze się przed jedzeni**em**. (jedzenie)
+- `lec-21` [W gabinecie] Ten lek bierze się przed **jedzeniem**. (jedzenie) ✗ jedzenie, jedzenia, jedzeniu
   - przed + narzędnik: Przed czym? Przed jedzeniem. / Before food: przed + instrumental.
-- `lec-22` [W gabinecie] Zapraszam panią na następną kontrol**ę**. (kontrola)
+- `lec-22` [W gabinecie] Zapraszam panią na następną **kontrolę**. (kontrola) ✗ kontrolą, kontroli, kontrola
   - na + biernik: Na co? Na kontrolę, czyli wizytę sprawdzającą. / Kontrola = a follow-up visit.
-- `lec-23` [W gabinecie] Zalecam dietę bez sol**i**. (sól)
+- `lec-23` [W gabinecie] Zalecam dietę bez **soli**. (sól) ✗ sól, sóli, solą
   - bez + dopełniacz: Bez czego? Bez soli. „Ó” zmienia się w „o”. / I recommend a salt-free diet.
-- `lec-24` [W gabinecie] Ma pani za wysoki poziom cukr**u**. (cukier)
+- `lec-24` [W gabinecie] Ma pani za wysoki poziom **cukru**. (cukier) ✗ cukier, cukra, cukrem
   - dopełniacz: Poziom czego? Cukru. / Your blood sugar is too high.
 
 ### Znajdź błąd
@@ -2276,20 +2243,17 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
   - boli czy bolą?: „Plecy” są zawsze w liczbie mnogiej, więc „bolą”. / Plecy is plural-only, so bolą.
 - `pac-19` [Raport dla zespołu] Pacjent nie ma **gorączki**. (gorączka) ✗ gorączkę, gorączka, gorączką
   - przeczenie → dopełniacz: Ma gorączkę, ale nie ma gorączki. / No fever: genitive after nie ma.
-
-### Dopisz końcówkę
-
-- `pac-20` [Raport dla zespołu] Pacjentka ma wysypkę na plec**ach**. (plecy)
+- `pac-20` [Raport dla zespołu] Pacjentka ma wysypkę na **plecach**. (plecy) ✗ plecy, plecami, pleców
   - na + miejscownik: Gdzie? Na plecach. / A rash on her back.
-- `pac-21` [Raport dla zespołu] Pacjent kaszle od tygodni**a**. (tydzień)
+- `pac-21` [Raport dla zespołu] Pacjent kaszle od **tygodnia**. (tydzień) ✗ tydzień, tygodniu, tydzienia
   - od + dopełniacz: Od kiedy? Od tygodnia. / He’s been coughing for a week.
-- `pac-22` [Raport dla zespołu] Pacjentka jest uczulona na penicylin**ę**. (penicylina)
+- `pac-22` [Raport dla zespołu] Pacjentka jest uczulona na **penicylinę**. (penicylina) ✗ penicyliną, penicylinie, penicyliny
   - uczulony na + biernik: Na co? Na penicylinę. / She’s allergic to penicillin.
-- `pac-23` [Raport dla zespołu] Pacjent ma zawroty głow**y**. (głowa)
+- `pac-23` [Raport dla zespołu] Pacjent ma zawroty **głowy**. (głowa) ✗ głowa, głowie, głową
   - dopełniacz: Pacjent powie „kręci mi się w głowie”, a ty zapiszesz: zawroty głowy. / He says kręci mi się w głowie; you write zawroty głowy.
-- `pac-24` [Nagły przypadek] Pacjent ma ból w klatce piersiow**ej**. (klatka piersiowa)
+- `pac-24` [Nagły przypadek] Pacjent ma ból w klatce **piersiowej**. (piersiowa) ✗ piersiowa, piersiowe, piersiową
   - w + miejscownik: Gdzie? W klatce piersiowej. / Chest pain.
-- `pac-25` [Raport dla zespołu] Pacjentka źle się czuj**e**. (czuć się)
+- `pac-25` [Raport dla zespołu] Pacjentka źle się **czuje**. (czuć się) ✗ czuję, czujesz, czują
   - czasownik: on, ona: Ja czuję się, ona czuje się. / The patient feels unwell. Ona czuje, ja czuję.
 
 ### Znajdź błąd
