@@ -29,7 +29,7 @@ Open the site once with a good connection and wait for **✓ Saved. Every game w
 
 Install it on iPhone: Safari can delete the saved games after a week or so without a visit, but not from an app on the Home Screen. The installed app keeps its own copy, so open it once while connected too.
 
-Updates download in the background when the menu or a game opens with a connection, and show up the next time that page opens.
+Updates download in the background when the menu or a game opens with a connection, and show up the next time that page opens. To get them right away, tap the reload button at the top of the menu.
 
 ## Add a game
 
