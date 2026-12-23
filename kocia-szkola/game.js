@@ -166,8 +166,8 @@ function renderHome() {
   drawCats($('#units'));
 }
 const soon = `<article class="unit soon">${['tuxedo', 'ginger', 'smokey'].map(c => catTag(c, '', 'sleep')).join('')}
-    <h2>Wkrótce więcej <span lang="en">· More soon</span></h2><p>Celownik, wołacz, liczebniki, czas, czasowniki, ruch, ortografia i inne.</p>
-    ${en('Dative, vocative, numbers, time, verbs, motion, spelling and more.')}</article>`;
+    <h2>Wkrótce więcej <span lang="en">· More soon</span></h2><p>Celownik, wołacz, czas, czasowniki, ruch, ortografia i inne.</p>
+    ${en('Dative, vocative, time, verbs, motion, spelling and more.')}</article>`;
 document.querySelectorAll('[data-jump]').forEach(b => { b.onclick = () => $('#group-' + b.dataset.jump).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 $('#units').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;

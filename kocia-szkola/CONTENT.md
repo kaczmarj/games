@@ -1314,6 +1314,322 @@ Imię: Kluska, Kluski, Klusce, Kluskę, Kluską, Klusce, Klusko!
   - jej ✗ swoją, ją: Pomaga Kluska, a podmiotem są sąsiedzi, więc „jej”. / The neighbours are the subject, but the help is Kluska’s.
   - czyj?: Zawsze pytaj: kto jest podmiotem i do kogo należy ta rzecz? / Ask who the subject is, and who owns the thing.
 
+## Liczebniki · Numbers (Cyferka, 84)
+
+Liczba zależy od dwóch rzeczy: co liczysz i jaki to przypadek. Dwa koty, dwie kawy, dwaj panowie, ale dwoje dzieci. „Dwoje, troje, czworo” to liczebniki zbiorowe: dla dzieci, grup mieszanych, młodych zwierząt i słów takich jak „drzwi”.
+
+*A number depends on what you’re counting and on the case. The dwoje, troje, czworo set (collective numerals) is for children, mixed groups of men and women, baby animals, and plural-only words like drzwi.*
+
+Imię: Cyferka, Cyferki, Cyferce, Cyferkę, Cyferką, Cyferce, Cyferko!
+
+| Pytanie | 2 koty, 2 kawy | 2 dzieci | 5 kotów |
+|---|---|---|---|
+| kto? co? | dwa, dwie | dwoje | pięć |
+| kogo? czego? | dwóch | dwojga | pięciu |
+| komu? czemu? | dwóm | dwojgu | pięciu |
+| widzę co? | dwa, dwie | dwoje | pięć |
+| z kim? czym? | dwoma, dwiema | dwojgiem | pięcioma |
+| o kim? o czym? | dwóch | dwojgu | pięciu |
+
+- Cyferka ma dwoje kociąt.
+- Cyferka bawi się z dwojgiem kociąt.
+- Cyferka daje rybę dwojgu kociętom.
+
+### Kiedy tego używamy?
+
+- **Gdy mówisz o dzieciach** (Talking about children): „Mam dwoje dzieci.” Dzieci liczymy tak: dwoje, troje, czworo, pięcioro. / Children always go with this special set.
+- **Gdy rezerwujesz stolik** (Booking a table): „Poproszę stolik dla czterech osób.” Po „dla” jest dopełniacz: dwóch, trzech, czterech, pięciu. / After dla, the number is genitive too.
+- **Gdy mówisz, od kiedy coś trwa** (Saying how long it’s been): „Kaszlę od trzech dni.” Po „od” liczba też się zmienia: od pięciu dni, od dwudziestu minut. / After od: trzech, pięciu, dwudziestu.
+- **Gdy umawiasz spotkanie** (Making plans): „Spotkajmy się drugiego maja o piątej.” Data: drugiego. Godzina: o piątej. / Dates and times use “second” and “fifth”, not “two” and “five”.
+- **Gdy liczysz mężczyzn** (Counting men): „Mam dwóch braci.” Dwóch braci, pięciu kolegów, ale dwie siostry i pięć koleżanek. / Groups of men have their own forms.
+- **Na zakupach** (Shopping): „Poproszę półtora kilograma jabłek.” Półtora kilograma, ale półtorej godziny. / One and a half depends on gender.
+
+### English guide
+
+**Two questions to ask.** Polish numbers change more than English ones. First ask what you’re counting: things, men, or children. Then ask which case the sentence needs, just as you would with a noun.
+
+- dwa koty, dwie kawy = two cats, two coffees
+- dwaj panowie, dwoje dzieci = two gentlemen, two children
+- dla dwóch osób, dla dwojga dzieci = for two people, for two children
+
+**When to use dwoje, troje, czworo.** This set, called collective, is for children, for men and women together, for baby animals in -ę, and for words with no singular. Eyes and ears use it as well. The noun after it is genitive, and the verb is singular.
+
+- Mam troje dzieci. = I have three children.
+- Przyszło dwoje studentów: Ola i Tomek. = Two students came: Ola and Tomek.
+- pięcioro kociąt = five kittens
+- dwoje drzwi, dwoje oczu = two doors, two eyes
+
+**Dwoje in every case.** Learn the four forms of dwoje and you have them all. Troje and czworo take the same endings, and so do pięcioro, sześcioro and the rest.
+
+- Dwoje dzieci śpi. = Two children are asleep. (nominative)
+- Nie ma dwojga dzieci. = Two children are missing. (genitive)
+- Czytam dwojgu dzieciom. = I’m reading to two children. (dative)
+- Idę z dwojgiem dzieci. = I’m going with two children. (instrumental, but dzieci stays genitive)
+- Mówię o dwojgu dzieciach. = I’m talking about two children. (locative)
+
+**Counting men.** For 2 to 4 men there are two correct ways to say it, and the noun and verb follow your choice. From 5 up there’s only the -u form.
+
+- Dwaj panowie czekają. Dwóch panów czeka. = Two gentlemen are waiting. (both are right)
+- Mam trzech braci. = I have three brothers.
+- pięciu lekarzy, pięć lekarek = five male doctors, five female doctors
+
+**Ordinary numbers in other cases.** From 5 up, one form in -u covers the genitive, dative and locative. 2, 3 and 4 have a few more forms. The instrumental ends in -ma.
+
+- od dwóch dni, od pięciu dni = for two days, for five days
+- Pomagam dwóm, trzem, pięciu osobom. = I’m helping two, three, five people.
+- z dwoma kotami, z dwiema kotkami = with two tomcats, with two female cats
+- w trzech pokojach, w pięciu pokojach = in three rooms, in five rooms
+
+**Bigger numbers.** Teens, tens and hundreds change too, and in a number like 25 both parts do. Two things to remember: jeden is frozen at the end of 21 or 31, and tysiąc is counted like a noun.
+
+- dla dwunastu osób, od dwudziestu minut = for twelve people, for twenty minutes
+- dla dwudziestu pięciu osób = for twenty-five people
+- dla dwudziestu jeden osób = for twenty-one people
+- Brakuje mi stu, dwustu, pięciuset złotych. = I’m short by 100, 200, 500 złoty.
+- dwa tysiące, pięć tysięcy = two thousand, five thousand
+
+**Both, one and a half, a few.** Oba (both) copies dwa, and kilka (a few) copies pięć. Półtora has only two forms, one of them for feminine words.
+
+- oba koty, obie książki, oboje rodzice = both cats, both books, both parents
+- półtora roku, półtorej godziny = a year and a half, an hour and a half
+- kilka kobiet, kilku panów, kilkoro dzieci = a few women, a few gentlemen, a few children
+
+**Dates, times and years.** These use “second” and “fifth” rather than “two” and “five”. Dates are genitive, and times after o end in -ej. In a year, only the tens and ones change.
+
+- Dzisiaj jest drugiego maja. = Today is the second of May.
+- Spotkajmy się o piątej. = Let’s meet at five.
+- w dwa tysiące dwudziestym szóstym roku = in 2026
+
+
+### Wybierz formę
+
+- `lic-01` [W kawiarni] Poproszę **jedną** kawę. (1) ✗ jedna, jedno, jednej
+  - jeden, jedna, jedno: Proszę o co? O jedną kawę. „Jeden” odmienia się jak przymiotnik. / Jeden behaves like an adjective: feminine accusative is -ą.
+- `lic-02` [Gdy czegoś szukasz] Nie mogę znaleźć **jednego** buta. (1) ✗ jeden, jednemu, jednym
+  - jeden, jedna, jedno: Nie mogę znaleźć czego? Jednego buta. To dopełniacz. / After “nie” it’s genitive, so both words change.
+- `lic-03` [O rodzinie] W domu jest tylko **jedno** dziecko. (1) ✗ jeden, jedna, jednego
+  - jeden, jedna, jedno: To dziecko, więc „jedno”. Dopiero od dwóch mówimy „dwoje dzieci”. / Dziecko is neuter, so jedno. The special set starts at two.
+- `lic-04` [W kawiarni] Poproszę **dwie** herbaty. (2) ✗ dwa, dwoje, dwóch
+  - dwa czy dwie?: Ta herbata, więc „dwie herbaty”. / Feminine words take dwie.
+- `lic-05` [O zwierzakach] Na kanapie śpią **dwa** koty. (2) ✗ dwie, dwaj, dwoje
+  - dwa czy dwie?: Ten kot, więc „dwa koty”. „Dwaj” jest tylko dla mężczyzn. / Masculine animals take dwa. Dwaj is only for men.
+- `lic-06` [O pracy] **Dwaj** lekarze rozmawiają na korytarzu. (2) ✗ Dwa, Dwóch, Dwoje
+  - mężczyźni: dwaj albo dwóch: Dwaj lekarze rozmawiają albo dwóch lekarzy rozmawia. Tu jest „lekarze”, więc „dwaj”. / Dwaj goes with lekarze, dwóch with lekarzy.
+- `lic-07` [Na mieście] **Dwóch** panów czeka w kolejce. (2) ✗ Dwaj, Dwa, Dwie
+  - mężczyźni: dwaj albo dwóch: Dwóch panów czeka, ale dwaj panowie czekają. Po „dwóch” jest dopełniacz. / Panów is genitive, so it needs dwóch.
+- `lic-08` [Gdy masz gości] **Trzech** kolegów przyszło na kawę. (3) ✗ Trzej, Trzy, Trzema
+  - mężczyźni: dwaj albo dwóch: Trzech kolegów przyszło, ale trzej koledzy przyszli. / Trzech kolegów or trzej koledzy, never a mix.
+- `lic-09` [O rodzinie] Mam **dwóch** braci. (2) ✗ dwa, dwaj, dwie
+  - mężczyźni: dwaj albo dwóch: Mam kogo? Dwóch braci. W bierniku dla mężczyzn jest tylko „dwóch”. / After mam, men are always dwóch: dwaj can’t be an object.
+- `lic-10` [O pracy] W zespole jest **pięciu** mężczyzn. (5) ✗ pięć, pięciorgu, pięcioma
+  - mężczyźni od 5: pięciu: Pięć kobiet, ale pięciu mężczyzn. / Five women: pięć. Five men: pięciu.
+- `lic-11` [Na dyżurze] Na dyżurze jest dziś **sześciu** lekarzy. (6) {Sami mężczyźni.} ✗ sześć, sześcioma, sześciorgu
+  - mężczyźni od 5: pięciu: Sami mężczyźni: sześciu lekarzy. Grupa mieszana: sześcioro lekarzy. / All men: sześciu. A mixed group can be sześcioro.
+- `lic-12` [O rodzinie] Moja siostra ma **dwoje** dzieci. (2) ✗ dwa, dwie, dwóch
+  - dzieci i grupy mieszane → dwoje: Jedno dziecko, dwoje dzieci, troje dzieci. / Children always take the dwoje, troje set.
+- `lic-13` [Na dyżurze] W poczekalni siedzi **troje** dzieci. (3) ✗ trzy, trzej, trojgu
+  - dzieci i grupy mieszane → dwoje: Troje dzieci siedzi. Czasownik jest w liczbie pojedynczej. / The verb is singular after troje: siedzi, not siedzą.
+- `lic-14` [O pracy] **Troje** studentów czeka na egzamin: Ania, Ola i Tomek. (3) ✗ Trzy, Trzej, Trojga
+  - dzieci i grupy mieszane → dwoje: Dwie kobiety i mężczyzna to grupa mieszana, więc „troje”. / Women and men together: troje.
+- `lic-15` [O zwierzakach] Nasza kotka ma **czworo** kociąt. (4) ✗ cztery, czterej, czworgu
+  - młode zwierzęta → dwoje: To kocię, więc czworo kociąt. Ale: cztery koty. / Kittens (kocię, kocięta) take czworo. Grown cats take cztery.
+- `lic-16` [O zwierzakach] W koszyku śpi **pięcioro** szczeniąt. (5) ✗ pięciu, pięciorga, pięciorgiem
+  - młode zwierzęta → dwoje: Szczenię to młody pies. Kto śpi? Pięcioro szczeniąt. / Szczenię = a puppy. As the subject, it’s pięcioro.
+- `lic-17` [W domu] W tym pokoju jest **dwoje** drzwi. (2) ✗ dwa, dwie, dwóch
+  - drzwi, nożyczki, oczy → dwoje: „Drzwi” nie mają liczby pojedynczej, dlatego „dwoje drzwi”. / Drzwi has no singular, so it takes dwoje.
+- `lic-18` [W sklepie] Kupiłam **troje** nożyczek. (3) ✗ trzy, trzech, trojgu
+  - drzwi, nożyczki, oczy → dwoje: „Nożyczki” też nie mają liczby pojedynczej. Można też powiedzieć: trzy pary nożyczek. / Three pairs of scissors. Trzy pary nożyczek works too.
+- `lic-19` [Gdy coś opisujesz] Każdy kot ma **dwoje** oczu. (2) ✗ dwa, dwie, dwóch
+  - drzwi, nożyczki, oczy → dwoje: Dwoje oczu i dwoje uszu. Tak liczymy oczy i uszy. / Eyes and ears take dwoje: dwoje oczu, dwoje uszu.
+- `lic-20` [W sklepie] Szukam prezentu dla **dwojga** dzieci. (2) ✗ dwoje, dwojgu, dwojgiem
+  - dopełniacz: dwojga, trojga: Dla kogo? Dla dwojga dzieci. Po „dla” jest dopełniacz. / Dla takes the genitive: dwoje → dwojga.
+- `lic-21` [O pracy] Nie ma dziś **dwojga** uczniów: Ani i Tomka. (2) ✗ dwoje, dwojgu, dwojgiem
+  - dopełniacz: dwojga, trojga: Nie ma kogo? Dwojga uczniów. Dziewczyna i chłopak to grupa mieszana. / “Nie ma” needs the genitive, and a girl plus a boy is a mixed pair.
+- `lic-22` [W domu] To jest pokój **trojga** dzieci. (3) ✗ troje, trojgu, trojgiem
+  - dopełniacz: dwojga, trojga: Czyj pokój? Trojga dzieci. Właściciel stoi w dopełniaczu. / The owners are genitive: troje → trojga.
+- `lic-23` [O rodzinie] Babcia upiekła ciasto dla **pięciorga** wnucząt. (5) ✗ pięcioro, pięciorgu, pięciorgiem
+  - dopełniacz: dwojga, trojga: Dla kogo? Dla pięciorga wnucząt. Tak samo: dla dwojga, dla trojga. / The same -ga ending works all the way up the set.
+- `lic-24` [W domu] Czytam bajkę **dwojgu** dzieciom. (2) ✗ dwoje, dwojga, dwojgiem
+  - celownik i miejscownik: dwojgu: Czytam komu? Dwojgu dzieciom. To celownik. / You read “to” them, so it’s dative: dwojgu dzieciom.
+- `lic-25` [Na spacerze] Kupiłem lody **trojgu** dzieciom. (3) ✗ troje, trojga, trojgiem
+  - celownik i miejscownik: dwojgu: Kupiłem lody komu? Trojgu dzieciom. / The ones who get the ice cream are dative.
+- `lic-26` [O rodzinie] Rozmawiamy o **dwojgu** dzieciach. (2) ✗ dwoje, dwojga, dwojgiem
+  - celownik i miejscownik: dwojgu: O kim? O dwojgu dzieciach. Miejscownik brzmi tak samo jak celownik. / After “o” it’s locative, which looks just like the dative.
+- `lic-27` [O zwierzakach] Opowiem ci o **czworgu** kociętach. (4) ✗ czworo, czworga, czworgiem
+  - celownik i miejscownik: dwojgu: O kim? O czworgu kociętach. / About four kittens: o + locative.
+- `lic-28` [W podróży] Jadę na wakacje z **dwojgiem** dzieci. (2) ✗ dwoje, dwojga, dwojgu
+  - narzędnik: dwojgiem: Z kim? Z dwojgiem dzieci. Zmienia się liczba, a „dzieci” zostaje w dopełniaczu. / Only the number is instrumental. It’s z dwojgiem dzieci, not dziećmi.
+- `lic-29` [Na spacerze] Mama idzie do parku z **trojgiem** dzieci. (3) ✗ troje, trojga, trojgu
+  - narzędnik: dwojgiem: Z kim idzie? Z trojgiem dzieci. / With three children: trojgiem, and dzieci stays genitive.
+- `lic-30` [O zwierzakach] Kotka leży na kocu z **pięciorgiem** kociąt. (5) ✗ pięcioro, pięciorga, pięciorgu
+  - narzędnik: dwojgiem: Z kim leży? Z pięciorgiem kociąt. / With five kittens: the -giem ending again.
+- `lic-31` [Gdy czegoś szukasz] Nie mam **dwóch** kluczy. (2) ✗ dwa, dwóm, dwoma
+  - dopełniacz: dwóch, pięciu: Mam dwa klucze, ale nie mam dwóch kluczy. / After “nie” the number becomes genitive too.
+- `lic-32` [U lekarza] Kaszlę od **trzech** dni. (3) ✗ trzy, trzem, trzema
+  - dopełniacz: dwóch, pięciu: „Od” łączy się z dopełniaczem: od trzech dni. / Od takes the genitive: trzy → trzech.
+- `lic-33` [W kawiarni] Poproszę stolik dla **pięciu** osób. (5) ✗ pięć, pięcioma, pięciorgu
+  - dopełniacz: dwóch, pięciu: Pięć osób, ale stolik dla pięciu osób. / Osób looks the same, but after dla the number changes.
+- `lic-34` [Gdy masz gości] Gotuję obiad dla **czterech** osób. (4) ✗ cztery, czterem, czterema
+  - dopełniacz: dwóch, pięciu: Cztery osoby, ale obiad dla czterech osób. / Dla takes the genitive: cztery → czterech.
+- `lic-35` [O rodzinie] Pomagam **dwóm** sąsiadkom. (2) ✗ dwie, dwóch, dwiema
+  - celownik: dwóm, trzem, pięciu: Pomagam komu? Dwóm sąsiadkom. / Pomagać takes the dative: dwóm. You may also see dwom.
+- `lic-36` [O zwierzakach] Daję jeść **trzem** kotom. (3) ✗ trzy, trzech, trzema
+  - celownik: dwóm, trzem, pięciu: Daję komu? Trzem kotom. Końcówki się rymują: trzem, kotom. / Dative numbers 2-4 end in -m, like the noun.
+- `lic-37` [O pracy] Wysłałam wiadomość **pięciu** osobom. (5) ✗ pięć, pięciom, pięcioma
+  - celownik: dwóm, trzem, pięciu: Komu? Pięciu osobom. Od pięciu w górę celownik ma -u, nie -om. / From 5 up, the dative is -u: pięciu, not pięciom.
+- `lic-38` [Na spacerze] Idę na spacer z **dwoma** psami. (2) ✗ dwiema, dwóch, dwa
+  - narzędnik: dwoma, pięcioma: Ten pies, więc „z dwoma psami”. „Dwiema” pasuje tylko do słów żeńskich. / Dwoma for masculine words. Dwiema is only for feminine ones.
+- `lic-39` [O rodzinie] Mieszkam z **dwiema** siostrami. (2) ✗ dwie, dwóch, dwojgiem
+  - narzędnik: dwoma, pięcioma: Z kim? Z dwiema siostrami. „Z dwoma siostrami” też jest poprawne. / Feminine: dwiema. Dwoma is also accepted.
+- `lic-40` [Raport dla zespołu] Rozmawiałam z **trzema** pacjentami. (3) ✗ trzy, trzech, trzem
+  - narzędnik: dwoma, pięcioma: Z kim? Z trzema pacjentami. / Together with: instrumental, ending in -ma.
+- `lic-41` [W sklepie] Wracam ze sklepu z **pięcioma** torbami. (5) ✗ pięć, pięciom, pięcioro
+  - narzędnik: dwoma, pięcioma: Z czym? Z pięcioma torbami. / With five bags: pięć → pięcioma.
+- `lic-42` [Ze znajomymi] Rozmawiamy o **dwóch** filmach. (2) ✗ dwa, dwóm, dwoma
+  - miejscownik: dwóch, pięciu: O czym? O dwóch filmach. Miejscownik brzmi tu jak dopełniacz. / The locative of 2 looks like the genitive: dwóch.
+- `lic-43` [W podróży] Byłam już w **sześciu** krajach. (6) ✗ sześć, sześcioma, sześciorgu
+  - miejscownik: dwóch, pięciu: Gdzie? W sześciu krajach. / After “w” for a place: locative, sześć → sześciu.
+- `lic-44` [W podróży] Wysiądź po **czterech** przystankach. (4) ✗ cztery, czterem, czterema
+  - miejscownik: dwóch, pięciu: Po czym? Po czterech przystankach. „Po” znaczy tu „później” i łączy się z miejscownikiem. / Get off after four stops. Po (after) takes the locative.
+- `lic-45` [Przez telefon] Czekam już od **dwudziestu** minut. (20) ✗ dwadzieścia, dwudziestoma, dwudziestym
+  - 11-90: dwunastu, dwudziestu: Dwadzieścia minut, ale od dwudziestu minut. / The middle changes as well: dwadzieścia → dwudziestu.
+- `lic-46` [O pracy] Pracuję z **dwunastoma** osobami. (12) ✗ dwanaście, dwunastom, dwunaście
+  - 11-90: dwunastu, dwudziestu: Z kim? Z dwunastoma osobami. „Dwa-” zmienia się w „dwu-”. / Instrumental -oma, and dwa- turns into dwu-.
+- `lic-47` [Gdy masz gości] Przygotowałam jedzenie dla **dwudziestu pięciu** osób. (25) ✗ dwadzieścia pięciu, dwudziestu pięć, dwadzieścia pięć
+  - liczby złożone: obie części: Zmieniają się obie części: dwudziestu pięciu. / Both the tens and the ones change.
+- `lic-48` [W podróży] W autobusie jest miejsce dla **dwudziestu jeden** osób. (21) ✗ dwadzieścia jeden, dwudziestu jednej, dwudziestu jednego
+  - 21, 31: „jeden” się nie zmienia: W liczbach takich jak 21 i 31 „jeden” nigdy się nie odmienia. Zmienia się tylko „dwadzieścia”. / At the end of 21, 31 and so on, jeden is frozen.
+- `lic-49` [W podróży] Ten hotel ma miejsce dla **stu** gości. (100) ✗ sto, stoma, stem
+  - setki: stu, dwustu, pięciuset: Sto osób, ale dla stu osób. / Sto becomes stu after dla.
+- `lic-50` [W sklepie] Brakuje mi **dwustu** złotych. (200) ✗ dwieście, dwustoma, dwóchset
+  - setki: stu, dwustu, pięciuset: Brakuje czego? Dwustu złotych. „Brakuje” łączy się z dopełniaczem. / Brakuje (to be short of) takes the genitive: dwieście → dwustu.
+- `lic-51` [W sklepie] Nie mam przy sobie **pięciuset** złotych. (500) ✗ pięćset, pięciustu, pięćsetu
+  - setki: stu, dwustu, pięciuset: W „pięćset” zmienia się początek: pięciuset, sześciuset. / From 500 to 900 the first half changes and -set stays.
+- `lic-52` [W sklepie] Ten telewizor kosztuje dwa **tysiące** złotych. (tysiąc) ✗ tysiąc, tysięcy, tysiąca
+  - tysiąc i milion: Dwa koty, dwa tysiące. „Tysiąc” zachowuje się jak rzeczownik. / Tysiąc is counted like a noun: 2-4 tysiące.
+- `lic-53` [Na mieście] W tym mieście mieszka pięć **tysięcy** osób. (tysiąc) ✗ tysiące, tysiąc, tysiąców
+  - tysiąc i milion: Pięć kotów, pięć tysięcy. Od pięciu jest dopełniacz. / From 5 up, tysiąc goes into the genitive plural.
+- `lic-54` [Na mieście] Warszawa ma prawie dwa **miliony** mieszkańców. (milion) ✗ milionów, milion, milionami
+  - tysiąc i milion: Dwa miliony, ale pięć milionów. / 2-4 miliony, 5 and up milionów.
+- `lic-55` [Ze znajomymi] Przeczytałam **obie** książki. (oba) {Jedną i drugą.} ✗ oba, obaj, oboje
+  - oba, obie, oboje: Dwie książki, więc „obie książki”. / Both follows two: dwie → obie.
+- `lic-56` [O rodzinie] **Oboje** rodzice pracują. (oba) {Mama i tata.} ✗ Oba, Obaj, Obie
+  - oba, obie, oboje: Mama i tata to kobieta i mężczyzna, więc „oboje”. / A woman and a man together: oboje, like dwoje.
+- `lic-57` [W kuchni] Trzymaj miskę **obiema** rękami. (obie) ✗ obie, oboje, obaj
+  - oba, obie, oboje: Czym? Obiema rękami, tak jak dwiema rękami. / What you use is instrumental: dwiema → obiema.
+- `lic-58` [W sklepie] Poproszę **półtora** kilograma jabłek. (1,5) ✗ półtorej, półtorego, półtory
+  - półtora czy półtorej?: Ten kilogram, więc „półtora kilograma”. / Masculine and neuter words take półtora.
+- `lic-59` [U lekarza] Czekałam **półtorej** godziny. (1,5) ✗ półtora, półtory, półtorą
+  - półtora czy półtorej?: Ta godzina, więc „półtorej godziny”. / Feminine words take półtorej.
+- `lic-60` [Na spacerze] Na ławce siedzi **kilku** panów. (kilka) ✗ kilka, kilkoro, kilkoma
+  - kilka, kilku, kilkoro: Kilka pań, ale kilku panów. Tak jak pięć pań i pięciu panów. / Kilka copies pięć: for men it’s kilku.
+- `lic-61` [Na spacerze] Na placu zabaw bawi się **kilkoro** dzieci. (kilka) ✗ kilku, kilkorga, kilkoma
+  - kilka, kilku, kilkoro: Pięcioro dzieci, kilkoro dzieci. / Kilka has a children’s form too: kilkoro.
+- `lic-62` [W podróży] Wracam do domu **drugiego** maja. (2) ✗ drugi, druga, dwa
+  - data: pierwszego, drugiego: Którego? Drugiego maja. Data jest w dopełniaczu. / On the second of May: genitive, with no word for “on”.
+- `lic-63` [Gdy kogoś poznajesz] Mam urodziny **pierwszego** marca. (1) ✗ pierwszy, pierwsza, jeden
+  - data: pierwszego, drugiego: Kiedy? Pierwszego marca. / Dates use “first”, not “one”, and end in -ego.
+- `lic-64` [Ze znajomymi] Spotkajmy się o **piątej**. (5:00) ✗ pięć, piąta, piątą
+  - godzina: o piątej: Jest piąta, ale spotykamy się o piątej. / It’s five: piąta. At five: o piątej.
+- `lic-65` [O pracy] Dzisiaj pracuję do **piętnastej**. (15:00) ✗ piętnaście, piętnasta, piętnastą
+  - godzina: o piątej: Do której? Do piętnastej. Chodzi o godzinę piętnastą. / Until 3 pm. The word godzina is understood, so it’s feminine.
+- `lic-66` [Gdy kogoś poznajesz] Urodziłam się w tysiąc dziewięćset **dziewięćdziesiątym** roku. (90) ✗ dziewięćdziesiąt, dziewięćdziesiąty, dziewięćdziesiątego
+  - rok: zmienia się końcówka: W którym roku? W dziewięćdziesiątym. „Tysiąc dziewięćset” się nie zmienia. / Only the last part of a year changes: in the ninetieth.
+
+### Znajdź błąd
+
+- `lic-67` [O rodzinie] ✗ Mój brat ma dwa dzieci. → dwa → **dwoje**
+  - dzieci i grupy mieszane → dwoje: Dwa koty, ale dwoje dzieci. / Children take dwoje.
+- `lic-68` [Ze znajomymi] ✗ Idę do kina z troje dzieci. → troje → **trojgiem**
+  - narzędnik: dwojgiem: Z kim? Z trojgiem dzieci. / Together with: troje → trojgiem.
+- `lic-69` [Przez telefon] ✗ Chcę zarezerwować stolik dla sześć osób. → sześć → **sześciu**
+  - dopełniacz: dwóch, pięciu: Po „dla” zmienia się też liczba: dla sześciu osób. / Dla changes the number as well as the noun.
+- `lic-70` [Na mieście] ✗ Stoję tu od trzydzieści minut. → trzydzieści → **trzydziestu**
+  - 11-90: dwunastu, dwudziestu: Trzydzieści minut, ale od trzydziestu minut. / After od: trzydzieści → trzydziestu.
+- `lic-71` [O pracy] ✗ Dzisiaj jest trzeci maja. → trzeci → **trzeciego**
+  - data: pierwszego, drugiego: To trzeci dzień maja, ale mówimy: jest trzeciego maja. / Dates are genitive even after jest. This is a very common slip.
+- `lic-72` [Na mieście] ✗ Dwa panowie czekają na autobus. → Dwa → **Dwaj**
+  - mężczyźni: dwaj albo dwóch: Dwa psy, ale dwaj panowie. / Dwa is for things and animals. Men need dwaj.
+- `lic-73` [W podróży] ✗ Jechaliśmy półtora godziny. → półtora → **półtorej**
+  - półtora czy półtorej?: Półtora roku, ale półtorej godziny. / Godzina is feminine, so półtorej.
+
+### Dlaczego tak?
+
+- `lic-74` [O pracy] Znam dwoje lekarzy: Annę i Piotra. Dlaczego „dwoje”? **To kobieta i mężczyzna.** ✗ To dwaj mężczyźni. ✗ Wszystkie zawody liczymy „dwoje”.
+  - dzieci i grupy mieszane → dwoje: Dwóch lekarzy, dwie lekarki, a razem kobieta i mężczyzna: dwoje lekarzy. / Dwoje tells you it’s a woman and a man.
+- `lic-75` [Na spacerze] Pięciu chłopców gra w piłkę. Dlaczego „pięciu”, a nie „pięć”? **Liczymy samych chłopców.** ✗ Chłopców jest więcej niż pięciu. ✗ Tego wymaga słowo „gra”.
+  - mężczyźni od 5: pięciu: Pięciu chłopców, ale pięć dziewczyn. Chłopcy liczą się tak jak mężczyźni. / Boys count as men here, so pięciu.
+
+### Posortuj
+
+- `lic-79` Dwa, dwie czy dwoje? **dwa**: koty, okna, telefony; **dwie**: kawy, siostry, książki; **dwoje**: dzieci, drzwi, kociąt
+  - dwa, dwie czy dwoje?: Dwa koty, dwie kawy, dwoje dzieci. Po „dwoje” jest dopełniacz: kociąt. / Dwoje for children, baby animals and plural-only words.
+- `lic-80` Dwaj czy dwóch? Spójrz na końcówkę. **dwaj**: bracia, koledzy, lekarze; **dwóch**: braci, kolegów, lekarzy
+  - mężczyźni: dwaj albo dwóch: Dwaj bracia są, ale dwóch braci jest. / Dwaj + nominative, dwóch + genitive.
+- `lic-81` Mówisz o dzieciach. Dokąd pasuje liczba? **dla…**: dwojga, trojga, czworga; **razem z…**: dwojgiem, trojgiem, czworgiem; **myślę o…**: dwojgu, trojgu, czworgu
+  - dwoje: odmiana: Dla dwojga dzieci, razem z dwojgiem dzieci, myślę o dwojgu dzieciach. / Three endings cover the whole set: -ga, -giem, -gu.
+
+### Ile kotów?
+
+- `lic-76` [O zwierzakach] Kotka ma **dziesięcioro** kociąt. (10) ✗ dziesięciu, dziesięciorga
+  - młode zwierzęta → dwoje: Od czterech w górę jest „-oro”: czworo, pięcioro, dziesięcioro. / After dwoje and troje, every number in the set ends in -oro.
+  - Kotka ma jedno kocię.
+  - Kotka ma dwoje kociąt.
+  - Kotka ma troje kociąt.
+  - Kotka ma czworo kociąt.
+  - Kotka ma pięcioro kociąt.
+  - Kotka ma sześcioro kociąt.
+  - Kotka ma siedmioro kociąt.
+  - Kotka ma ośmioro kociąt.
+  - Kotka ma dziewięcioro kociąt.
+- `lic-77` [Na spacerze] Idę na spacer z **dziesięcioma** kotami. (10) ✗ dziesięć, dziesięciom
+  - narzędnik: dwoma, pięcioma: Od dwóch w górę słychać „-ma”: dwoma, trzema, dziesięcioma. / In the instrumental, listen for -ma from two up.
+  - Idę na spacer z jednym kotem.
+  - Idę na spacer z dwoma kotami.
+  - Idę na spacer z trzema kotami.
+  - Idę na spacer z czterema kotami.
+  - Idę na spacer z pięcioma kotami.
+  - Idę na spacer z sześcioma kotami.
+  - Idę na spacer z siedmioma kotami.
+  - Idę na spacer z ośmioma kotami.
+  - Idę na spacer z dziewięcioma kotami.
+- `lic-78` [Gdy czegoś szukasz] Szukam **dwudziestu** kotów. (20) ✗ dwadzieścia, dwudziestoma
+  - 11-90: dwunastu, dwudziestu: Szukam czego? Dwudziestu kotów. Od pięciu w górę dopełniacz ma -u. / Szukać takes the genitive, and from 5 up that means -u.
+  - Szukam jednego kota.
+  - Szukam dwóch kotów.
+  - Szukam trzech kotów.
+  - Szukam czterech kotów.
+  - Szukam pięciu kotów.
+  - Szukam sześciu kotów.
+  - Szukam siedmiu kotów.
+  - Szukam ośmiu kotów.
+  - Szukam dziewięciu kotów.
+
+### Historia
+
+- `lic-82` [O zwierzakach] **Kocięta Cyferki**: Cyferka ma **pięcioro** kociąt. Z **pięciorgiem** kociąt nigdy nie jest nudno! Dziś szuka **dwojga**, bo schowały się pod łóżkiem. Potem daje rybę wszystkim **pięciorgu** i opowiada bajkę o **dwóch** myszach.
+  - pięcioro ✗ pięciorga, pięciorgu: Ma ile kociąt? Pięcioro. / Baby animals take pięcioro.
+  - pięciorgiem ✗ pięcioro, pięciorgu: Z kim? Z pięciorgiem kociąt. / With them: instrumental, -giem.
+  - dwojga ✗ dwoje, dwojgiem: Szuka kogo? Dwojga. „Szukać” łączy się z dopełniaczem. / Szukać takes the genitive, -ga.
+  - pięciorgu ✗ pięcioro, pięciorgiem: Daje komu? Wszystkim pięciorgu. / The ones who get the fish are dative, -gu.
+  - dwóch ✗ dwie, dwiema: O czym? O dwóch myszach. Myszy nie są tu młodymi zwierzętami. / Ordinary mice take the ordinary number, here locative.
+  - dwoje: odmiana: Pytaj: ile? z kim? kogo? komu? o kim? Liczba odpowiada na to samo pytanie co słowo obok. / Ask the case question first, then pick the ending of the number.
+- `lic-83` [Gdy masz gości] **Urodziny Tomka**: Tomek kończy **dziesięć** lat. Przyjęcie jest **trzeciego** maja o **szesnastej**. Przyjdzie **sześcioro** dzieci i **dwóch** wujków. Mama piecze tort dla **dwunastu** osób.
+  - dziesięć ✗ dziesięciu, dziesięcioro: Kończy ile lat? Dziesięć. Biernik wygląda jak mianownik. / Years are things, so it’s the plain number.
+  - trzeciego ✗ trzeci, trzy: Kiedy? Trzeciego maja. / Dates are genitive.
+  - szesnastej ✗ szesnaście, szesnasta: O której? O szesnastej. / At four in the afternoon: o + -ej.
+  - sześcioro ✗ sześciu, sześciorga: Dzieci, więc „sześcioro”. / Children take the -oro set.
+  - dwóch ✗ dwaj, dwa: Dwóch wujków, ale dwaj wujkowie. / Wujków is genitive, so dwóch.
+  - dwunastu ✗ dwanaście, dwunastoma: Dla ilu osób? Dla dwunastu. / Dla takes the genitive.
+  - liczby w zdaniu: Najpierw sprawdź, co liczysz, a potem, jaki to przypadek. / First what you’re counting, then which case.
+- `lic-84` [Na dyżurze] **Spokojny dyżur**: Na oddziale jest dziś **dwoje** lekarzy: Anna i Piotr. Mają pod opieką **pięć** pacjentek. Rano rozmawiali z **trzema** rodzinami. Pani Ewa ma gorączkę od **dwóch** dni. Obchód zaczyna się o **jedenastej**.
+  - dwoje ✗ dwaj, dwie: Kobieta i mężczyzna: dwoje lekarzy. / A woman and a man: dwoje.
+  - pięć ✗ pięciu, pięcioro: Pięć pacjentek, ale pięciu pacjentów. / All women, so the plain pięć.
+  - trzema ✗ trzy, trzech: Z kim? Z trzema rodzinami. / With three families: instrumental.
+  - dwóch ✗ dwa, dwoma: „Od” łączy się z dopełniaczem: od dwóch dni. / Od takes the genitive.
+  - jedenastej ✗ jedenaście, jedenasta: O której? O jedenastej. / Clock times use “eleventh”: o jedenastej.
+  - liczby w zdaniu: Szukaj wskazówek: kto to jest, a potem: z, od, o. / Look at who is being counted, then at the small words: z, od, o. Obchód = ward round.
+
 ## Slang · Slang (Ziomek, 37)
 
 Slang to język kolegów. Słowa są luźne, ale gramatyka zostaje ta sama: nie mam kasy, gadam z ziomkiem, mówię bez ściemy.
@@ -2630,3 +2946,30 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
 - **słownictwo: ciało**: These words come up constantly but are rarely used at home. Watch for kostka, which is the ankle but also a cube (as in kostka masła), and for noga, which means the whole leg, often including the foot. The foot alone is stopa, and pięta is the heel.
 - **przekazywanie dyżuru**: A handover in Polish is brief and in the present tense: skarży się na ból, ma gorączkę, nie ma apetytu, jest uczulona na penicylinę. Notice the switch after “nie”: gorączkę is accusative, but apetytu is genitive. How she feels is dative: jest jej niedobrze.
 - **mowa pacjentów**: Patients rarely separate symptoms neatly. This one mixes flu (łamie mnie w kościach, leci mi z nosa) with back pain (strzyka mnie w krzyżu). Repeat the phrase back in plain words to check it, then ask od kiedy? for each complaint. Your own “you” form still follows the verb: boli pana.
+- **jeden, jedna, jedno**: Jeden is the one number that acts just like an adjective. It matches its noun in gender and case: jeden kot, jedna kawa, jedno dziecko, then widzę jednego kota, piję jedną kawę, nie ma jednego buta. If you can say the noun with dobry or mały, you can swap in jeden with the same ending.
+- **mężczyźni: dwaj albo dwóch**: For 2, 3 and 4 men, Polish gives you two correct patterns. Either dwaj panowie czekają (nominative, plural verb) or dwóch panów czeka (genitive, singular verb). The same goes for trzej and trzech, czterej and czterech. Just don’t mix them. As an object there is only one choice: mam dwóch braci, znam trzech lekarzy.
+- **mężczyźni od 5: pięciu**: Counting only men or boys, 5 and up take -u: pięciu mężczyzn, sześciu lekarzy, dziesięciu kolegów. Women, animals and things keep the plain number: pięć kobiet, sześć kotów. The verb is singular in both cases: pięciu mężczyzn czeka, pięć kobiet czeka.
+- **dzieci i grupy mieszane → dwoje**: Polish has a second set of numbers, called collective: dwoje, troje, czworo, pięcioro, sześcioro. Children take it (dwoje dzieci), and so do groups of men and women together. That makes it precise: dwóch lekarzy usually means two men, dwie lekarki two women, and dwoje lekarzy one of each. The noun is genitive and the verb is singular: troje dzieci śpi.
+- **młode zwierzęta → dwoje**: Words for baby animals that end in -ę (kocię, szczenię, cielę) take the collective set: dwoje kociąt, troje szczeniąt, pięcioro cieląt. The noun is genitive plural, in -ąt. Everyday words such as kotek and kociak are ordinary masculine nouns, so they go with dwa: dwa kotki, dwa kociaki.
+- **drzwi, nożyczki, oczy → dwoje**: Some nouns exist only in the plural, so dwa and dwie have no gender to match. These take the collective set: dwoje drzwi, troje nożyczek. Eyes and ears join them: dwoje oczu, dwoje uszu. For things that come in pairs you can also count the pairs: dwie pary nożyczek, dwie pary spodni.
+- **dopełniacz: dwojga, trojga**: In the genitive the collective set ends in -ga: dwojga, trojga, czworga, pięciorga. You need it in the usual genitive places: after dla, od, do and bez, after “nie ma”, and for owners. The noun is genitive as well: dla dwojga dzieci, pokój trojga dzieci.
+- **celownik i miejscownik: dwojgu**: Dative and locative share one ending in the collective set, -gu: dwojgu, trojgu, czworgu, pięciorgu. Here the noun follows the case too: daję dwojgu dzieciom (dative), mówię o dwojgu dzieciach (locative). So the noun shows you which of the two cases it is.
+- **narzędnik: dwojgiem**: In the instrumental the collective set ends in -giem: dwojgiem, trojgiem, czworgiem, pięciorgiem. The surprise is the noun, which stays in the genitive: z dwojgiem dzieci, not “z dwojgiem dziećmi”. Compare the ordinary numbers, where both words change: z dwoma kotami.
+- **dwoje: odmiana**: The collective set has only four forms. Dwoje is for the subject and the object, dwojga for the genitive, dwojgu for the dative and locative, and dwojgiem for the instrumental. The rest copy it: troje, trojga, trojgu, trojgiem, and czworo, czworga, czworgu, czworgiem. From four up, the first form ends in -oro.
+- **dopełniacz: dwóch, pięciu**: A number changes along with its noun. In the genitive you get dwóch, trzech, czterech, and then -u from five up: pięciu, sześciu, siedmiu, ośmiu. It’s easy to miss, because after 5 the noun already looks genitive: pięć osób, but dla pięciu osób. Watch for dla, od, do, bez and “nie”.
+- **celownik: dwóm, trzem, pięciu**: In the dative, 2, 3 and 4 end in -m: dwóm, trzem, czterem. From five up it’s -u, the same form as the genitive: pięciu, sześciu, dziesięciu. The noun is dative plural in -om either way: trzem kotom, pięciu osobom. Dwom is a correct variant of dwóm.
+- **narzędnik: dwoma, pięcioma**: In the instrumental, numbers end in -ma: dwoma, trzema, czterema, pięcioma, sześcioma. The noun usually ends in -ami: z trzema kotami. Only “two” cares about gender: dwiema is for feminine words (z dwiema siostrami), while dwoma works with every gender.
+- **miejscownik: dwóch, pięciu**: In the locative the numbers look exactly like the genitive: dwóch, trzech, czterech, pięciu, sześciu. Only the noun is different, with -ach: o dwóch filmach, w sześciu krajach, po czterech przystankach. So if you know the genitive numbers, you already know these.
+- **11-90: dwunastu, dwudziestu**: Teens and tens change too, and 12 and 20 also change in the middle: dwanaście → dwunastu, dwadzieścia → dwudziestu. Others are simpler: piętnaście → piętnastu, trzydzieści → trzydziestu, pięćdziesiąt → pięćdziesięciu. That -u form covers the genitive, dative and locative. The instrumental has -oma: dwunastoma, dwudziestoma.
+- **liczby złożone: obie części**: In numbers like 25 or 43, the tens and the ones both change: dwadzieścia pięć → dwudziestu pięciu, czterdzieści trzy → czterdziestu trzech. Take each half separately, put it in the right case and say them together. The exception is a final jeden, as in 21, which never changes.
+- **21, 31: „jeden” się nie zmienia**: On its own, jeden changes all the time. At the end of a longer number it’s frozen, whatever the gender or case: dwadzieścia jeden kobiet, dla dwudziestu jeden osób, trzydzieści jeden dni. The noun is genitive plural, as after 5. So 21 isn’t like 22, which takes dwadzieścia dwa koty.
+- **setki: stu, dwustu, pięciuset**: The hundreds come in two groups. Sto, dwieście, trzysta and czterysta end in -u in the genitive: stu, dwustu, trzystu, czterystu. From 500 to 900 the first half changes and -set stays put: pięciuset, sześciuset, dziewięciuset. You’ll need these with money after “nie mam” and brakuje.
+- **tysiąc i milion**: Tysiąc and milion behave like ordinary masculine nouns, so you count them the way you count cats: jeden tysiąc, dwa tysiące, pięć tysięcy; jeden milion, dwa miliony, pięć milionów. Whatever you’re counting comes after them in the genitive plural: dwa tysiące złotych, pięć tysięcy osób.
+- **oba, obie, oboje**: Words for “both” copy the words for “two”. Dwa gives oba (oba koty), dwie gives obie (obie książki), dwaj gives obaj (obaj bracia), and dwoje gives oboje for a man and a woman (oboje rodzice). They change by case as well: z obiema siostrami, dla obu braci.
+- **półtora czy półtorej?**: One and a half has just two forms. Półtora goes with masculine and neuter words (półtora kilograma, półtora roku, półtora jabłka) and półtorej with feminine ones (półtorej godziny, półtorej łyżki). The noun is genitive singular. Neither form changes any further, even after a preposition: po półtorej godziny.
+- **kilka, kilku, kilkoro**: Kilka (a few) works like pięć. The plain form is for women, animals and things (kilka kobiet, kilka kotów), kilku is for men (kilku panów), and kilkoro is for children and mixed groups (kilkoro dzieci). In other cases it changes the same way too: od kilku dni, z kilkoma osobami.
+- **data: pierwszego, drugiego**: Dates use “first, second, third” in the genitive: pierwszego marca, drugiego maja, dwudziestego piątego grudnia. There’s no word for “on”. The same form answers “what’s the date?”: dzisiaj jest trzeciego maja. For 21 to 31, both parts change, unlike in ordinary counting. The month is genitive in every case.
+- **godzina: o piątej**: Clock times use “fifth”, not “five”, because the feminine word godzina is understood. The plain form is -a: jest piąta. After o, do, od and po it’s -ej: o piątej, do piętnastej, po ósmej. Schedules and work hours usually use the 24-hour clock, so 3 pm is piętnasta.
+- **rok: zmienia się końcówka**: In a year, only the tens and ones become “-th” words, and only they change: w tysiąc dziewięćset dziewięćdziesiątym roku, w dwa tysiące dwudziestym szóstym roku. The thousands and hundreds stay as they are. “In” a year is w plus the locative, which gives the ending -ym or -im.
+- **dwa, dwie czy dwoje?**: Ask what you’re counting. Masculine things and animals, and neuter words, take dwa (dwa telefony, dwa okna). Feminine words take dwie (dwie kawy). Children, baby animals in -ę and plural-only words take dwoje, followed by the genitive (dwoje dzieci, dwoje kociąt). Men have their own forms: dwaj or dwóch.
+- **liczby w zdaniu**: Take two steps. First, what are you counting? Children and mixed groups need the dwoje set, men need dwóch or pięciu, and everything else uses the ordinary numbers. Second, what case does the sentence ask for? Dla and od pull the genitive, z (with) the instrumental. Dates and clock times use drugiego and piątej instead.
