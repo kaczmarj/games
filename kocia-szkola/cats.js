@@ -33,6 +33,9 @@ const COATS = {
   // The cat that teaches the names of the cases.
   apple:     { name: 'Apple', fur: '#b9d99a', stripe: '#8fbb6d', paw: '#eaf5dc', pawLine: '#7ea75d', ear: '#f7b7b0', iris: '#e8a13c', slit: '#22301a',
                lid: '#3c5230', mouth: '#3c5230', brow: '#66894c', nose: '#e2707a', whisker: '#66894c', blush: '#ff9f9a' },
+  // The cat that teaches numbers.
+  sky:       { name: 'Sky', fur: '#9ccbe6', stripe: '#6ba6c9', paw: '#e3f3fb', pawLine: '#5f9abd', ear: '#f7b3bf', iris: '#f0b840', slit: '#1c2c38',
+               lid: '#2b4a5e', mouth: '#2b4a5e', brow: '#4b7f9f', nose: '#e5707f', whisker: '#4b7f9f', blush: '#ff97a6' },
 };
 
 let catUid = 0;

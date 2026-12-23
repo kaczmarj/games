@@ -48,4 +48,5 @@ const GLOSSARY = {
   'męski': 'masculine', 'żeńsk': 'feminine', 'nijaki': 'neuter', 'żywotn': 'animate, a living thing',
   'przyim': 'preposition', 'rzeczownik': 'noun', 'przymiotnik': 'adjective', 'spółgłos': 'consonant',
   'końców': 'ending', 'przeczeni': 'negation', 'podmiot': 'subject', 'bezokolicznik': 'infinitive',
+  'liczebnik': 'numeral', 'zbiorow': 'collective',
 };
