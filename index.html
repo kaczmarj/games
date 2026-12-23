@@ -24,6 +24,16 @@
   main { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   main { max-width: 720px; margin: 0 auto; }
   h1 { margin: 0; font-size: clamp(36px, 8vw, 56px); line-height: 1.1; font-weight: 900; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  #reload {
+    flex: none; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center;
+    background: #fff6e3; color: #54301c; box-shadow: 0 4px 0 #123f3c; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  }
+  #reload:active { transform: translateY(3px); box-shadow: 0 1px 0 #123f3c; }
+  #reload:focus-visible { outline: 4px solid #ffc83d; outline-offset: 4px; }
+  #reload svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  #reload[aria-disabled=true] svg { animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(1turn); } }
   header p { margin: 10px 0 0; }
   header #offline { min-height: 1.5em; margin: 4px 0 30px; font-weight: 800; color: #ffd76a; }
   .games { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
@@ -44,13 +54,16 @@
     background: #c93c29; color: #fff; font-weight: 800; box-shadow: 0 4px 0 #8f2818;
   }
   @media (max-width: 480px) { body { padding-top: 36px; font-size: 16px; } .info { padding: 16px; } }
-  @media (prefers-reduced-motion: reduce) { .game { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .game { transition: none; } #reload[aria-disabled=true] svg { animation: none; } }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <h1>Jakub’s Games</h1>
+    <div class="top">
+      <h1>Jakub’s Games</h1>
+      <button type="button" id="reload" aria-label="Get the latest games" title="Get the latest games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg></button>
+    </div>
     <p>Fun little games. Nothing to install, just click and play.</p>
     <p id="offline" role="status"></p>
   </header>
@@ -121,6 +134,10 @@
   </ul>
 </main>
 <script>
+  const reload = document.getElementById('reload'), note = document.getElementById('offline');
+  let updating = false, justUpdated = false;
+  reload.onclick = () => location.reload();           // without a service worker, that is all it takes
+
   // Makes the whole collection installable and playable offline. Needs https or localhost.
   if ('serviceWorker' in navigator && window.isSecureContext && location.protocol !== 'file:') {
     // update() looks for new games right away; browsers may otherwise put that off.
@@ -134,13 +151,37 @@
     // Say when it is safe to go underground: every game on this page is saved, and so is the menu.
     const needed = [new URL('./', location).href, ...[...document.querySelectorAll('.game, .game img')].map(el => el.href || el.src),
       ...[...document.querySelectorAll('.game[data-files]')].flatMap(el => el.dataset.files.split(' ').map(file => new URL(file, el.href).href))];
-    (async function check() {
+
+    // The reload button downloads every file now instead of in the background, then opens the new menu.
+    // Each file is saved as it arrives, and a failed one keeps its old copy, so stopping halfway is harmless.
+    try { justUpdated = !!sessionStorage.getItem('games:updated'); sessionStorage.removeItem('games:updated'); } catch { /* blocked */ }
+    reload.onclick = async () => {
+      if (updating) return;
+      updating = true; reload.setAttribute('aria-disabled', true); note.textContent = 'Getting the latest games…';
+      register();
+      const signal = AbortSignal.timeout(20000);      // a weak signal hangs instead of failing
+      const got = await Promise.all(needed.map(url => fetch(url, { cache: 'no-store', signal }).then(res => res.ok, () => false)));
+      if (got.every(Boolean)) {
+        try { sessionStorage.setItem('games:updated', 1); } catch { /* blocked */ }
+        return location.reload();
+      }
+      updating = false; reload.removeAttribute('aria-disabled');
+      note.textContent = saved ? 'Couldn’t update. Your saved games still work.' : 'Couldn’t finish. Try again with a better signal.';
+      if (!saved) setTimeout(check, 4000);
+    };
+
+    let saved = false;
+    check().catch(() => {});
+    async function check() {
+      if (updating) return;
       const found = await Promise.all(needed.map(url => caches.match(url)));
       const ready = found.every(Boolean) && !!(await navigator.serviceWorker.getRegistration())?.active;
-      document.getElementById('offline').textContent = ready ? '✓ Saved. Every game works offline.'
+      if (updating) return;
+      saved = ready;
+      note.textContent = ready ? (justUpdated ? '✓ Up to date.' : '✓ Saved.') + ' Every game works offline.'
         : navigator.onLine ? 'Saving the games for offline play…' : 'Some games aren’t saved yet. Connect to finish.';
       if (!ready) setTimeout(check, 1500);
-    })().catch(() => {});
+    }
   }
 </script>
 </body>

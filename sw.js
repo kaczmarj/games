@@ -51,6 +51,8 @@ self.addEventListener('fetch', e => {
 
   const fresh = download(key);
   e.waitUntil(fresh.catch(() => {}));        // updates the saved copy, even after the page has opened
+  // The menu's reload button asks for the real thing: wait for the network, and fail if there is none.
+  if (req.cache === 'no-store' && !page) return e.respondWith(fresh);
   // Opening the menu also updates every game, so they are current before you go underground.
   if (page && key === self.registration.scope)
     e.waitUntil(Promise.allSettled(FILES.map(full).filter(f => f !== key).map(download)));
