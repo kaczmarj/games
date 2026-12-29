@@ -2098,31 +2098,31 @@ Imię: Majka, Majki, Majce, Majkę, Majką, Majce, Majko!
   - nazwy miesięcy: Styczeń to miesiąc numer 1. Potem jest luty. / Styczeń = January. Don’t mix it up with sierpień, August.
 - `mpr-02` [Przy kalendarzu] Najkrótszy miesiąc to **luty**. ✗ lipiec, listopad, maj
   - nazwy miesięcy: Luty ma 28 albo 29 dni. / Luty = February, the shortest month.
-- `mpr-03` [Przy kalendarzu] Po lutym jest **marzec**. ✗ maj, kwiecień, styczeń
+- `mpr-03` [Przy kalendarzu] Styczeń, luty, **marzec**. ✗ maj, kwiecień, czerwiec
   - nazwy miesięcy: Styczeń, luty, marzec. / Marzec = March. Maj is May.
-- `mpr-04` [Przy kalendarzu] Między marcem a majem jest **kwiecień**. ✗ czerwiec, luty, październik
+- `mpr-04` [Przy kalendarzu] Luty, marzec, **kwiecień**, maj. ✗ czerwiec, sierpień, październik
   - nazwy miesięcy: Kwiecień to czas kwiatów. Te słowa są podobne! / Kwiecień = April. Think of kwiat, a flower.
-- `mpr-05` [Przy kalendarzu] Po kwietniu jest **maj**. ✗ marzec, lipiec, czerwiec
+- `mpr-05` [Przy kalendarzu] Marzec, kwiecień, **maj**. ✗ sierpień, lipiec, czerwiec
   - nazwy miesięcy: Kwiecień, maj, czerwiec. / Maj = May, the easiest one.
 - `mpr-06` [Przy kalendarzu] Szósty miesiąc roku to **czerwiec**. ✗ lipiec, sierpień, kwiecień
   - nazwy miesięcy: Czerwiec to miesiąc numer 6, a lipiec numer 7. / Czerwiec = June. It comes just before lipiec, July.
-- `mpr-07` [Przy kalendarzu] Po czerwcu jest **lipiec**. ✗ luty, listopad, wrzesień
+- `mpr-07` [Przy kalendarzu] Maj, czerwiec, **lipiec**. ✗ luty, listopad, wrzesień
   - nazwy miesięcy: Czerwiec, lipiec, sierpień. W lipcu kwitną lipy. / Lipiec = July, named after lipa, the linden tree.
-- `mpr-08` [Przy kalendarzu] Drugi miesiąc wakacji to **sierpień**. {Dzieci w Polsce mają wolne w lipcu i w… którym miesiącu?} ✗ styczeń, wrzesień, czerwiec
+- `mpr-08` [Przy kalendarzu] Drugi miesiąc wakacji to **sierpień**. {Pierwszy to lipiec.} ✗ styczeń, wrzesień, czerwiec
   - nazwy miesięcy: Wakacje trwają cały lipiec i cały sierpień. / Sierpień = August. It’s named after sierp, a sickle, for the harvest.
 - `mpr-09` [Przy kalendarzu] Dziewiąty miesiąc roku to **wrzesień**. ✗ sierpień, październik, grudzień
   - nazwy miesięcy: Wrzesień to miesiąc numer 9. Kwitną wtedy wrzosy. / Wrzesień = September, when heather (wrzos) flowers.
-- `mpr-10` [Przy kalendarzu] Po wrześniu jest **październik**. ✗ listopad, sierpień, grudzień
+- `mpr-10` [Przy kalendarzu] Sierpień, wrzesień, **październik**. ✗ listopad, luty, grudzień
   - nazwy miesięcy: Wrzesień, październik, listopad. / Październik = October, the longest name of all.
-- `mpr-11` [Przy kalendarzu] Przedostatni miesiąc roku to **listopad**. {Numer 11.} ✗ lipiec, październik, grudzień
+- `mpr-11` [Przy kalendarzu] Przedostatni miesiąc roku to **listopad**. {Miesiąc numer 11.} ✗ lipiec, październik, grudzień
   - nazwy miesięcy: Liście opadają, więc jest listopad. / Listopad = November. The name means “leaf fall”.
 - `mpr-12` [Przy kalendarzu] Ostatni miesiąc roku to **grudzień**. ✗ styczeń, listopad, wrzesień
   - nazwy miesięcy: Grudzień kończy rok, a styczeń go zaczyna. / Grudzień = December.
-- `mpr-13` [O pogodzie] Po zimie przychodzi **wiosna**. ✗ lato, jesień
+- `mpr-13` [O pogodzie] Zima, **wiosna**, lato, jesień. ✗ pora, pogoda
   - pory roku: nazwy: Zima, wiosna, lato, jesień. / Wiosna = spring.
 - `mpr-14` [O pogodzie] Najcieplejsza pora roku to **lato**. ✗ zima, wiosna, jesień
   - pory roku: nazwy: Lato jest ciepłe. To lato: rodzaj nijaki. / Lato = summer. It’s the only neuter season.
-- `mpr-15` [O pogodzie] Po lecie przychodzi **jesień**. ✗ wiosna, zima
+- `mpr-15` [O pogodzie] Kolorowe liście, deszcz i grzyby: to **jesień**. ✗ wiosna, zima, lato
   - pory roku: nazwy: Najpierw lato, potem jesień. Ta jesień: rodzaj żeński. / Jesień = autumn, and it’s feminine.
 - `mpr-16` [O pogodzie] Najzimniejsza pora roku to **zima**. ✗ lato, jesień, wiosna
   - pory roku: nazwy: Zimą jest zimno. Te słowa są podobne! / Zima = winter. Think of zimno, cold.

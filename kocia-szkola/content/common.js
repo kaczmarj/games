@@ -8,7 +8,8 @@
    The longer English explanation of each rule is in rules.js,
    and the English side of each cheat sheet is in guides.js.
    Optional: when (a key of SCENES), trigger (the word in the prompt that forces the form),
-   base (dictionary form, shown in brackets), hint + hintEn (extra context).
+   base (dictionary form, shown in brackets), hint + hintEn (extra context),
+   first: 1, 2... (taught in that order, before the rest of the unit).
 
    type 'pick'     prompt with ___, answer, wrong: []
    type 'ask'      prompt with ___ where a question word goes, answer = that word, wrong: [], case = the key of CASES it leads to

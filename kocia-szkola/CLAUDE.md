@@ -30,6 +30,8 @@ These are plain scripts sharing globals, not modules, so the page also opens str
 
 Item types: `pick`, `ask`, `case`, `mistake`, `why`, `sort`, `count`, `story`. A lesson is 10 items, with a limit per type (`LIMIT` in `game.js`), so mix the types.
 
+New items come in random order, except those marked `first: 1`, `first: 2` and so on. Each step is a lesson of its own, in file order, before the rest of the unit. Months and seasons uses this to teach the names before the endings.
+
 Each answer shows three explanations: `why` (short, Polish), `whyEn` (short, English) and the `RULES` text for its `rule`. A rule can be shared between units, so its text must be true for every item using it. Reuse a rule that fits before adding one.
 
 ## Adding a lesson

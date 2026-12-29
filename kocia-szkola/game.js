@@ -73,6 +73,13 @@ const known = unit => unit.items.reduce((sum, i) => sum + Math.min(boxOf(i), 3) 
 
 const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, ask: 4, case: 6 };
 function chooseItems(unit) {
+  // Some units teach names before endings: items marked first: 1 come before first: 2, in order, and both before everything else.
+  const names = unit.items.filter(i => i.unit && i.first && !isSeen(i));
+  if (names.length) {
+    const step = Math.min(...names.map(i => i.first)), next = names.filter(i => i.first === step);
+    const review = unit.items.filter(i => i.first && isSeen(i)).sort((a, b) => isDue(b) - isDue(a) || boxOf(a) - boxOf(b));
+    return [...shuffle(review.slice(0, Math.max(0, SIZE - next.length))), ...next];
+  }
   const old = shuffle(unit.items.filter(isDue)), fresh = shuffle(unit.items.filter(i => i.unit && !isSeen(i)));
   const rest = unit.items.filter(i => isSeen(i) && !isDue(i)).sort((a, b) => boxOf(a) - boxOf(b));
   const chosen = [], count = {};
