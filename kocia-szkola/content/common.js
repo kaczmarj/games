@@ -8,7 +8,8 @@
    The longer English explanation of each rule is in rules.js,
    and the English side of each cheat sheet is in guides.js.
    Optional: when (a key of SCENES), trigger (the word in the prompt that forces the form),
-   base (dictionary form, shown in brackets), hint + hintEn (extra context).
+   base (dictionary form, shown in brackets), hint + hintEn (extra context),
+   first: 1, 2... (taught in that order, before the rest of the unit).
 
    type 'pick'     prompt with ___, answer, wrong: []
    type 'ask'      prompt with ___ where a question word goes, answer = that word, wrong: [], case = the key of CASES it leads to
@@ -39,6 +40,7 @@ const SCENES = {
   lada: ['Przy ladzie', 'At the deli counter'], gabinet: ['W gabinecie', 'In the exam room'],
   dyzur: ['Na dyżurze', 'On shift'], raport: ['Raport dla zespołu', 'Reporting to a colleague'], nagle: ['Nagły przypadek', 'Emergency'],
   zwierzaki: ['O zwierzakach', 'Talking about pets'], poznanie: ['Gdy kogoś poznajesz', 'Meeting someone'],
+  kalendarz: ['Przy kalendarzu', 'Looking at the calendar'], pogoda: ['O pogodzie', 'Talking about the weather'],
 };
 
 // The English name is added the first time each term shows up. Keys are word stems.

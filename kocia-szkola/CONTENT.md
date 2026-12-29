@@ -2001,6 +2001,306 @@ Imię: Pączek, Pączka, Pączkowi, Pączka, Pączkiem, Pączku, Pączku!
   - gotówką ✗ z gotówką, gotówkę: Czym płaci? Gotówką. / In cash, without “z”.
   - ilości: Waga, opakowanie i duże liczby: wszędzie dopełniacz. / Weights, containers and bigger numbers all take the genitive.
 
+## Miesiące i pory roku · Months and seasons (Majka, 89)
+
+Kiedy? Miesiąc: „w” i miejscownik, na przykład „w maju”. Pora roku: sama końcówka, na przykład „latem”. Po „od” i „do” oraz w dacie jest dopełniacz: od maja, pierwszego maja.
+
+*For “in May”, use w and the locative: w maju. For “in summer”, the ending alone is enough: latem. After od (since) and do (until), and in dates, use the genitive: od maja, pierwszego maja. The numbers in the table match the months, so 1 is January.*
+
+Imię: Majka, Majki, Majce, Majkę, Majką, Majce, Majko!
+
+| Co? | Kiedy? | Od kiedy? |
+|---|---|---|
+| 1. styczeń | w styczniu | od stycznia |
+| 2. luty | w lutym | od lutego |
+| 3. marzec | w marcu | od marca |
+| 4. kwiecień | w kwietniu | od kwietnia |
+| 5. maj | w maju | od maja |
+| 6. czerwiec | w czerwcu | od czerwca |
+| 7. lipiec | w lipcu | od lipca |
+| 8. sierpień | w sierpniu | od sierpnia |
+| 9. wrzesień | we wrześniu | od września |
+| 10. październik | w październiku | od października |
+| 11. listopad | w listopadzie | od listopada |
+| 12. grudzień | w grudniu | od grudnia |
+| wiosna | wiosną | od wiosny |
+| lato | latem | od lata |
+| jesień | jesienią | od jesieni |
+| zima | zimą | od zimy |
+
+- Majka ma urodziny w maju.
+- Od maja do września śpi na balkonie.
+- Zimą nie wychodzi spod koca.
+
+### Kiedy tego używamy?
+
+- **Gdy mówisz o urodzinach** (Talking about birthdays): „Mam urodziny w lipcu, dziesiątego lipca.” Miesiąc: w lipcu. Dokładny dzień: dziesiątego lipca. / In July: w lipcu. On an exact day: lipca, with no word for “on”.
+- **Gdy planujesz podróż** (Planning a trip): „Lecimy do Polski w czerwcu i zostajemy do sierpnia.” „W” łączy się tu z miejscownikiem, a „do” z dopełniaczem. / In June, until August: two small words, two different endings.
+- **Gdy rozmawiasz o pogodzie** (Chatting about the weather): „Zimą jest zimno, ale latem nie ma czym oddychać!” Pora roku nie potrzebuje „w”: zimą, latem. / Seasons don’t need a word for “in”. Nie ma czym oddychać = it’s stifling.
+- **W gabinecie** (In the exam room): „Od kiedy pana boli? Od marca czy od kwietnia?” Po „od” jest dopełniacz: od marca, od kwietnia. / Asking when a symptom began: od and the genitive.
+- **Gdy umawiasz wizytę** (Booking an appointment): „Czy jest wolny termin we wrześniu?” Przed „wrześniu” mówimy „we”, bo tak jest łatwiej. / We instead of w, only because w wrześniu is hard to say.
+
+### English guide
+
+**The first six months.** Most Polish months don’t sound like the English ones, but many names tell a small story. Kwiecień comes from kwiat, a flower. Luty is an old word for harsh, like the weather.
+
+- styczeń, luty = January, February
+- marzec, kwiecień = March, April
+- maj, czerwiec = May, June
+
+**The last six months.** Lipiec is named after lipa, the linden tree, sierpień after sierp, the harvest sickle, and wrzesień after wrzos, heather. Listopad means “leaf fall”.
+
+- lipiec, sierpień = July, August
+- wrzesień, październik = September, October
+- listopad, grudzień = November, December
+
+**The seasons.** A season is pora roku, a time of the year. Wiosna, jesień and zima are feminine, and lato is neuter.
+
+- wiosna, lato = spring, summer
+- jesień, zima = autumn, winter
+- Moja ulubiona pora roku to wiosna. = My favourite season is spring.
+
+**In January, in May.** Use w and the locative, which is -u for ten of the twelve months. The exceptions are w lutym and w listopadzie. September is regular, but w becomes we.
+
+- w styczniu, w maju = in January, in May
+- w lutym, w listopadzie = in February, in November
+- we wrześniu = in September
+
+**In spring, in winter.** The easiest way is one word with no preposition. The versions with na or w mean the same, so choose whichever feels natural.
+
+- wiosną = na wiosnę = in spring
+- latem = w lecie = in summer
+- jesienią = na jesieni = in autumn
+- zimą = w zimie = in winter
+
+**Since, until, and the end of.** After od and do, and wherever English says “of”, use the genitive. That’s -a for every month except luty, which has lutego.
+
+- od marca do czerwca = from March to June
+- do końca lutego = until the end of February
+- od wiosny do jesieni = from spring to autumn
+
+**Dates.** In a date the month is always genitive, because it’s the first day “of May”. You don’t need a word for “on”.
+
+- Dzisiaj jest pierwszego maja. = Today is the first of May.
+- Mam urodziny dziesiątego lipca. = My birthday is on the tenth of July.
+
+**Before, after, next month.** Przed takes the instrumental and po takes the locative. The word miesiąc has an unusual plural: dwa miesiące, but pięć miesięcy.
+
+- przed majem, po maju = before May, after May
+- w przyszłym miesiącu = next month
+- w zeszłym miesiącu = last month
+- za dwa miesiące, za pięć miesięcy = in two months, in five months
+
+
+### Wybierz formę
+
+- `mpr-01` [Przy kalendarzu] Pierwszy miesiąc roku to **styczeń**. ✗ sierpień, czerwiec, grudzień
+  - nazwy miesięcy: Styczeń to miesiąc numer 1. Potem jest luty. / Styczeń = January. Don’t mix it up with sierpień, August.
+- `mpr-02` [Przy kalendarzu] Najkrótszy miesiąc to **luty**. ✗ lipiec, listopad, maj
+  - nazwy miesięcy: Luty ma 28 albo 29 dni. / Luty = February, the shortest month.
+- `mpr-03` [Przy kalendarzu] Styczeń, luty, **marzec**. ✗ maj, kwiecień, czerwiec
+  - nazwy miesięcy: Styczeń, luty, marzec. / Marzec = March. Maj is May.
+- `mpr-04` [Przy kalendarzu] Luty, marzec, **kwiecień**, maj. ✗ czerwiec, sierpień, październik
+  - nazwy miesięcy: Kwiecień to czas kwiatów. Te słowa są podobne! / Kwiecień = April. Think of kwiat, a flower.
+- `mpr-05` [Przy kalendarzu] Marzec, kwiecień, **maj**. ✗ sierpień, lipiec, czerwiec
+  - nazwy miesięcy: Kwiecień, maj, czerwiec. / Maj = May, the easiest one.
+- `mpr-06` [Przy kalendarzu] Szósty miesiąc roku to **czerwiec**. ✗ lipiec, sierpień, kwiecień
+  - nazwy miesięcy: Czerwiec to miesiąc numer 6, a lipiec numer 7. / Czerwiec = June. It comes just before lipiec, July.
+- `mpr-07` [Przy kalendarzu] Maj, czerwiec, **lipiec**. ✗ luty, listopad, wrzesień
+  - nazwy miesięcy: Czerwiec, lipiec, sierpień. W lipcu kwitną lipy. / Lipiec = July, named after lipa, the linden tree.
+- `mpr-08` [Przy kalendarzu] Drugi miesiąc wakacji to **sierpień**. {Pierwszy to lipiec.} ✗ styczeń, wrzesień, czerwiec
+  - nazwy miesięcy: Wakacje trwają cały lipiec i cały sierpień. / Sierpień = August. It’s named after sierp, a sickle, for the harvest.
+- `mpr-09` [Przy kalendarzu] Dziewiąty miesiąc roku to **wrzesień**. ✗ sierpień, październik, grudzień
+  - nazwy miesięcy: Wrzesień to miesiąc numer 9. Kwitną wtedy wrzosy. / Wrzesień = September, when heather (wrzos) flowers.
+- `mpr-10` [Przy kalendarzu] Sierpień, wrzesień, **październik**. ✗ listopad, luty, grudzień
+  - nazwy miesięcy: Wrzesień, październik, listopad. / Październik = October, the longest name of all.
+- `mpr-11` [Przy kalendarzu] Przedostatni miesiąc roku to **listopad**. {Miesiąc numer 11.} ✗ lipiec, październik, grudzień
+  - nazwy miesięcy: Liście opadają, więc jest listopad. / Listopad = November. The name means “leaf fall”.
+- `mpr-12` [Przy kalendarzu] Ostatni miesiąc roku to **grudzień**. ✗ styczeń, listopad, wrzesień
+  - nazwy miesięcy: Grudzień kończy rok, a styczeń go zaczyna. / Grudzień = December.
+- `mpr-13` [O pogodzie] Zima, **wiosna**, lato, jesień. ✗ pora, pogoda
+  - pory roku: nazwy: Zima, wiosna, lato, jesień. / Wiosna = spring.
+- `mpr-14` [O pogodzie] Najcieplejsza pora roku to **lato**. ✗ zima, wiosna, jesień
+  - pory roku: nazwy: Lato jest ciepłe. To lato: rodzaj nijaki. / Lato = summer. It’s the only neuter season.
+- `mpr-15` [O pogodzie] Kolorowe liście, deszcz i grzyby: to **jesień**. ✗ wiosna, zima, lato
+  - pory roku: nazwy: Najpierw lato, potem jesień. Ta jesień: rodzaj żeński. / Jesień = autumn, and it’s feminine.
+- `mpr-16` [O pogodzie] Najzimniejsza pora roku to **zima**. ✗ lato, jesień, wiosna
+  - pory roku: nazwy: Zimą jest zimno. Te słowa są podobne! / Zima = winter. Think of zimno, cold.
+- `mpr-17` [Przy kalendarzu] Rok ma cztery **pory** roku. (pora) ✗ pora, pór, porą
+  - pory roku: nazwy: Jedna pora roku, cztery pory roku. / Pora roku = season, literally “time of the year”.
+- `mpr-18` [Ze znajomymi] Sylwester jest w **grudniu**. {Ostatni dzień roku.} ✗ styczniu, lutym, listopadzie
+  - kiedy? w styczniu: Sylwester jest trzydziestego pierwszego grudnia. / New Year’s Eve is in December: w grudniu.
+- `mpr-19` [Ze znajomymi] Walentynki są w **lutym**. ✗ marcu, maju, styczniu
+  - w lutym, w listopadzie: Walentynki są czternastego lutego, czyli w lutym. / Valentine’s Day is in February: w lutym.
+- `mpr-20` [O rodzinie] W Polsce rok szkolny zaczyna się we **wrześniu**. ✗ sierpniu, październiku, styczniu
+  - we wrześniu: Szkoła zaczyna się we wrześniu. Słowo „we” to wskazówka. / School starts in September. We is a clue: only wrześniu needs it.
+- `mpr-21` [O rodzinie] Dzień Matki jest w **maju**. {Dwudziestego szóstego dnia miesiąca numer 5.} ✗ marcu, czerwcu, kwietniu
+  - kiedy? w styczniu: W Polsce Dzień Matki jest zawsze dwudziestego szóstego maja. / In Poland it’s always the 26th of May.
+- `mpr-22` [Gdy kogoś poznajesz] Mam urodziny w **styczniu**. (styczeń) ✗ styczeń, stycznia, styczniem
+  - kiedy? w styczniu: Kiedy? W styczniu. Po „w” jest tu miejscownik. / In January: w and the locative, -u.
+- `mpr-23` [W podróży] Byliśmy nad morzem w **lipcu**. (lipiec) ✗ lipiec, lipca, lipcem
+  - marzec → marca: znika „e”: Lipiec, ale w lipcu. „Ie” znika. / The ie drops out: lipiec → w lipcu.
+- `mpr-24` [Na spacerze] W parku najładniej jest w **maju**. (maj) ✗ maj, maja, majem
+  - kiedy? w styczniu: Kiedy? W maju. / In May: w maju.
+- `mpr-25` [O zwierzakach] Nasz kot urodził się w **marcu**. (marzec) ✗ marzec, marca, marzcu
+  - marzec → marca: znika „e”: Marzec, ale w marcu. „Rz” zmienia się w „r”. / Marzec → w marcu: the e goes, and rz becomes r.
+- `mpr-26` [O pogodzie] Czasem pada śnieg nawet w **kwietniu**. (kwiecień) ✗ kwiecień, kwietnia, kwietniem
+  - marzec → marca: znika „e”: Kwiecień, ale w kwietniu. „Ć” zmienia się w „t”. / Kwiecień → w kwietniu. The ci turns into t.
+- `mpr-27` [O rodzinie] Moja siostra bierze ślub w **sierpniu**. (sierpień) ✗ sierpień, sierpnia, sierpniem
+  - kiedy? w styczniu: Kiedy jest ślub? W sierpniu. / In August: sierpień → w sierpniu.
+- `mpr-28` [O pracy] Zaczynam nową pracę w **październiku**. (październik) ✗ październik, października, październikiem
+  - kiedy? w styczniu: Październik jest długi, ale prosty: w październiku. / Long but regular: just add -u.
+- `mpr-29` [O pracy] Egzaminy kończą się w **czerwcu**. (czerwiec) ✗ czerwiec, czerwca, czerwiecu
+  - marzec → marca: znika „e”: Czerwiec, ale w czerwcu. / The ie drops out again, as in lipiec → w lipcu.
+- `mpr-30` [O pogodzie] Szybko robi się ciemno w **listopadzie**. (listopad) ✗ listopad, listopada, listopadu
+  - w lutym, w listopadzie: Tylko listopad ma „-dzie”: w listopadzie. / The odd one out: -dzie instead of -u.
+- `mpr-31` [W podróży] Jadę na narty w **lutym**. (luty) ✗ luty, lutego, lutu
+  - w lutym, w listopadzie: Luty odmienia się jak przymiotnik: w lutym, tak jak „w dobrym”. / Luty behaves like an adjective, so it’s -ym.
+- `mpr-32` [W podróży] Wracamy z wakacji **we** wrześniu. ✗ w, na, o
+  - we wrześniu: W sierpniu, ale we wrześniu. Tak łatwiej to powiedzieć. / We, because w wrześniu would be a tongue-twister.
+- `mpr-33` [U lekarza] Boli mnie kolano od **marca**. (marzec) ✗ marzec, marcu, marcem
+  - od maja do lipca: Od kiedy? Od marca. Po „od” jest dopełniacz. / Since March: od and the genitive, -a.
+- `mpr-34` [O pracy] Pracuję tu od **stycznia**. (styczeń) ✗ styczeń, styczniu, styczniem
+  - od maja do lipca: W styczniu, ale od stycznia. / In January: styczniu. Since January: stycznia.
+- `mpr-35` [O pracy] Kurs trwa do **czerwca**. (czerwiec) ✗ czerwiec, czerwcu, czerwcem
+  - od maja do lipca: Do kiedy? Do czerwca. Po „do” jest dopełniacz. / Until June: do and the genitive.
+- `mpr-36` [Na mieście] Kawiarnia jest zamknięta do **lutego**. (luty) ✗ luty, lutym, luta
+  - luty jak przymiotnik: Luty, do lutego, tak jak „dobry, do dobrego”. / Luty takes the adjective ending -ego.
+- `mpr-37` [O rodzinie] To zdjęcie jest z **sierpnia**. (sierpień) ✗ sierpień, sierpniu, sierpniem
+  - od maja do lipca: Z kiedy jest zdjęcie? Z sierpnia. To dopełniacz. / Here z means “from”, so it takes the genitive.
+- `mpr-38` [O pogodzie] Nie lubię **listopada**, bo ciągle pada. (listopad) ✗ listopad, listopadzie, listopadem
+  - od maja do lipca: Lubię listopad, ale nie lubię listopada. / After “nie”, the thing you don’t like is genitive.
+- `mpr-39` [Przez telefon] Proszę zapłacić do końca **maja**. (maj) ✗ maj, maju, majem
+  - od maja do lipca: Koniec czego? Maja. / The end “of May”: that “of” is the genitive.
+- `mpr-40` [O pogodzie] Początek **października** był bardzo ciepły. (październik) ✗ październik, październiku, październikiem
+  - od maja do lipca: Początek czego? Października. / The beginning “of October” is genitive too.
+- `mpr-41` [Życzenia] Nowy Rok jest pierwszego **stycznia**. ✗ grudnia, sierpnia, marca
+  - data: miesiąc w dopełniaczu: Rok zaczyna się pierwszego stycznia. / New Year’s Day is the 1st of January.
+- `mpr-42` [Życzenia] Dzień Kobiet jest ósmego **marca**. {Miesiąc numer 3.} ✗ maja, czerwca, lutego
+  - data: miesiąc w dopełniaczu: Dzień Kobiet: ósmy dzień marca, czyli ósmego marca. / International Women’s Day is the 8th of March.
+- `mpr-43` [O rodzinie] Wigilia jest dwudziestego czwartego **grudnia**. ✗ stycznia, listopada, września
+  - data: miesiąc w dopełniaczu: Wigilia to wieczór przed Bożym Narodzeniem. / Christmas Eve is the 24th of December.
+- `mpr-44` [O pracy] Dzisiaj jest piątego **kwietnia**. (kwiecień) ✗ kwiecień, kwietniu, kwietniem
+  - data: miesiąc w dopełniaczu: Piąty dzień czego? Kwietnia. / The fifth “of April”: always genitive in a date.
+- `mpr-45` [W gabinecie] Następna wizyta jest dwunastego **września**. (wrzesień) ✗ wrzesień, wrześniu, wrześniem
+  - data: miesiąc w dopełniaczu: We wrześniu, ale dwunastego września. / In September: we wrześniu. On the 12th: września.
+- `mpr-46` [Gdy kogoś poznajesz] Urodziłam się dziesiątego **lipca**. (lipiec) ✗ lipiec, lipcu, lipcem
+  - data: miesiąc w dopełniaczu: Kiedy? Dziesiątego lipca. / On the 10th of July. There’s no word for “on”.
+- `mpr-47` [O pracy] Musimy to skończyć przed **majem**. (maj) ✗ maj, maja, maju
+  - przed majem, po maju: „Przed” łączy się tu z narzędnikiem: przed majem. / Before May: przed takes the instrumental, -em.
+- `mpr-48` [Przez telefon] Wrócimy do tego po **grudniu**. (grudzień) ✗ grudzień, grudnia, grudniem
+  - przed majem, po maju: „Po” łączy się tu z miejscownikiem: po grudniu, tak jak „w grudniu”. / After December: the same form as in w grudniu.
+- `mpr-49` [Przy kalendarzu] Między **czerwcem** a wrześniem są wakacje. (czerwiec) ✗ czerwiec, czerwca, czerwcu
+  - przed majem, po maju: Między czym a czym? Między czerwcem a wrześniem. / Between takes the instrumental for both months.
+- `mpr-50` [O pogodzie] Najkrótsze dni w roku są **zimą**. ✗ latem, wiosną, jesienią
+  - latem, zimą: bez „w”: Zimą szybko robi się ciemno. / The shortest days are in winter: zimą.
+- `mpr-51` [Na spacerze] Liście robią się żółte i spadają z drzew **jesienią**. ✗ wiosną, latem, zimą
+  - latem, zimą: bez „w”: Liście spadają jesienią, na przykład w listopadzie. / Leaves turn and fall in autumn: jesienią.
+- `mpr-52` [W podróży] Najwięcej ludzi opala się na plaży **latem**. ✗ zimą, jesienią, wiosną
+  - latem, zimą: bez „w”: Latem jest ciepło i są wakacje. / People sunbathe in summer: latem.
+- `mpr-53` [O zwierzakach] Bociany wracają do Polski **wiosną**. {Gdy kończy się zima.} ✗ jesienią, zimą, latem
+  - latem, zimą: bez „w”: Bociany wracają wiosną, w marcu i w kwietniu. / Storks come back in spring: wiosną.
+- `mpr-54` [Ze znajomymi] Lubię pływać w jeziorze **latem**. (lato) {Kiedy?} ✗ lato, lata, lecie
+  - latem, zimą: bez „w”: Kiedy? Latem. Samo „lecie” potrzebuje „w”: w lecie. / In summer is one word: latem. W lecie works too, but only with w.
+- `mpr-55` [W podróży] W górach **zimą** jest dużo śniegu. (zima) {Kiedy?} ✗ zima, zimę, zimie
+  - latem, zimą: bez „w”: Kiedy? Zimą. To narzędnik. / In winter: the instrumental ending -ą does the job.
+- `mpr-56` [O zwierzakach] Nasza kotka **jesienią** śpi przy kaloryferze. (jesień) {Kiedy?} ✗ jesień, jesieni, jesieniem
+  - latem, zimą: bez „w”: Ta jesień, więc „jesienią”. / Jesień is feminine, so it ends in -ą like zimą. Kaloryfer = radiator.
+- `mpr-57` [W podróży] Pojedziemy do Polski na **wiosnę**. (wiosna) ✗ wiosna, wiosną, wiosny
+  - na wiosnę, w lecie: Na wiosnę albo wiosną. Jedno i drugie jest poprawne. / Na wiosnę means the same as wiosną: in spring.
+- `mpr-58` [O rodzinie] Byłam u babci w **lecie**. (lato) ✗ latem, lata, latu
+  - na wiosnę, w lecie: W lecie albo latem, ale nigdy „w latem”. / Either w lecie or latem, but never both at once.
+- `mpr-59` [Na spacerze] Zbieramy grzyby na **jesieni**. (jesień) ✗ jesienią, jesieniu, jesienie
+  - na wiosnę, w lecie: Na jesieni albo jesienią. Usłyszysz też „na jesień”. / Na jesieni = jesienią, in autumn. Na jesień is fine as well.
+- `mpr-60` [Gdy coś opisujesz] Ogród śpi pod śniegiem w **zimie**. (zima) ✗ zima, zimą, zimy
+  - na wiosnę, w lecie: W zimie albo zimą. / With w it’s the locative, zimie. Without it, zimą.
+- `mpr-61` [W sklepie] Szukam ciepłych butów na **zimę**. (zima) ✗ zima, zimą, zimy
+  - na wiosnę, w lecie: Buty na co? Na zimę. To biernik. / Boots “for winter”: na and the accusative.
+- `mpr-62` [Ze znajomymi] Nie mogę się doczekać **lata**! (lato) ✗ lato, latem, lecie
+  - od wiosny do jesieni: Nie mogę się doczekać czego? Lata. / I can’t wait for summer! This phrase takes the genitive.
+- `mpr-63` [W gabinecie] Czy kaszle pan już od **wiosny**? (wiosna) ✗ wiosna, wiosnę, wiosną
+  - od wiosny do jesieni: Od kiedy? Od wiosny. / Since spring: od and the genitive.
+- `mpr-64` [Na mieście] Basen jest zamknięty do **jesieni**. (jesień) ✗ jesień, jesienią, jesienia
+  - od wiosny do jesieni: Do kiedy? Do jesieni. / Until autumn: jesień → jesieni.
+- `mpr-65` [O pogodzie] Mam już dość **zimy**. (zima) ✗ zima, zimę, zimą
+  - od wiosny do jesieni: Dość czego? Zimy. / Mam dość (I’ve had enough of) takes the genitive.
+- `mpr-66` [W sklepie] Szukam **zimowej** kurtki. (zima) ✗ zimowa, zimową, zimowe
+  - zimowy, letni, jesienny: Szukam jakiej kurtki? Zimowej. / Zimowy = winter, as an adjective. It matches kurtki, genitive.
+- `mpr-67` [Ze znajomymi] Zaczynają się **letnie** wakacje! (lato) ✗ letni, letnia, latowe
+  - zimowy, letni, jesienny: Lato, ale letnie wakacje. / Lato becomes letni, with an e. Wakacje is plural: letnie.
+- `mpr-68` [Na spacerze] Lubię długie **jesienne** spacery. (jesień) ✗ jesienny, jesienna, jesieniowe
+  - zimowy, letni, jesienny: Jakie spacery? Długie i jesienne. / Autumn walks: jesienny, here plural, like długie.
+- `mpr-69` [O pogodzie] Jaki piękny **wiosenny** dzień! (wiosna) ✗ wiosenna, wiosenne, wiosnowy
+  - zimowy, letni, jesienny: Ten dzień, więc „wiosenny dzień”. / A spring day: wiosna → wiosenny.
+- `mpr-70` [O zwierzakach] Ten kotek ma dopiero trzy **miesiące**. (miesiąc) ✗ miesiąc, miesięcy, miesiąców
+  - miesiąc, miesiące, miesięcy: Dwa, trzy, cztery miesiące. / 2, 3 and 4 take miesiące.
+- `mpr-71` [Przy kalendarzu] Rok ma dwanaście **miesięcy**. (miesiąc) ✗ miesiąc, miesiące, miesiąców
+  - miesiąc, miesiące, miesięcy: Od pięciu w górę: miesięcy. „Ą” zmienia się w „ę”. / From 5 up it’s miesięcy, and ą turns into ę.
+- `mpr-72` [U lekarza] Mam wizytę w przyszłym **miesiącu**. (miesiąc) ✗ miesiąc, miesiąca, miesiącem
+  - miesiąc, miesiące, miesięcy: W przyszłym miesiącu, w zeszłym miesiącu. Końcówka jak w „maju”. / Next month: w przyszłym miesiącu, with -u as in w maju.
+
+### Znajdź błąd
+
+- `mpr-73` [Gdy kogoś poznajesz] ✗ Mój brat ma urodziny w maj. → maj → **maju**
+  - kiedy? w styczniu: Kiedy? W maju. / After w the month needs its ending: maju.
+- `mpr-74` [O pracy] ✗ Dzisiaj jest drugiego marzec. → marzec → **marca**
+  - data: miesiąc w dopełniaczu: Drugi dzień czego? Marca. / The second “of March”: genitive.
+- `mpr-75` [O pracy] ✗ Wracam do biura w wrześniu. → w → **we**
+  - we wrześniu: W maju, ale we wrześniu. / September is the one month that needs we.
+- `mpr-76` [Na mieście] ✗ Lodziarnia jest otwarta od maju do września. → maju → **maja**
+  - od maja do lipca: W maju, ale od maja. / Both od and do take the genitive: od maja do września.
+- `mpr-77` [O pogodzie] ✗ Często pada w listopadu. → listopadu → **listopadzie**
+  - w lutym, w listopadzie: W październiku, ale w listopadzie. / Most months take -u, but November takes -dzie.
+- `mpr-78` [Ze znajomymi] ✗ Lato jeździmy na rowerach nad jezioro. → Lato → **Latem**
+  - latem, zimą: bez „w”: Kiedy jeździmy? Latem. / Lato is just “summer”. “In summer” is latem.
+- `mpr-79` [W gabinecie] ✗ Proszę brać te tabletki przez sześć miesiące. → miesiące → **miesięcy**
+  - miesiąc, miesiące, miesięcy: Cztery miesiące, ale sześć miesięcy. / From 5 up: miesięcy.
+
+### Dlaczego tak?
+
+- `mpr-80` [Na czacie] Do zobaczenia w lipcu! Dlaczego „lipcu” jest małą literą? **Tak piszemy po polsku wszystkie miesiące.** ✗ Małą literą piszemy tylko letnie miesiące. ✗ Na czacie nie ma wielkich liter.
+  - miesiące małą literą: Lipiec, maj, wiosna: zawsze małą literą, chyba że zaczynają zdanie. / Unlike in English, months are written in lower case.
+- `mpr-81` [O pogodzie] Zimą jemy dużo zupy. Dlaczego nie ma „w”? **Końcówka „-ą” już mówi, kiedy.** ✗ Zupa nie łączy się z „w”. ✗ Przed porą roku nigdy nie ma „w”.
+  - latem, zimą: bez „w”: Zimą to narzędnik. Z „w” też można: w zimie. / The instrumental already means “in winter”. W zimie is the version with w.
+- `mpr-82` [Przy kalendarzu] Pierwszego maja mamy wolne. Dlaczego „maja”, a nie „maj”? **To pierwszy dzień czego? Maja.** ✗ „Maja” to liczba mnoga. ✗ Maj jest rodzaju żeńskiego.
+  - data: miesiąc w dopełniaczu: W dacie miesiąc zawsze jest w dopełniaczu. / In dates the month means “of May”, so it’s genitive.
+
+### Posortuj
+
+- `mpr-83` [O pogodzie] Jaka to pora roku? **wiosna**: kwiecień, maj; **lato**: lipiec, sierpień; **jesień**: październik, listopad; **zima**: styczeń, luty
+  - pory roku: nazwy: W marcu, czerwcu, wrześniu i grudniu pory roku się zmieniają. / The four months left out are the ones when the season changes.
+- `mpr-84` [Przy kalendarzu] Pierwsza czy druga połowa roku? **pierwsza (1–6)**: luty, marzec, czerwiec; **druga (7–12)**: lipiec, wrzesień, grudzień
+  - nazwy miesięcy: Czerwiec kończy pierwszą połowę, a lipiec zaczyna drugą. / January to June, then July to December.
+- `mpr-85` [Przy kalendarzu] Które słowo pasuje do „w”, a które do „od”? **w…**: maju, lutym, grudniu; **od…**: maja, lutego, grudnia
+  - miesiące w zdaniu: W maju, w lutym, ale od maja, od lutego. / In: usually -u. Since: usually -a. Luty has -ym and -ego.
+- `mpr-86` [O pogodzie] Kiedy? Od kiedy? **kiedy?**: wiosną, latem, zimą; **od…**: wiosny, lata, zimy
+  - od wiosny do jesieni: Wiosną, latem, zimą, ale od wiosny, od lata, od zimy. / Instrumental for “in”, genitive after od.
+
+### Historia
+
+- `mpr-87` [O zwierzakach] **Rok Majki**: Majka lubi cały rok. Wącha kwiaty w **maju**, a **latem** leży w słońcu na balkonie. We **wrześniu** pilnuje dzieci, które wracają do szkoły. W **listopadzie** goni spadające liście. Potem przychodzi **zima** i Majka śpi pod kocem aż do **marca**.
+  - maju ✗ maja, maj: Kiedy? W maju. / In May: w + -u.
+  - latem ✗ lato, lecie: Bez „w” mówimy „latem”. / No w here, so latem.
+  - wrześniu ✗ września, wrzesień: Kiedy? We wrześniu. / In September: we wrześniu.
+  - listopadzie ✗ listopadu, listopada: Listopad jest inny: w listopadzie. / November is the odd one, with -dzie.
+  - zima ✗ zimą, zimę: Co przychodzi? Zima. To mianownik. / Winter is the subject here, so it keeps its basic form.
+  - marca ✗ marcu, marzec: Do kiedy? Do marca. / Until March: do and the genitive.
+  - miesiące w zdaniu: Pytaj: co? kiedy? od kiedy? do kiedy? / Look for the small word first: w, od or do. If there isn’t one, ask what the word is doing.
+- `mpr-88` [W podróży] **Urlop Marka**: Marek ma urlop w **sierpniu**. Leci do Krakowa piątego **sierpnia** i zostaje do końca miesiąca. Bilety musi kupić przed **lipcem**. W zeszłym roku był tam **jesienią** i bez przerwy padało. Teraz nie może się doczekać **lata**!
+  - sierpniu ✗ sierpnia, sierpień: Kiedy? W sierpniu. / In August.
+  - sierpnia ✗ sierpniu, sierpień: Piąty dzień czego? Sierpnia. / A date, so genitive.
+  - lipcem ✗ lipca, lipcu: „Przed” łączy się tu z narzędnikiem. / Before July: instrumental.
+  - jesienią ✗ jesień, jesieni: Kiedy był? Jesienią. / In autumn, with no small word: -ą.
+  - lata ✗ lato, latem: Doczekać się czego? Lata. / Can’t wait for: genitive.
+  - miesiące w zdaniu: Ten sam miesiąc, a trzy końcówki: w sierpniu, piątego sierpnia, przed sierpniem. / One month, several endings. The words around it tell you which.
+- `mpr-89` [Raport dla zespołu] **Kaszel pani Anny**: Pani Anna kaszle od **jesieni**. Pierwsza wizyta była dziewiątego **listopada**. W **grudniu** zrobiliśmy rentgen płuc. Następna kontrola jest za dwa **miesiące**, jeszcze przed **wiosną**.
+  - jesieni ✗ jesień, jesienią: Od kiedy? Od jesieni. / Since autumn: genitive.
+  - listopada ✗ listopad, listopadzie: Dziewiąty dzień czego? Listopada. / On the 9th of November.
+  - grudniu ✗ grudnia, grudzień: Kiedy? W grudniu. / In December.
+  - miesiące ✗ miesięcy, miesiąc: Dwa miesiące, ale pięć miesięcy. / 2 to 4: miesiące.
+  - wiosną ✗ wiosny, wiosna: „Przed” łączy się tu z narzędnikiem: przed wiosną. / Before spring: instrumental.
+  - miesiące w zdaniu: Od jesieni, w grudniu, przed wiosną: każde małe słowo ma swój przypadek. / Each small word asks for its own case. Rentgen płuc = chest X-ray.
+
 ## Wywiad · Taking a history (Tygrys, 38)
 
 Do dorosłego pacjenta mówimy „pan” albo „pani” i czasownik jak dla „on” i „ona”: „Czy bierze pan leki?”. W czasie przeszłym liczy się płeć: „miał pan”, „miała pani”. „Pan” i „pani” też się odmieniają: co panu dolega, ale co pana boli.
@@ -2973,3 +3273,20 @@ Imię: Lusia, Lusi, Lusi, Lusię, Lusią, Lusi, Lusiu!
 - **rok: zmienia się końcówka**: In a year, only the tens and ones become “-th” words, and only they change: w tysiąc dziewięćset dziewięćdziesiątym roku, w dwa tysiące dwudziestym szóstym roku. The thousands and hundreds stay as they are. “In” a year is w plus the locative, which gives the ending -ym or -im.
 - **dwa, dwie czy dwoje?**: Ask what you’re counting. Masculine things and animals, and neuter words, take dwa (dwa telefony, dwa okna). Feminine words take dwie (dwie kawy). Children, baby animals in -ę and plural-only words take dwoje, followed by the genitive (dwoje dzieci, dwoje kociąt). Men have their own forms: dwaj or dwóch.
 - **liczby w zdaniu**: Take two steps. First, what are you counting? Children and mixed groups need the dwoje set, men need dwóch or pięciu, and everything else uses the ordinary numbers. Second, what case does the sentence ask for? Dla and od pull the genitive, z (with) the instrumental. Dates and clock times use drugiego and piątej instead.
+- **nazwy miesięcy**: In order: styczeń, luty, marzec, kwiecień, maj, czerwiec, lipiec, sierpień, wrzesień, październik, listopad, grudzień. Some names are easy to picture: kwiecień has kwiaty (flowers), lipiec has lipy (linden trees), and in listopad the leaves (liście) fall. All twelve are masculine: ten maj, ten grudzień.
+- **pory roku: nazwy**: The four seasons are wiosna (spring), lato (summer), jesień (autumn) and zima (winter). Together they’re pory roku, “times of the year”. Lato is neuter and the other three are feminine, including jesień, which doesn’t end in -a: ta jesień, piękna jesień.
+- **kiedy? w styczniu**: To say “in” a month, use w and the locative. Ten of the twelve months end in -u: w styczniu, w maju, w sierpniu, w październiku, w grudniu. The two exceptions are w lutym and w listopadzie. The question is kiedy? (when?) or w którym miesiącu? (in which month?).
+- **w lutym, w listopadzie**: Two months don’t follow the -u pattern. Luty is an adjective in form, so it takes -ym: w lutym, like w dobrym. Listopad ends in a hard d, which softens before -e: w listopadzie, just as obiad gives po obiedzie. All the other months have -u.
+- **we wrześniu**: W becomes we before some groups of consonants that are hard to say after it. Among the months this happens only with wrzesień: we wrześniu. You’ll meet the same we in we wtorek (on Tuesday) and we Wrocławiu. The meaning doesn’t change.
+- **marzec → marca: znika „e”**: Many months lose the e from their last syllable as soon as they get an ending: marzec → marca, czerwiec → czerwca, lipiec → lipca, styczeń → stycznia. Sometimes a consonant changes as well: rz becomes r in marca, and ci becomes t in kwietnia. The same e disappears in pies → psa.
+- **od maja do lipca**: Months take the genitive after od (since, from), do (until) and z (from), after “nie” with verbs such as lubię, and after nouns such as koniec and początek. The ending is -a: od marca, do czerwca, koniec maja, nie lubię listopada. Only luty differs: od lutego.
+- **luty jak przymiotnik**: Luty looks like an adjective and changes like one. Compare it with dobry: do dobrego, do lutego; w dobrym, w lutym; przed dobrym, przed lutym. It’s the only month that does this. Long ago it really was an adjective, meaning harsh or fierce.
+- **data: miesiąc w dopełniaczu**: In a date you’re naming a day “of” a month, so the month is always genitive: pierwszego stycznia, ósmego marca, dziesiątego lipca. This doesn’t depend on the rest of the sentence. Written dates work the same way: 3 maja is read trzeciego maja.
+- **przed majem, po maju**: Time words pull different cases. Przed (before) and między (between) take the instrumental: przed majem, między czerwcem a wrześniem. Po (after) takes the locative, so it uses the same form as w: po maju, po grudniu. Luty has one form for both: przed lutym, po lutym.
+- **latem, zimą: bez „w”**: To say “in” a season, Polish can simply put it in the instrumental, with no preposition: wiosną, latem, jesienią, zimą. Some other times work this way too: rankiem (in the morning), wieczorem (in the evening), nocą (at night). You can’t do this with months, which need w.
+- **na wiosnę, w lecie**: Each season also has a version with a preposition: na wiosnę, w lecie, na jesieni, w zimie. They mean the same as wiosną, latem, jesienią, zimą. Just don’t mix the two patterns, as in “w latem”. Na with the accusative can also mean “for”: buty na zimę are boots for winter.
+- **od wiosny do jesieni**: In the genitive the seasons are wiosny, lata, jesieni and zimy. You need these forms after od and do, and after phrases such as nie mogę się doczekać (I can’t wait for) and mam dość (I’ve had enough of). For “in” a season, use the instrumental instead: wiosną, latem, jesienią, zimą.
+- **zimowy, letni, jesienny**: Each season has its own adjective: wiosenny, letni, jesienny, zimowy. They match the noun like any other adjective: zimowa kurtka, letnie wakacje, jesienny spacer. The endings aren’t predictable from the season, so learn them as four words. Lato even changes its vowel: letni.
+- **miesiąc, miesiące, miesięcy**: Miesiąc has an irregular plural. After 2, 3 and 4 it’s miesiące; from 5 up it’s miesięcy, where ą turns into ę: dwa miesiące, sześć miesięcy, dwanaście miesięcy. In the singular it’s regular: od miesiąca, w przyszłym miesiącu, przed miesiącem.
+- **miesiące małą literą**: In Polish, months, seasons and days of the week are ordinary nouns, so they start with a small letter: w lipcu, w poniedziałek, zimą. They get a capital only at the start of a sentence or inside a name, such as the holiday Święto Konstytucji 3 Maja.
+- **miesiące w zdaniu**: Look at the small word before the month or season. W gives the locative (w maju), od and do the genitive (od maja), and przed the instrumental (przed majem). In a date the month is genitive: piątego maja. A season with no small word is often instrumental: latem.

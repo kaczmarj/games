@@ -30,11 +30,13 @@ These are plain scripts sharing globals, not modules, so the page also opens str
 
 Item types: `pick`, `ask`, `case`, `mistake`, `why`, `sort`, `count`, `story`. A lesson is 10 items, with a limit per type (`LIMIT` in `game.js`), so mix the types.
 
+New items come in random order, except those marked `first: 1`, `first: 2` and so on. Each step is a lesson of its own, in file order, before the rest of the unit. Months and seasons uses this to teach the names before the endings.
+
 Each answer shows three explanations: `why` (short, Polish), `whyEn` (short, English) and the `RULES` text for its `rule`. A rule can be shared between units, so its text must be true for every item using it. Reuse a rule that fits before adding one.
 
 ## Adding a lesson
 
-1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic del sla wyw bad lec` and others are taken, so search first.
+1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic mpr del sla wyw bad lec` and others are taken, so search first.
 2. Add a `GUIDES` entry (5 or more sections) and `RULES` text for each new rule name.
 3. Give the teacher a new coat in `cats.js`.
 4. Add the file in three places: `index.html` here, `FILES` in `../sw.js`, and `data-files` in `../index.html`.
