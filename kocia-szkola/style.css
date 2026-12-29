@@ -56,7 +56,7 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .tagline b { color: var(--ink); white-space: nowrap; }
 .top-buttons { margin-bottom: 14px; }
 .top-buttons .btn { flex-direction: column; gap: 0; line-height: 1.2; min-height: 60px; }
-.jumps { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 14px; } .jumps .btn { flex-direction: column; gap: 0; min-height: 50px; padding: 6px 4px; font-size: 15px; line-height: 1.15; background: #dff1ee; box-shadow: 0 4px 0 #b9d9d4; }
+.jumps .btn:last-child:nth-child(odd) { grid-column: 1 / -1; } .jumps { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 14px; } .jumps .btn { flex-direction: column; gap: 0; min-height: 50px; padding: 6px 4px; font-size: 15px; line-height: 1.15; background: #dff1ee; box-shadow: 0 4px 0 #b9d9d4; }
 #units { display: grid; gap: 14px; }
 .unit { padding: 12px 14px 16px; border-radius: 22px; background: var(--paper); box-shadow: 0 5px 0 var(--thin), 0 8px 20px var(--shade); }
 .unit-top { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; align-items: center; }
@@ -124,6 +124,18 @@ h1 span:first-child { color: #dd5946; transform: rotate(-3deg); } h1 span:last-c
 .locked .word { pointer-events: none; }
 .word.missed { border-color: var(--red); background: var(--bad-bg); } .word.fixed { border-color: var(--green); background: var(--good-bg); color: var(--good-ink); }
 .word.fixed s { color: var(--bad-ink); opacity: .75; margin-right: 5px; } .word.key { background: var(--sun); }
+/* Food words */
+.food { display: block; flex: none; width: 58px; height: 58px; } .food.big { width: clamp(96px, 23dvh, 190px); height: clamp(96px, 23dvh, 190px); margin: 0 auto 4px; }
+.paper > p.en { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+.food-ask { text-align: center; } .food-ask .sentence { font-size: 28px; font-weight: 900; line-height: 1.25; }
+.foods .option { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 108px; padding: 10px 8px; font-size: 16px; overflow-wrap: break-word; }
+.foods .food { width: clamp(58px, 13dvh, 108px); height: clamp(58px, 13dvh, 108px); }
+.food-line { display: flex; align-items: center; gap: 10px; margin-top: 6px; } .feedback .food-line p { margin: 0; font-size: 18px; }
+.food-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; text-align: left; }
+.food-list li { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 16px; background: var(--cream); }
+.food-list b { display: block; font-size: 18px; font-weight: 900; line-height: 1.2; } .food-list span { font-size: 15px; font-weight: 700; } .food-list small { display: block; font-size: 13px; font-weight: 700; line-height: 1.3; }
+.food-list.new { grid-template-columns: 1fr 1fr; } .food-list.new li { flex-direction: column; justify-content: center; gap: 4px; padding: 10px 6px; text-align: center; } .food-list.new .food { width: 76px; height: 76px; }
+@media (max-height: 480px) { .food-list.new { grid-template-columns: repeat(4, 1fr); } .food-list.new .food { width: 52px; height: 52px; } .foods { grid-template-columns: repeat(4, 1fr) !important; } }
 /* Letters */
 /* Piles */
 .tray:empty { display: none; }

@@ -23,7 +23,7 @@ These are plain scripts sharing globals, not modules, so the page also opens str
 
 `UNITS.push({ id, group, title, en, blurb, blurbEn, cat, sheet, items })`
 
-- `group`: `case`, `life` or `med`. Leave it out for grammar.
+- `group`: `case`, `life`, `food` or `med`. Leave it out for grammar.
 - `cat`: `name`, `coat`, and the name in all seven cases (`forms`).
 - `sheet` (the Ściąga): `rule`, `ruleEn`, `table`, exactly 3 `examples`, and at least 4 `when` situations. One of these opens each lesson, in turn.
 - `items`: at least 30, at least half with a `when` scene. Recent units have 84.
@@ -36,12 +36,16 @@ Each answer shows three explanations: `why` (short, Polish), `whyEn` (short, Eng
 
 ## Adding a lesson
 
-1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic mpr del sla wyw bad lec` and others are taken, so search first.
+1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic mpr owo war mso pie nab spi slo dan del sla wyw bad lec` and others are taken, so search first.
 2. Add a `GUIDES` entry (5 or more sections) and `RULES` text for each new rule name.
 3. Give the teacher a new coat in `cats.js`.
 4. Add the file in three places: `index.html` here, `FILES` in `../sw.js`, and `data-files` in `../index.html`.
 5. Update the number of cats and the descriptions in `index.html`, `../index.html` and `../README.md`. Take the topic off the "Wkrótce więcej" card (`soon` in `game.js`).
 6. Run `node kocia-szkola/check.mjs --write` from the repository root.
+
+## Food words
+
+The eight food units are all in `content/jedzenie.js`, as plain lists of words with their English. They're about translation only: no cases or endings. The item types `meaning` and `word`, the lesson order (`chooseWords`) and the word-list cheat sheet work from `unit.words`. Pictures are in `content/jedzenie-obrazki.js`; a word without one shows its name alone. If two words could both be right for one picture, name one in the other's skip list.
 
 ## Writing questions
 
