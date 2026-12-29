@@ -34,7 +34,7 @@ Each answer shows three explanations: `why` (short, Polish), `whyEn` (short, Eng
 
 ## Adding a lesson
 
-1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic del sla wyw bad lec` and others are taken, so search first.
+1. Write `content/NN-name.js`. Use a new id prefix: `rod bie dop mie nar prz lic mpr del sla wyw bad lec` and others are taken, so search first.
 2. Add a `GUIDES` entry (5 or more sections) and `RULES` text for each new rule name.
 3. Give the teacher a new coat in `cats.js`.
 4. Add the file in three places: `index.html` here, `FILES` in `../sw.js`, and `data-files` in `../index.html`.

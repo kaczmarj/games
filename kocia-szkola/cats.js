@@ -36,6 +36,9 @@ const COATS = {
   // The cat that teaches numbers.
   sky:       { name: 'Sky', fur: '#9ccbe6', stripe: '#6ba6c9', paw: '#e3f3fb', pawLine: '#5f9abd', ear: '#f7b3bf', iris: '#f0b840', slit: '#1c2c38',
                lid: '#2b4a5e', mouth: '#2b4a5e', brow: '#4b7f9f', nose: '#e5707f', whisker: '#4b7f9f', blush: '#ff97a6' },
+  // The cat that teaches months and seasons.
+  sunny:     { name: 'Sunny', fur: '#f8d94f', stripe: '#e3b124', paw: '#fff3b8', pawLine: '#cf9f1e', ear: '#ffb9a3', iris: '#3f9b6c', slit: '#1c2e22',
+               lid: '#5e4710', mouth: '#5e4710', brow: '#a67c14', nose: '#e8707a', whisker: '#a67c14', blush: '#ff9a80' },
 };
 
 let catUid = 0;

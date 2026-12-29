@@ -39,6 +39,7 @@ const SCENES = {
   lada: ['Przy ladzie', 'At the deli counter'], gabinet: ['W gabinecie', 'In the exam room'],
   dyzur: ['Na dyżurze', 'On shift'], raport: ['Raport dla zespołu', 'Reporting to a colleague'], nagle: ['Nagły przypadek', 'Emergency'],
   zwierzaki: ['O zwierzakach', 'Talking about pets'], poznanie: ['Gdy kogoś poznajesz', 'Meeting someone'],
+  kalendarz: ['Przy kalendarzu', 'Looking at the calendar'], pogoda: ['O pogodzie', 'Talking about the weather'],
 };
 
 // The English name is added the first time each term shows up. Keys are word stems.
