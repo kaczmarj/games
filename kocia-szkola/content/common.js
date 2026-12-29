@@ -1,7 +1,7 @@
 /* Shared by every unit file. Load this one first.
 
    A unit is UNITS.push({ id, title, en, blurb, blurbEn, cat, sheet, items }).
-   The group picks the section on the home screen: 'case' is "Przypadki", 'life' "W praktyce", 'med' "Dla medyków"; the rest are grammar.
+   The group picks the section on the home screen: 'case' is "Przypadki", 'life' "W praktyce", 'food' "Jedzenie", 'med' "Dla medyków"; the rest are grammar.
    Item ids must never change or be reused: saved progress is stored under them.
 
    Every item has: id, type, rule (what it practises), why + whyEn (one-line explanation).
@@ -19,7 +19,12 @@
    type 'sort'     prompt = the task, piles: { name: [words] }
    type 'count'    prompt with a number and ___, answer, wrong: [], live: { 1: sentence, ... },
                    icon: kielbasa, kabanos, pierog or tabletka (cats if left out)
-   type 'story'    title, text with {0} {1} ..., blanks: [{ base, answer, wrong, why, whyEn }]      */
+   type 'story'    title, text with {0} {1} ..., blanks: [{ base, answer, wrong, why, whyEn }]
+
+   Food units have words: [{ key, pl, en, note, skip, art }] instead of a sheet. Two item types belong to them, made in jedzenie.js:
+   type 'meaning'  shows the Polish word, the answers are foods with pictures
+   type 'word'     shows a food, the answers are Polish words
+   Their wrong answers are other words of the same unit, picked anew each time. */
 const UNITS = [];
 
 // The seven cases: name, English name, the question each one answers. Shown in this order.

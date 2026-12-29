@@ -13,7 +13,7 @@ const bad = (where, text) => problems.push(`${where}: ${text}`);
 const page = read('index.html');
 const files = [...page.matchAll(/<(?:script src|link rel="stylesheet" href)="([^"]+)"/g)].map(m => m[1]);
 const code = files.filter(f => f.startsWith('content/')).map(read).join('\n');
-const { UNITS, SCENES, CASES, RULES, GUIDES } = vm.runInNewContext(`${code}\n;({ UNITS, SCENES, CASES, RULES, GUIDES })`);
+const { UNITS, SCENES, CASES, RULES, GUIDES, FOOD_ART } = vm.runInNewContext(`${code}\n;({ UNITS, SCENES, CASES, RULES, GUIDES, FOOD_ART })`);
 
 /* ---------- Offline lists ---------- */
 const sw = read('../sw.js'), menu = read('../index.html');
@@ -32,7 +32,7 @@ const has = x => typeof x === 'string' && x.trim() !== '';
 const L = '[\\p{L}\\p{N}]';
 const count = (text, word) => [...text.matchAll(new RegExp(`(?<!${L})${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!${L})`, 'gu'))].length;
 const ids = new Set(), prompts = new Set();
-const NEEDS = { pick: ['prompt', 'answer'], ask: ['prompt', 'answer', 'trigger', 'case'], case: ['prompt', 'answer', 'base', 'form', 'trigger'], mistake: ['prompt', 'bad', 'answer', 'trigger'], why: ['prompt', 'question', 'questionEn', 'answer', 'trigger'], sort: ['prompt'], count: ['prompt', 'answer', 'trigger'], story: ['title', 'text'] };
+const NEEDS = { pick: ['prompt', 'answer'], ask: ['prompt', 'answer', 'trigger', 'case'], case: ['prompt', 'answer', 'base', 'form', 'trigger'], mistake: ['prompt', 'bad', 'answer', 'trigger'], why: ['prompt', 'question', 'questionEn', 'answer', 'trigger'], sort: ['prompt'], count: ['prompt', 'answer', 'trigger'], story: ['title', 'text'], meaning: ['prompt', 'answer'], word: ['prompt', 'answer'] };
 
 const played = read('game.js').match(/const TYPES = \[([^\]]*)\]/)[1];
 for (const t of Object.keys(NEEDS)) if (!played.includes(`'${t}'`)) bad('game.js', `TYPES is missing ${t}, so those items are never shown`);
@@ -44,7 +44,35 @@ function options(where, x) {
   if (new Set(all.map(o => o.toLowerCase())).size !== all.length) bad(where, 'duplicate options');
   if (!all.every(has)) bad(where, 'empty option');
 }
+// Food units are lists of words, so they have their own rules.
+const foodWords = new Set(UNITS.flatMap(u => u.words || []).map(w => w.pl)), pictures = new Set();
+function checkWords(u) {
+  for (const key of ['id', 'title', 'en', 'blurb', 'blurbEn']) if (!has(u[key])) bad(u.id, `missing ${key}`);
+  if (!has(u.cat?.name) || !read('cats.js').includes(`\n  ${u.cat.coat}: `)) bad(u.id, 'needs a cat with a known coat');
+  if (u.group !== 'food') bad(u.id, `unknown group ${u.group}`);
+  if (u.words.length < 12) bad(u.id, `only ${u.words.length} words`);
+  for (const key of ['key', 'pl', 'en']) if (new Set(u.words.map(w => w[key].toLowerCase())).size !== u.words.length) bad(u.id, `two words share the same ${key}`);
+  for (const w of u.words) {
+    const at = `${u.id}: ${w.pl}`; pictures.add(w.art);
+    if (!/^[a-z]+$/.test(w.key) || !has(w.pl) || !has(w.en)) bad(at, 'incomplete');
+    if (!FOOD_ART[w.art]) bad(at, `no picture ${w.art}`);
+    for (const k of w.skip) if (!u.words.some(x => x.key === k)) bad(at, `skips an unknown word ${k}`);
+    if (u.words.filter(x => x !== w && !w.skip.includes(x.key) && !x.skip.includes(w.key)).length < 3) bad(at, 'fewer than three wrong answers left');
+  }
+  for (const i of u.items) {
+    if (!has(i.id)) bad(u.id, 'item without an id'); else if (ids.has(i.id)) bad(i.id, 'repeated id'); else ids.add(i.id);
+    if (!NEEDS[i.type]) { bad(i.id, `unknown type ${i.type}`); continue; }
+    for (const key of [...NEEDS[i.type], 'rule']) if (!has(i[key])) bad(i.id, `missing ${key}`);
+    if (i.type !== 'sort') continue;
+    for (const key of ['promptEn', 'why', 'whyEn']) if (!has(i[key])) bad(i.id, `missing ${key}`);
+    const all = Object.values(i.piles).flat();
+    if (Object.keys(i.piles).length < 2 || new Set(all).size !== all.length) bad(i.id, 'needs two or more piles and no repeated words');
+    for (const p of Object.keys(i.piles)) if (!has(i.pilesEn?.[p])) bad(i.id, `pile ${p} has no English`);
+    for (const w of all) if (!foodWords.has(w)) bad(i.id, `"${w}" is not taught anywhere`);
+  }
+}
 for (const u of UNITS) {
+  if (u.words) { checkWords(u); continue; }
   for (const key of ['id', 'title', 'en', 'blurb', 'blurbEn']) if (!has(u[key])) bad(u.id, `missing ${key}`);
   for (const key of ['M', 'D', 'C', 'B', 'N', 'Ms', 'W']) if (!has(u.cat?.forms?.[key])) bad(u.id, `cat name is missing form ${key}`);
   if (!read('cats.js').includes(`\n  ${u.cat.coat}: `)) bad(u.id, `unknown coat ${u.cat.coat}`);
@@ -91,6 +119,7 @@ for (const u of UNITS) {
   }
 }
 
+for (const k of Object.keys(FOOD_ART)) if (!pictures.has(k)) bad('jedzenie-obrazki.js', `no word uses ${k}`);
 const used = new Set(UNITS.flatMap(u => u.items.map(i => i.rule)));
 for (const r of RULES.keys()) if (!used.has(r)) bad('rules.js', `no item uses "${r}"`);
 const ruleNames = [...read('content/rules.js').matchAll(/^  \[\[(.*?)\], '/gm)].flatMap(m => [...m[1].matchAll(/'([^']*)'/g)].map(x => x[1]));
@@ -101,6 +130,11 @@ const TITLES = { ask: 'Wybierz pytanie', case: 'Który to przypadek?', pick: 'Wy
 const out = ['# Kocia Szkoła: wszystkie zdania', '', 'Made from the files in `content/` by `node kocia-szkola/check.mjs --write`. Fix mistakes there, not here.', ''];
 const extra = i => `  - ${i.rule}: ${i.why} / ${i.whyEn}`;
 for (const u of UNITS) {
+  if (u.words) {
+    out.push(`## ${u.title} · ${u.en} (${u.cat.name}, ${u.words.length} words)`, '', ...u.words.map(w => `- \`${w.art}\` **${w.pl}** = ${w.en}${w.note ? `. ${w.note}` : ''}`), '');
+    for (const i of u.items.filter(i => i.type === 'sort')) out.push(`- \`${i.id}\` ${i.prompt} (${i.promptEn}) ${Object.entries(i.piles).map(([p, w]) => `**${p}**: ${w.join(', ')}`).join('; ')}`, extra(i));
+    out.push(''); continue;
+  }
   out.push(`## ${u.title} · ${u.en} (${u.cat.name}, ${u.items.length})`, '', `${u.sheet.rule}`, '', `*${u.sheet.ruleEn}*`, '', `Imię: ${Object.values(u.cat.forms).join(', ')}`, '');
   const [head, ...rows] = u.sheet.table;
   out.push(`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map(r => `| ${r.join(' | ')} |`), '', ...u.sheet.examples.map(x => `- ${x}`), '', '### Kiedy tego używamy?', '');

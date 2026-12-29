@@ -29,7 +29,7 @@ for (const [id, p] of Object.entries(loadObject('progress')))
   if (isObject(p)) progress[id] = { box: Math.min(5, whole(p.box)), due: whole(p.due), seen: whole(p.seen), missed: whole(p.missed) };
 
 /* ================= Content lookups ================= */
-const TYPES = ['pick', 'ask', 'case', 'mistake', 'why', 'sort', 'count', 'story'];
+const TYPES = ['pick', 'ask', 'case', 'mistake', 'why', 'sort', 'count', 'story', 'meaning', 'word'];
 const ALL = [];
 // An item of a type this version doesn't know is skipped, in case an old page meets a newer unit file.
 for (const unit of UNITS) for (const item of unit.items) if (TYPES.includes(item.type)) { item.unit = unit; ALL.push(item); }
@@ -71,8 +71,21 @@ function record(item, right, again) {
 }
 const known = unit => unit.items.reduce((sum, i) => sum + Math.min(boxOf(i), 3) / 3, 0) / unit.items.length;
 
-const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, ask: 4, case: 6 };
+const SIZE = 10, LIMIT = { story: 1, sort: 1, count: 1, why: 1, mistake: 3, pick: 6, ask: 4, case: 6, meaning: 5, word: 5 };
+// Word units bring four new words at a time: first what each one means, then how to say it, with a little review in between.
+const NEW_WORDS = 4;
+const isNewWord = (unit, word) => !unit.items.some(i => i.word === word && isSeen(i));
+function chooseWords(unit) {
+  const fresh = unit.words.filter(w => isNewWord(unit, w)).slice(0, NEW_WORDS);
+  if (!fresh.length) return null;
+  const of = type => shuffle(unit.items.filter(i => i.type === type && fresh.includes(i.word)));
+  // The other half of a word counts as review when a lesson was left early.
+  const met = i => i.word && !isNewWord(unit, i.word);
+  const review = shuffle(unit.items.filter(i => met(i) && (isDue(i) || boxOf(i) < 2))).sort((a, b) => isSeen(a) - isSeen(b) || boxOf(a) - boxOf(b));
+  return [...of('meaning'), ...review.slice(0, SIZE - fresh.length * 2), ...of('word')];
+}
 function chooseItems(unit) {
+  const words = unit.words && chooseWords(unit); if (words) return words;
   // Some units teach names before endings: items marked first: 1 come before first: 2, in order, and both before everything else.
   const names = unit.items.filter(i => i.unit && i.first && !isSeen(i));
   if (names.length) {
@@ -125,7 +138,12 @@ const whenCard = w => `<div class="when">${sceneTag(w.place, w.placeEn)}<p class
 const unitName = u => `${esc(u.title)} <span lang="en">· ${esc(u.en)}</span>`;
 
 let inEnglish = false;               // which side of the cheat sheet was open last
+// Pictures of food. A word without one, or an old copy of the picture file, shows the name alone.
+const art = (word, cls = '') => typeof FOOD_ART !== 'undefined' && FOOD_ART[word.art] ? `<svg class="food ${cls}" viewBox="0 0 64 64" aria-hidden="true">${FOOD_ART[word.art]}</svg>` : '';
+const wordList = (words, notes) => `<ul class="food-list ${notes ? '' : 'new'}">${words.map(w => `<li>${art(w)}<div><b>${esc(w.pl)}</b><span lang="en">${esc(w.en)}</span>${notes ? en(w.note, 'small') : ''}</div></li>`).join('')}</ul>`;
 function openCheat(unit) {
+  if (unit.words) return show('cheat', `${catTag(unit.cat.coat, 'lounge', 'smile')}<h2>${unitName(unit)}</h2>${wordList(unit.words, true)}
+    <div class="card-foot"><button class="btn main wide" type="button" data-hide="cheat">Zamknij</button></div>`);
   const s = unit.sheet, [head, ...rows] = s.table, guide = typeof GUIDES === 'undefined' ? null : GUIDES[unit.id];
   const english = !!guide && inEnglish && settings.english;
   const tab = (on, text) => `<button class="btn" type="button" data-side="${on ? 'en' : 'pl'}" aria-pressed="${on === english}">${text}</button>`;
@@ -167,9 +185,9 @@ function renderHome() {
     </div><div class="row"><button class="btn main" type="button" data-learn="${u.id}">Ucz się</button><button class="btn" type="button" data-cheat="${u.id}">Ściąga</button></div></article>`;
   };
   const head = (id, pl, eng) => `<h2 class="group" id="group-${id}">${pl} <span lang="en">· ${eng}</span></h2>`;
-  const cases = UNITS.filter(u => u.group === 'case'), grammar = UNITS.filter(u => !u.group), life = UNITS.filter(u => u.group === 'life'), med = UNITS.filter(u => u.group === 'med');
+  const cases = UNITS.filter(u => u.group === 'case'), grammar = UNITS.filter(u => !u.group), life = UNITS.filter(u => u.group === 'life'), food = UNITS.filter(u => u.group === 'food'), med = UNITS.filter(u => u.group === 'med');
   $('#units').innerHTML = head('cases', 'Przypadki', 'Cases') + cases.map(card).join('') + head('grammar', 'Gramatyka', 'Grammar') + grammar.map(card).join('') + soon + head('life', 'W praktyce', 'Real life') + life.map(card).join('')
-    + head('med', 'Dla medyków', 'For medical providers') + med.map(card).join('');
+    + (food.length ? head('food', 'Jedzenie', 'Food') + food.map(card).join('') : '') + head('med', 'Dla medyków', 'For medical providers') + med.map(card).join('');
   drawCats($('#units'));
 }
 const soon = `<article class="unit soon">${['tuxedo', 'ginger', 'smokey'].map(c => catTag(c, '', 'sleep')).join('')}
@@ -198,7 +216,18 @@ function toHome() {
 /* ================= Lesson ================= */
 let lesson = null, task = null;      // task: the exercise on screen
 
+// A word lesson opens with its new words, so there is something to learn before the first question.
+function startWords(unit) {
+  const items = chooseItems(unit), fresh = unit.words.filter(w => isNewWord(unit, w) && items.some(i => i.word === w));
+  if (!fresh.length) return startLesson(items, unit);
+  show('intro', `<button class="btn close" type="button" id="introClose" aria-label="Wróć do szkoły"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${catTag(unit.cat.coat, '', 'smile')}<h2>Nowe słowa</h2>${en('New words')}
+    ${wordList(fresh)}
+    <button class="btn main wide" type="button" id="goBtn">Zaczynamy</button>`);
+  $('#goBtn').onclick = () => { hide('intro'); startLesson(items, unit); };
+  $('#introClose').onclick = leaveIntro;
+}
 function startUnit(unit) {
+  if (unit.words) return startWords(unit);
   const list = unit.sheet.when, turn = whole(turns[unit.id]);
   turns[unit.id] = turn + 1; store.set('turns', turns);
   show('intro', `<button class="btn close" type="button" id="introClose" aria-label="Wróć do szkoły"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${catTag(unit.cat.coat, '', 'smile')}<h2>Kiedy to powiesz?</h2>${en('When you’d say it')}
@@ -227,6 +256,7 @@ const ASK = {
   sort: ['Przeciągnij słowa albo dotknij słowa, a potem pola.', 'Drag, or tap a word and then a box.'],
   count: ['Dodawaj i patrz, co się zmienia.', 'Add more and watch the sentence change.'],
   story: ['Uzupełnij moją historię.', 'Fill in my story.'],
+  meaning: ['Co to znaczy?', 'What does it mean?'], word: ['Jak to się nazywa po polsku?', 'What’s it called in Polish?'],
 };
 function say(text, eng = '', tone = '') { const b = $('#bubble'); b.className = 'bubble ' + tone; b.innerHTML = esc(text) + en(eng, 'small'); }
 function mood(name) {
@@ -264,7 +294,17 @@ function sentence(item, fill = null, right = true) {
   return `${mark(before)}<span class="nowrap ${fill?.length > 15 ? 'wrap' : ''}">${slot}${fill === null && item.base ? '' : esc(tail)}</span>${fill === null && item.base ? base(item.base) + esc(tail) : ''}${mark(after.slice(tail.length))}`;
 }
 
+// Three other words of the unit, leaving out any that could also be right.
+const otherWords = item => shuffle(item.unit.words.filter(w => w !== item.word && !w.skip.includes(item.word.key) && !item.word.skip.includes(w.key))).slice(0, 3);
+
 const DRAW = {
+  meaning(box, item) {
+    box.innerHTML = `<div class="paper food-ask"><p class="sentence" lang="pl">${esc(item.word.pl)}</p></div>
+      <div class="options two foods">${shuffle([item.word, ...otherWords(item)]).map(w => `<button class="option" type="button" data-option="${esc(w.en)}" lang="en">${art(w)}<span>${esc(w.en)}</span></button>`).join('')}</div>`;
+  },
+  word(box, item) {
+    box.innerHTML = `<div class="paper food-ask">${art(item.word, 'big')}<p class="sentence" lang="en">${esc(item.word.en)}</p></div>${optionList([item.word.pl, ...otherWords(item).map(w => w.pl)])}`;
+  },
   pick(box, item) {
     box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${sentence(item)}</p>${hintLine(item)}</div>${optionList([item.answer, ...item.wrong])}`;
   },
@@ -281,8 +321,8 @@ const DRAW = {
   },
   sort(box, item) {
     const words = shuffle(Object.values(item.piles).flat());
-    box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${esc(item.prompt)}</p><div class="tray" data-tray>${words.map(w => `<button class="chip" type="button" data-chip="${esc(w)}">${esc(w)}</button>`).join('')}</div></div>
-      <div class="piles">${Object.keys(item.piles).map(p => `<div class="pile" data-pile="${esc(p)}"><h3>${esc(p)}${en(GLOSSARY[p], 'small')}</h3></div>`).join('')}</div>
+    box.innerHTML = `<div class="paper">${sceneOf(item)}<p class="sentence">${esc(item.prompt)}</p>${en(item.promptEn)}<div class="tray" data-tray>${words.map(w => `<button class="chip" type="button" data-chip="${esc(w)}">${esc(w)}</button>`).join('')}</div></div>
+      <div class="piles">${Object.keys(item.piles).map(p => `<div class="pile" data-pile="${esc(p)}"><h3>${esc(p)}${en(item.pilesEn?.[p] || GLOSSARY[p], 'small')}</h3></div>`).join('')}</div>
       <button class="btn main wide" type="button" id="sortCheck" style="margin-top:12px" hidden>Sprawdź</button>`;
     $('#sortCheck').onclick = checkSort;
   },
@@ -314,6 +354,7 @@ $('#exercise').addEventListener('click', e => {
   if (opt) {
     const right = opt.dataset.option === item.answer;
     markOptions(opt, item.answer);
+    if (item.word) return settle(right);
     const line = $('#exercise .sentence');
     line.innerHTML = item.type === 'why' ? highlight(esc(item.prompt), item.trigger) : sentence(item, item.form || item.answer, right);
     return settle(right);
@@ -430,13 +471,13 @@ function settle(right) {
   $('.purse').textContent = `${fish} 🐟`;
   const word = right ? pick(PRAISE) : pick(COMFORT);
   mood(right ? pick(['happy', 'happy', 'love']) : 'frown');
-  say(right ? pick(['Mrrr…', 'Rybka dla ciebie!', 'Tak trzymaj!']) : 'To zdanie jeszcze wróci.', right ? '' : 'You’ll see this one again.', right ? 'good' : 'bad');
+  say(right ? pick(['Mrrr…', 'Rybka dla ciebie!', 'Tak trzymaj!']) : item.word ? 'To słowo jeszcze wróci.' : 'To zdanie jeszcze wróci.', right ? '' : 'You’ll see this one again.', right ? 'good' : 'bad');
   const f = $('#feedback'); f.className = 'feedback' + (right ? '' : ' bad');
   const fixed = right ? '' : item.type === 'mistake' ? `Błąd: „${item.bad}”. Poprawnie: „${item.answer}”.` : item.type === 'sort' ? Object.entries(item.piles).map(([p, words]) => `${p}: ${words.join(', ')}`).join('; ')
     : ['pick', 'ask', 'count', 'why'].includes(item.type) ? `Poprawnie: ${item.answer}` : '';
   const slips = item.type === 'story' ? task.errors.map(b => `<p><b>${esc(b.answer)}</b>: ${explain(b.why)}</p>${en(b.whyEn)}`).join('') : '';
   f.innerHTML = `<h2>${word}${right ? ' +1 🐟' : ''}</h2><span class="rule-tag">${esc(item.rule)}</span>
-    ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${item.type === 'ask' ? `<p><b>${esc(CASES[item.case][2])} → ${esc(CASES[item.case][0])}</b>${en(` · ${CASES[item.case][1]}`, 'span')}</p>` : ''}${slips}<p>${explain(item.why)}</p>${en(item.whyEn)}
+    ${item.type === 'case' ? `<p><b>${esc(CASES[item.answer][0])}</b>${en(` · ${CASES[item.answer][1]}`, 'span')}<b>: ${esc(item.base)} → ${esc(item.base === item.base.toLowerCase() ? item.form.toLowerCase() : item.form)}</b></p>` : ''}${fixed ? `<p><b>${esc(fixed)}</b></p>` : ''}${item.type === 'ask' ? `<p><b>${esc(CASES[item.case][2])} → ${esc(CASES[item.case][0])}</b>${en(` · ${CASES[item.case][1]}`, 'span')}</p>` : ''}${slips}${item.word ? `<div class="food-line">${art(item.word)}<p><b>${esc(item.word.pl)}</b> = <span lang="en">${esc(item.word.en)}</span></p></div>${en(item.word.note)}` : `<p>${explain(item.why)}</p>${en(item.whyEn)}`}
     ${typeof RULES !== 'undefined' && RULES.has(item.rule) ? `<div class="more en" lang="en"><b>In more detail</b><p>${esc(RULES.get(item.rule))}</p></div>` : ''}
     <div class="row"><button class="btn report" type="button" id="reportBtn"></button><button class="btn main" type="button" id="nextBtn">Dalej</button></div>`;
   f.hidden = false; f.scrollTop = 0;
@@ -471,6 +512,7 @@ function confetti() {
 
 /* ================= My mistakes ================= */
 function solution(item) {
+  if (item.word) return `${item.word.pl} = ${item.word.en}`;
   if (['pick', 'ask', 'count'].includes(item.type)) return item.prompt.replace('___', item.answer);
   if (item.type === 'case') return `${item.prompt.replace('___', item.form)} (${CASES[item.answer][0]})`;
   if (item.type === 'mistake') return item.prompt.replace(wordRe(item.bad), item.answer);

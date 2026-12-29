@@ -39,6 +39,19 @@ const COATS = {
   // The cat that teaches months and seasons.
   sunny:     { name: 'Sunny', fur: '#f8d94f', stripe: '#e3b124', paw: '#fff3b8', pawLine: '#cf9f1e', ear: '#ffb9a3', iris: '#3f9b6c', slit: '#1c2e22',
                lid: '#5e4710', mouth: '#5e4710', brow: '#a67c14', nose: '#e8707a', whisker: '#a67c14', blush: '#ff9a80' },
+  // The cats that teach food words. The snowball and calico cats help them.
+  berry:     { name: 'Berry', fur: '#e98aa8', stripe: '#c95f86', paw: '#ffdce6', pawLine: '#bb5279', ear: '#ffd0da', iris: '#5b8f3e', slit: '#2a1a24',
+               lid: '#6e2744', mouth: '#6e2744', brow: '#a8406a', nose: '#b52f58', whisker: '#a8406a', blush: '#ff5f8a' },
+  pea:       { name: 'Pea', fur: '#6fb07a', stripe: '#4b8a58', paw: '#d3ecd2', pawLine: '#447f50', ear: '#f5b9b0', iris: '#ffd35c', slit: '#16281b',
+               lid: '#1f4229', mouth: '#1f4229', brow: '#356b41', nose: '#e8747e', whisker: '#356b41', blush: '#ff9f9a' },
+  brick:     { name: 'Brick', fur: '#c4614a', stripe: '#994231', paw: '#f0b9a5', pawLine: '#8f3d2d', ear: '#f7b7a8', iris: '#ffd873', slit: '#2c140e',
+               lid: '#4d1c12', mouth: '#4d1c12', brow: '#7c3021', nose: '#f39a94', whisker: '#7c3021', blush: '#ff8b7c' },
+  crust:     { name: 'Crust', fur: '#dba765', stripe: '#a8692f', earFur: '#a8692f', tail: '#a8692f', paw: '#f9e3bd', pawLine: '#a8692f', ear: '#f7bfa8', iris: '#5a86c4', slit: '#1d2433',
+               lid: '#5a3515', mouth: '#5a3515', brow: '#8a5523', nose: '#d9626c', whisker: '#8a5523', blush: '#ff9a80' },
+  cinnamon:  { name: 'Cinnamon', fur: '#a8714b', bib: '#f6e6d2', paw: '#f6e6d2', pawLine: '#85553a', ear: '#eeb3a4', iris: '#8fcf8a', slit: '#1f2a1c',
+               lid: '#3f2415', mouth: '#5a3522', brow: '#5f3a24', nose: '#d9707c', whisker: '#d8bda4', blush: '#ff9a8f' },
+  mint:      { name: 'Mint', fur: '#a5e0d0', stripe: '#6fbfab', paw: '#e6f8f3', pawLine: '#5dab98', ear: '#ffc0d2', iris: '#c0588f', slit: '#2f1a2a',
+               lid: '#23564a', mouth: '#23564a', brow: '#438f7e', nose: '#ee7fa0', whisker: '#438f7e', blush: '#ff9ab8' },
 };
 
 let catUid = 0;

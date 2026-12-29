@@ -2301,6 +2301,216 @@ Imię: Majka, Majki, Majce, Majkę, Majką, Majce, Majko!
   - wiosną ✗ wiosny, wiosna: „Przed” łączy się tu z narzędnikiem: przed wiosną. / Before spring: instrumental.
   - miesiące w zdaniu: Od jesieni, w grudniu, przed wiosną: każde małe słowo ma swój przypadek. / Each small word asks for its own case. Rentgen płuc = chest X-ray.
 
+## Owoce · Fruit (Malinka, 20 words)
+
+- `owo-jablko` **jabłko** = apple. Poland grows more apples than almost any other country in Europe.
+- `owo-gruszka` **gruszka** = pear
+- `owo-banan` **banan** = banana
+- `owo-cytryna` **cytryna** = lemon. Lime is a separate word: limonka.
+- `owo-truskawka` **truskawka** = strawberry. June is strawberry season in Poland.
+- `owo-malina` **malina** = raspberry. Raspberry syrup in tea is a classic home remedy for a cold.
+- `owo-jagoda` **jagoda** = wild blueberry. The small, dark forest berry, also called a bilberry. In southern Poland people often call it borówka.
+- `owo-winogrona` **winogrona** = grapes. One grape is winogrono.
+- `owo-pomarancza` **pomarańcza** = orange
+- `owo-mandarynka` **mandarynka** = tangerine
+- `owo-ananas` **ananas** = pineapple. Not a banana, whatever it sounds like!
+- `owo-arbuz` **arbuz** = watermelon
+- `owo-sliwka` **śliwka** = plum. Dried plums, prunes, are suszone śliwki.
+- `owo-brzoskwinia` **brzoskwinia** = peach
+- `owo-morela` **morela** = apricot
+- `owo-wisnia` **wiśnia** = sour cherry. The dark, tart one, for cakes and juice. The sweet one is czereśnia.
+- `owo-czeresnia` **czereśnia** = sweet cherry. The one you eat by the handful. The sour one is wiśnia.
+- `owo-borowka` **borówka** = garden blueberry. The big, pale-fleshed kind from the shop. Its full name is borówka amerykańska.
+- `owo-porzeczka` **porzeczka** = currant. It can be red, black or white: czerwona, czarna, biała.
+- `owo-agrest` **agrest** = gooseberry
+
+- `owo-sort-kolor` Jaki to kolor? (What colour is it?) **czerwony**: truskawka, malina, wiśnia; **żółty**: banan, cytryna; **niebieski**: jagoda, borówka
+  - Owoce: Czerwona malina, żółty banan, niebieska borówka. / Red raspberry, yellow banana, blue blueberry.
+
+## Warzywa · Vegetables (Groszek, 24 words)
+
+- `war-marchewka` **marchewka** = carrot. You’ll also hear marchew.
+- `war-ziemniak` **ziemniak** = potato. Also kartofel, and pyra around Poznań.
+- `war-pomidor` **pomidor** = tomato
+- `war-ogorek` **ogórek** = cucumber. Pickled in brine, it’s ogórek kiszony.
+- `war-cebula` **cebula** = onion
+- `war-czosnek` **czosnek** = garlic. One clove is ząbek, a “little tooth”.
+- `war-papryka` **papryka** = bell pepper. The same word is used for paprika, the spice.
+- `war-kapusta` **kapusta** = cabbage. Sauerkraut is kapusta kiszona.
+- `war-burak` **burak** = beet. Beetroot in British English. It’s what makes barszcz red.
+- `war-salata` **sałata** = lettuce. Careful: a salad is sałatka.
+- `war-rzodkiewka` **rzodkiewka** = radish
+- `war-kalafior` **kalafior** = cauliflower
+- `war-brokul` **brokuł** = broccoli
+- `war-kukurydza` **kukurydza** = corn
+- `war-groszek` **groszek** = peas. Our teacher cat is named after them.
+- `war-fasola` **fasola** = beans
+- `war-por` **por** = leek
+- `war-seler` **seler** = celery root. In Poland seler usually means the round root (celeriac). The stalks are seler naciowy.
+- `war-pietruszka` **pietruszka** = parsley. Both the white root and the green leaves. The leaves alone are natka.
+- `war-dynia` **dynia** = pumpkin
+- `war-cukinia` **cukinia** = zucchini. Courgette in British English.
+- `war-baklazan` **bakłażan** = eggplant. Aubergine in British English.
+- `war-szpinak` **szpinak** = spinach
+- `war-pieczarka` **pieczarka** = button mushroom. A wild mushroom from the forest is grzyb.
+
+- `war-sort-owoc` Owoc czy warzywo? (Fruit or vegetable?) **owoc**: gruszka, śliwka, malina; **warzywo**: burak, cebula, por
+  - Warzywa: Gruszka to owoc, a burak to warzywo. / A pear is a fruit and a beet is a vegetable.
+- `war-sort-kolor` Jaki to kolor? (What colour is it?) **zielony**: ogórek, brokuł, szpinak; **pomarańczowy**: marchewka, dynia
+  - Warzywa: Zielony ogórek, pomarańczowa dynia. / Green cucumber, orange pumpkin.
+
+## Mięso i ryby · Meat and fish (Kabanos, 24 words)
+
+- `mso-kurczak` **kurczak** = chicken
+- `mso-wolowina` **wołowina** = beef. From wół, an ox.
+- `mso-wieprzowina` **wieprzowina** = pork. From wieprz, a hog. A live pig is świnia.
+- `mso-losos` **łosoś** = salmon
+- `mso-szynka` **szynka** = ham
+- `mso-kielbasa` **kiełbasa** = sausage
+- `mso-boczek` **boczek** = bacon. Often sold as a thick smoked piece, not just thin slices.
+- `mso-parowka` **parówka** = hot dog sausage. A frankfurter. Many Polish children have one for breakfast.
+- `mso-indyk` **indyk** = turkey. Only the bird. The country is Turcja.
+- `mso-kaczka` **kaczka** = duck. Roast duck with apples is a Polish classic.
+- `mso-sledz` **śledź** = herring. Usually served cold, in oil or in cream.
+- `mso-karp` **karp** = carp. The traditional fish for Christmas Eve.
+- `mso-kabanos` **kabanos** = thin dried sausage. A good snack for the train.
+- `mso-mielone` **mięso mielone** = ground meat. Minced meat in British English.
+- `mso-zeberka` **żeberka** = ribs
+- `mso-watrobka` **wątróbka** = liver. Only as food. The organ in the body is wątroba.
+- `mso-dorsz` **dorsz** = cod. The usual choice for fish and chips by the Baltic.
+- `mso-tunczyk` **tuńczyk** = tuna
+- `mso-pstrag` **pstrąg** = trout
+- `mso-ges` **gęś** = goose. Traditionally eaten around the 11th of November.
+- `mso-cielecina` **cielęcina** = veal. From cielę, a calf.
+- `mso-jagniecina` **jagnięcina** = lamb. From jagnię, a lamb.
+- `mso-kaszanka` **kaszanka** = blood sausage. Made with kasza (groats), which gives it its name.
+- `mso-pasztet` **pasztet** = pâté. Usually baked like a loaf and eaten on bread.
+
+- `mso-sort-ryba` Mięso czy ryba? (Meat or fish?) **mięso**: wołowina, indyk, boczek; **ryba**: śledź, dorsz, pstrąg
+  - Mięso i ryby: Indyk to mięso, a śledź to ryba. / Turkey is meat and herring is fish.
+
+## Pieczywo · Bread (Rogalik, 16 words)
+
+- `pie-chleb` **chleb** = bread
+- `pie-bulka` **bułka** = bread roll
+- `pie-bagietka` **bagietka** = baguette
+- `pie-tost` **tost** = toast. On a menu, tosty are often hot toasted sandwiches with cheese.
+- `pie-rogal` **rogal** = crescent roll. From róg, a horn.
+- `pie-chalka` **chałka** = challah. A soft, slightly sweet braided loaf.
+- `pie-precel` **precel** = pretzel
+- `pie-kromka` **kromka** = slice of bread. Only for bread. A slice of ham or cheese is plasterek.
+- `pie-zytni` **chleb żytni** = rye bread
+- `pie-razowy` **chleb razowy** = wholegrain bread. Dark and dense, usually made from rye.
+- `pie-kajzerka` **kajzerka** = kaiser roll. The round roll with a star pattern on top.
+- `pie-drozdzowka` **drożdżówka** = sweet yeast bun. Often filled with sweet cheese or fruit.
+- `pie-obwarzanek` **obwarzanek** = Kraków ring bread. A twisted ring with salt or seeds, sold from carts all over Kraków.
+- `pie-sucharek` **sucharek** = rusk. Dry, crisp toast. A common food after an upset stomach.
+- `pie-skorka` **skórka** = crust. It literally means “little skin”, and is used for fruit peel too.
+- `pie-tarta` **bułka tarta** = breadcrumbs. Literally “grated roll”.
+
+- `pie-sort-warzywo` Pieczywo czy warzywo? (Bread or vegetable?) **pieczywo**: bagietka, rogal, chałka; **warzywo**: burak, por, rzodkiewka
+  - Pieczywo: Chałka to pieczywo, a rzodkiewka to warzywo. / Pieczywo covers everything a bakery makes from bread dough.
+
+## Nabiał i jajka · Dairy and eggs (Śmietanka, 16 words)
+
+- `nab-mleko` **mleko** = milk
+- `nab-maslo` **masło** = butter
+- `nab-ser` **ser** = cheese. Sliced yellow cheese is ser żółty.
+- `nab-jajko` **jajko** = egg
+- `nab-jogurt` **jogurt** = yogurt
+- `nab-smietana` **śmietana** = sour cream. It goes into soups and onto pierogi.
+- `nab-twarog` **twaróg** = farmer cheese. Fresh white curd cheese, also called biały ser.
+- `nab-kefir` **kefir** = kefir. A sour, drinkable fermented milk.
+- `nab-smietanka` **śmietanka** = sweet cream. For coffee or whipping. Sour cream is śmietana.
+- `nab-wiejski` **serek wiejski** = cottage cheese. Literally “country cheese”.
+- `nab-maslanka` **maślanka** = buttermilk. From masło, butter.
+- `nab-oscypek` **oscypek** = smoked sheep’s cheese. From the Tatra mountains. Try it grilled, with cranberry.
+- `nab-zoltko` **żółtko** = egg yolk. From żółty, yellow.
+- `nab-bialko` **białko** = egg white. From biały, white. It also means protein.
+- `nab-kozi` **ser kozi** = goat cheese
+- `nab-plesniowy` **ser pleśniowy** = blue cheese. Literally “mould cheese”. It covers white-rind cheeses like brie too.
+
+- `nab-sort-pieczywo` Nabiał czy pieczywo? (Dairy or bread?) **nabiał**: masło, twaróg, maślanka; **pieczywo**: chleb, bułka, kajzerka
+  - Nabiał i jajka: Twaróg to nabiał, a kajzerka to pieczywo. / Farmer cheese is dairy and a kaiser roll is bread.
+
+## Spiżarnia · The pantry (Cynamon, 24 words)
+
+- `spi-ryz` **ryż** = rice
+- `spi-makaron` **makaron** = pasta. All pasta, not just macaroni.
+- `spi-cukier` **cukier** = sugar
+- `spi-sol` **sól** = salt
+- `spi-pieprz` **pieprz** = black pepper. Only the spice. The vegetable is papryka.
+- `spi-maka` **mąka** = flour
+- `spi-miod` **miód** = honey
+- `spi-olej` **olej** = cooking oil. Olive oil has its own word: oliwa.
+- `spi-kasza` **kasza** = groats. Cooked grains such as buckwheat, barley or millet. A very common side dish.
+- `spi-dzem` **dżem** = jam
+- `spi-musztarda` **musztarda** = mustard
+- `spi-chrzan` **chrzan** = horseradish. Often served with ham and eggs at Easter.
+- `spi-oliwa` **oliwa** = olive oil
+- `spi-ocet` **ocet** = vinegar
+- `spi-platki` **płatki owsiane** = oats. Literally “oat flakes”.
+- `spi-gryczana` **kasza gryczana** = buckwheat
+- `spi-koperek` **koperek** = dill. The most Polish herb of all. It goes on new potatoes.
+- `spi-szczypiorek` **szczypiorek** = chives
+- `spi-lisc` **liść laurowy** = bay leaf
+- `spi-majeranek` **majeranek** = marjoram. It gives żurek its flavour.
+- `spi-cynamon` **cynamon** = cinnamon
+- `spi-orzech` **orzech włoski** = walnut. Literally “Italian nut”.
+- `spi-soczewica` **soczewica** = lentils
+- `spi-drozdze` **drożdże** = yeast
+
+- `spi-sort-smak` Słodkie czy ostre? (Sweet or hot and sharp?) **słodkie**: cukier, miód, dżem; **ostre**: chrzan, musztarda, pieprz
+  - Spiżarnia: Miód jest słodki, a chrzan jest ostry. / Honey is sweet and horseradish is hot. Ostry also means sharp, like a knife.
+
+## Słodycze · Sweets and cakes (Beza, 16 words)
+
+- `slo-czekolada` **czekolada** = chocolate
+- `slo-lody` **lody** = ice cream
+- `slo-ciastko` **ciastko** = cookie. It can also be a small individual cake or pastry.
+- `slo-ciasto` **ciasto** = cake. It also means dough.
+- `slo-paczek` **pączek** = doughnut. Usually filled with rose jam. Everyone eats them on Fat Thursday, tłusty czwartek.
+- `slo-cukierek` **cukierek** = candy. One piece. From cukier, sugar.
+- `slo-sernik` **sernik** = cheesecake. From ser, cheese.
+- `slo-tort` **tort** = birthday cake. A round layer cake with cream, for birthdays and weddings.
+- `slo-szarlotka` **szarlotka** = apple cake. Similar to apple pie. Some people call it jabłecznik.
+- `slo-lizak` **lizak** = lollipop. From lizać, to lick.
+- `slo-piernik` **piernik** = gingerbread. The town of Toruń is famous for it.
+- `slo-makowiec` **makowiec** = poppy seed roll. From mak, poppy. It’s a Christmas favourite.
+- `slo-galaretka` **galaretka** = jello. Jelly in British English.
+- `slo-budyn` **budyń** = pudding. The creamy, milky kind, usually eaten warm.
+- `slo-krowka` **krówka** = fudge candy. Literally “little cow”.
+- `slo-faworki` **faworki** = angel wings. Thin, crisp fried ribbons with powdered sugar. Also called chrust.
+
+- `slo-sort-smak` Słodkie czy słone? (Sweet or salty?) **słodkie**: sernik, krówka, lizak; **słone**: kabanos, śledź, oscypek
+  - Słodycze: Krówka jest słodka, a oscypek jest słony. / Fudge candy is sweet and oscypek is salty.
+
+## Polskie dania · Polish dishes (Bigos, 20 words)
+
+- `dan-pierogi` **pierogi** = filled dumplings. Ruskie, with potato and cheese, are the most popular kind.
+- `dan-barszcz` **barszcz** = beet soup. Clear and red. On Christmas Eve it comes with tiny dumplings called uszka.
+- `dan-rosol` **rosół** = chicken broth. The classic Sunday soup, with thin noodles.
+- `dan-golabki` **gołąbki** = stuffed cabbage rolls. Literally “little pigeons”.
+- `dan-schabowy` **kotlet schabowy** = breaded pork cutlet. With potatoes and cabbage, it’s the standard Polish dinner.
+- `dan-placki` **placki ziemniaczane** = potato pancakes
+- `dan-nalesniki` **naleśniki** = crêpes. Often rolled up with sweet white cheese.
+- `dan-zurek` **żurek** = sour rye soup. With egg and white sausage. An Easter favourite.
+- `dan-bigos` **bigos** = cabbage and meat stew. Sauerkraut cooked slowly with meat. Better the next day.
+- `dan-pomidorowa` **zupa pomidorowa** = tomato soup
+- `dan-kopytka` **kopytka** = potato dumplings. Literally “little hooves”, from their shape. They have no filling.
+- `dan-zapiekanka` **zapiekanka** = toasted baguette with cheese. Street food: half a baguette with mushrooms, cheese and ketchup.
+- `dan-mizeria` **mizeria** = cucumber salad with cream
+- `dan-surowka` **surówka** = raw vegetable salad. From surowy, raw. Usually shredded cabbage or carrot.
+- `dan-ogorkowa` **zupa ogórkowa** = pickle soup
+- `dan-golonka` **golonka** = pork knuckle
+- `dan-slaskie` **kluski śląskie** = dumplings with a dimple. From Silesia. The dimple holds the gravy.
+- `dan-jarzynowa` **sałatka jarzynowa** = vegetable salad with mayo. Finely diced. No family party happens without it.
+- `dan-kapusniak` **kapuśniak** = sauerkraut soup. From kapusta, cabbage.
+- `dan-chlodnik` **chłodnik** = cold beet soup. Bright pink, for hot summer days.
+
+- `dan-sort-zupa` Zupa czy drugie danie? (Soup or main course?) **zupa**: żurek, rosół, barszcz; **drugie danie**: gołąbki, bigos, pierogi
+  - Polskie dania: Obiad to często zupa i drugie danie. / A Polish dinner is often soup and then a “second dish”.
+
 ## Wywiad · Taking a history (Tygrys, 38)
 
 Do dorosłego pacjenta mówimy „pan” albo „pani” i czasownik jak dla „on” i „ona”: „Czy bierze pan leki?”. W czasie przeszłym liczy się płeć: „miał pan”, „miała pani”. „Pan” i „pani” też się odmieniają: co panu dolega, ale co pana boli.
